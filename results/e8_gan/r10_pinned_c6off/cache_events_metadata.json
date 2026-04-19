@@ -1,0 +1,14 @@
+{
+  "requested_events": [
+    "l2_rqsts.all_rfo"
+  ],
+  "supported_events": [
+    "l2_rqsts.all_rfo"
+  ],
+  "unsupported_events": {},
+  "interval_ms": 100.0,
+  "duration_s": null,
+  "raw_path": "/users/sorendu/experiments/results/e8_gan/r10_pinned_c6off/cache_events_raw.txt",
+  "returncode": -2,
+  "parsed_intervals": 2046
+}

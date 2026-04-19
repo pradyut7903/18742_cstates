@@ -1,0 +1,7 @@
+{
+  "mode": "interval",
+  "duration_s": 60.0,
+  "interval_s": 1.0,
+  "raw_timeseries_path": "/users/sorendu/experiments/results/e8_gan/r11_pinned_c6on/tma_results_raw.txt",
+  "returncode": 0
+}

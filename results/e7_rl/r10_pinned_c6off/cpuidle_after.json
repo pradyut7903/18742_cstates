@@ -1,0 +1,1690 @@
+{
+  "label": "after",
+  "timestamp_s": 1775980773.8381646,
+  "kernel_cmdline": "BOOT_IMAGE=/boot/vmlinuz-5.15.0-168-generic root=UUID=571337a8-0ea6-44bd-9cfc-6cb9719427c1 emulabcnet=38:0e:4d:7d:e1:82 ro console=ttyS0,115200",
+  "cpuidle_governor": "menu",
+  "cpuidle_driver": "intel_idle",
+  "cpufreq_driver": "intel_pstate",
+  "cpus": {
+    "cpu0": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800124,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 14329,
+          "time_us": 193824
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 686573,
+          "time_us": 42599829
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 1545447,
+          "time_us": 15245595298
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 243947,
+          "time_us": 1940270480
+        }
+      }
+    },
+    "cpu1": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800302,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 18384,
+          "time_us": 199855
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 304906,
+          "time_us": 18465959
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 1194390,
+          "time_us": 15168559023
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 169897,
+          "time_us": 1943484768
+        }
+      }
+    },
+    "cpu10": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800520,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 80424,
+          "time_us": 651826
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 593352,
+          "time_us": 44253720
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 955863,
+          "time_us": 15309280850
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 191659,
+          "time_us": 1922418319
+        }
+      }
+    },
+    "cpu11": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800261,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 6933,
+          "time_us": 78051
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 476287,
+          "time_us": 25377235
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 919939,
+          "time_us": 15423167914
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 193530,
+          "time_us": 1966344689
+        }
+      }
+    },
+    "cpu12": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800583,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 16354,
+          "time_us": 196737
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 198811,
+          "time_us": 14557102
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 740537,
+          "time_us": 15531186781
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 196943,
+          "time_us": 1950724903
+        }
+      }
+    },
+    "cpu13": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800563,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 16450,
+          "time_us": 209962
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 114960,
+          "time_us": 12237941
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 794320,
+          "time_us": 15451852676
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 176255,
+          "time_us": 1969072940
+        }
+      }
+    },
+    "cpu14": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800851,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 12723,
+          "time_us": 183643
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 106462,
+          "time_us": 10842557
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 756912,
+          "time_us": 15497606137
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 165081,
+          "time_us": 1985735517
+        }
+      }
+    },
+    "cpu15": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800878,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 9259,
+          "time_us": 121963
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 138687,
+          "time_us": 8607935
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 652761,
+          "time_us": 15558633562
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 175994,
+          "time_us": 1986708391
+        }
+      }
+    },
+    "cpu16": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800698,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 2704,
+          "time_us": 43788
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 69503,
+          "time_us": 5971587
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 686151,
+          "time_us": 15567188099
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 131991,
+          "time_us": 1993414984
+        }
+      }
+    },
+    "cpu17": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800334,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 7361,
+          "time_us": 197234
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 47828,
+          "time_us": 4538845
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 501530,
+          "time_us": 15614819069
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 133506,
+          "time_us": 1987570409
+        }
+      }
+    },
+    "cpu18": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800824,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 8982,
+          "time_us": 217959
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 39278,
+          "time_us": 3822351
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 419680,
+          "time_us": 15585276053
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 133282,
+          "time_us": 1977427759
+        }
+      }
+    },
+    "cpu19": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 798748,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 11125,
+          "time_us": 159707
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 26576,
+          "time_us": 3538508
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 501510,
+          "time_us": 15533934451
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 148528,
+          "time_us": 1893722331
+        }
+      }
+    },
+    "cpu2": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800665,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 23397,
+          "time_us": 290068
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 123221,
+          "time_us": 13184569
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 1003280,
+          "time_us": 15461659373
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 150794,
+          "time_us": 1931419165
+        }
+      }
+    },
+    "cpu20": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800451,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 12834,
+          "time_us": 133090
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 325668,
+          "time_us": 19982014
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 1141315,
+          "time_us": 15315136088
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 178283,
+          "time_us": 1967028129
+        }
+      }
+    },
+    "cpu21": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800544,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 13142,
+          "time_us": 127165
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 124857,
+          "time_us": 9075676
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 1321121,
+          "time_us": 15566551981
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 132905,
+          "time_us": 1984364110
+        }
+      }
+    },
+    "cpu22": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800852,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 12495,
+          "time_us": 144766
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 128365,
+          "time_us": 11667428
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 945934,
+          "time_us": 15595996301
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 131420,
+          "time_us": 1960754041
+        }
+      }
+    },
+    "cpu23": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800116,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 16349,
+          "time_us": 187594
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 51590,
+          "time_us": 7968354
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 578221,
+          "time_us": 15630236884
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 128640,
+          "time_us": 1981371109
+        }
+      }
+    },
+    "cpu24": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800563,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 44498,
+          "time_us": 275871
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 55409,
+          "time_us": 6422989
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 660914,
+          "time_us": 15626808415
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 129315,
+          "time_us": 1989836251
+        }
+      }
+    },
+    "cpu25": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800809,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 8945,
+          "time_us": 101290
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 56216,
+          "time_us": 8791822
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 633552,
+          "time_us": 15653056668
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 131319,
+          "time_us": 1987525744
+        }
+      }
+    },
+    "cpu26": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800971,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 6356,
+          "time_us": 83045
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 60549,
+          "time_us": 15552924
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 732326,
+          "time_us": 15641952611
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 127984,
+          "time_us": 1987627136
+        }
+      }
+    },
+    "cpu27": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800608,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 9470,
+          "time_us": 112287
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 71332,
+          "time_us": 10263660
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 774753,
+          "time_us": 15631861801
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 124979,
+          "time_us": 1976810329
+        }
+      }
+    },
+    "cpu28": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800554,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 50673,
+          "time_us": 204660
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 36025,
+          "time_us": 6679879
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 532464,
+          "time_us": 15613051661
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 115679,
+          "time_us": 1993261857
+        }
+      }
+    },
+    "cpu29": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800657,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 16794,
+          "time_us": 160818
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 28177,
+          "time_us": 5907673
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 557115,
+          "time_us": 15611243277
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 114318,
+          "time_us": 1990540205
+        }
+      }
+    },
+    "cpu3": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800668,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 9197,
+          "time_us": 98424
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 79147,
+          "time_us": 12492419
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 894321,
+          "time_us": 15517107501
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 145468,
+          "time_us": 1926651007
+        }
+      }
+    },
+    "cpu30": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800213,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 13258,
+          "time_us": 198724
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 263994,
+          "time_us": 11829936
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 526164,
+          "time_us": 15582056320
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 154471,
+          "time_us": 1982093894
+        }
+      }
+    },
+    "cpu31": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800678,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 1631,
+          "time_us": 35026
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 84379,
+          "time_us": 6321812
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 674954,
+          "time_us": 15647048249
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 142351,
+          "time_us": 1993124728
+        }
+      }
+    },
+    "cpu32": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800523,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 12666,
+          "time_us": 153302
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 43212,
+          "time_us": 4823277
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 576524,
+          "time_us": 15639061276
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 159504,
+          "time_us": 1983366876
+        }
+      }
+    },
+    "cpu33": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800147,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 18522,
+          "time_us": 225741
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 26381,
+          "time_us": 4640120
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 486713,
+          "time_us": 15603536892
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 155989,
+          "time_us": 1985349621
+        }
+      }
+    },
+    "cpu34": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800690,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 1366,
+          "time_us": 20357
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 42992,
+          "time_us": 5524498
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 487733,
+          "time_us": 15637945228
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 153637,
+          "time_us": 1980383017
+        }
+      }
+    },
+    "cpu35": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800613,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 30830,
+          "time_us": 375654
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 32488,
+          "time_us": 4632466
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 464266,
+          "time_us": 15651753091
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 135339,
+          "time_us": 1993982090
+        }
+      }
+    },
+    "cpu36": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800680,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 5881,
+          "time_us": 71759
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 56687,
+          "time_us": 4720485
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 343674,
+          "time_us": 15646886249
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 125661,
+          "time_us": 1980978474
+        }
+      }
+    },
+    "cpu37": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800777,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 696,
+          "time_us": 14658
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 20456,
+          "time_us": 3395830
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 306910,
+          "time_us": 15674007724
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 121566,
+          "time_us": 1995757591
+        }
+      }
+    },
+    "cpu38": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800455,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 2870,
+          "time_us": 74386
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 37652,
+          "time_us": 4094494
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 536643,
+          "time_us": 15654713078
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 139654,
+          "time_us": 1983651772
+        }
+      }
+    },
+    "cpu39": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800069,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 1282,
+          "time_us": 33163
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 30887,
+          "time_us": 3533354
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 341073,
+          "time_us": 15490378412
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 128844,
+          "time_us": 1949351064
+        }
+      }
+    },
+    "cpu4": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800538,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 20956,
+          "time_us": 268537
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 121325,
+          "time_us": 16662669
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 1232844,
+          "time_us": 15517307689
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 166926,
+          "time_us": 1962431845
+        }
+      }
+    },
+    "cpu5": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800604,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 17192,
+          "time_us": 196956
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 134452,
+          "time_us": 16507472
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 984782,
+          "time_us": 15499475830
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 172402,
+          "time_us": 1962745151
+        }
+      }
+    },
+    "cpu6": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800000,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 20333,
+          "time_us": 238964
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 81832,
+          "time_us": 10279007
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 1932968,
+          "time_us": 15549042399
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 355189,
+          "time_us": 1968995712
+        }
+      }
+    },
+    "cpu7": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800719,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 10641,
+          "time_us": 119766
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 76122,
+          "time_us": 13062491
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 972176,
+          "time_us": 15503457420
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 169841,
+          "time_us": 1965575511
+        }
+      }
+    },
+    "cpu8": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800693,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 9745,
+          "time_us": 104788
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 67750,
+          "time_us": 11847509
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 892366,
+          "time_us": 15466234697
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 148845,
+          "time_us": 1943806472
+        }
+      }
+    },
+    "cpu9": {
+      "cpufreq": {
+        "governor": "powersave",
+        "cur_freq_khz": 800819,
+        "min_freq_khz": 800000,
+        "max_freq_khz": 3000000
+      },
+      "states": {
+        "state0": {
+          "name": "POLL",
+          "desc": "CPUIDLE CORE POLL IDLE",
+          "latency_us": 0,
+          "disable": 0,
+          "usage": 13079,
+          "time_us": 133449
+        },
+        "state1": {
+          "name": "C1",
+          "desc": "MWAIT 0x00",
+          "latency_us": 2,
+          "disable": 0,
+          "usage": 68149,
+          "time_us": 10434839
+        },
+        "state2": {
+          "name": "C1E",
+          "desc": "MWAIT 0x01",
+          "latency_us": 10,
+          "disable": 0,
+          "usage": 774148,
+          "time_us": 15507874299
+        },
+        "state3": {
+          "name": "C6",
+          "desc": "MWAIT 0x20",
+          "latency_us": 92,
+          "disable": 1,
+          "usage": 142370,
+          "time_us": 1979606597
+        }
+      }
+    }
+  }
+}

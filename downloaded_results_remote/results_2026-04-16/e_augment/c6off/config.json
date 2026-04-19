@@ -1,0 +1,10 @@
+{
+  "cmd": "/proj/cpu-utilization-PG0/gan_venv/bin/python3 /users/sorendu/pradyut/workload/augment_train.py --epochs 3 --batch_size 128 --num_workers 8 --output_dir /users/sorendu/pradyut/experiments/results/e_augment/c6off/aug_output",
+  "output": "/users/sorendu/pradyut/experiments/results/e_augment/c6off",
+  "rapl_interval_ms": 500.0,
+  "gpu_interval_ms": 500.0,
+  "cstate_interval_ms": 500.0,
+  "cpuidle_snapshot": true,
+  "msr_snapshot": true,
+  "trace_idle": true
+}

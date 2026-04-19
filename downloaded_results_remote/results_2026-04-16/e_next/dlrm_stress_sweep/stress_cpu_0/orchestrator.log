@@ -1,0 +1,2 @@
+[ftrace_sampler] Parsed 13466 idle events -> /users/sorendu/pradyut/experiments/results/e_next/dlrm_stress_sweep/stress_cpu_0/idle_events.csv
+[orchestrator] Done. Duration=24.8s  returncode=0

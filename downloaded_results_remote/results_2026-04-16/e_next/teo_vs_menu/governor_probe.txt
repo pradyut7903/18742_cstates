@@ -1,0 +1,8 @@
+# 2026-04-16T08:55:47-05:00
+current_driver:
+intel_idle
+
+available_governors:
+ladder menu teo 
+
+governor_path: /sys/devices/system/cpu/cpuidle/current_governor

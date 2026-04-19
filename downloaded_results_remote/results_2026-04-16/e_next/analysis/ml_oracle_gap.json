@@ -1,0 +1,20 @@
+{
+  "whisper": {
+    "events": 11029,
+    "shallow_miss_rate": 1.569,
+    "deep_mistake_rate": 9.103,
+    "ambiguous_fraction": 2.956
+  },
+  "yolo": {
+    "events": 36489,
+    "shallow_miss_rate": 1.59,
+    "deep_mistake_rate": 16.794,
+    "ambiguous_fraction": 5.566
+  },
+  "augment": {
+    "events": 208421,
+    "shallow_miss_rate": 4.549,
+    "deep_mistake_rate": 15.105,
+    "ambiguous_fraction": 3.053
+  }
+}

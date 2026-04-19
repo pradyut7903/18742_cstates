@@ -1,0 +1,356 @@
+2026-04-12 02:17:32,073 [INFO] Load generator starting: rate=2.00 req/s, duration=180s, prompt_len=[32,512], max_tokens=[64,256]
+2026-04-12 02:20:32,074 [INFO] Waiting for 351 in-flight requests to complete...
+2026-04-12 02:20:32,078 [INFO] req   56 | prompt=379 | max_tok=123 | arrival=25.258s | latency=7.653s | out=123 tok | OK
+2026-04-12 02:20:32,079 [INFO] req  302 | prompt= 83 | max_tok=254 | arrival=155.126s | latency=15.114s | out=254 tok | OK
+2026-04-12 02:20:32,079 [INFO] req  270 | prompt=190 | max_tok= 79 | arrival=132.810s | latency=4.296s | out= 79 tok | OK
+2026-04-12 02:20:32,079 [INFO] req  109 | prompt=500 | max_tok=122 | arrival=53.720s | latency=7.241s | out=122 tok | OK
+2026-04-12 02:20:32,079 [INFO] req  335 | prompt=298 | max_tok= 67 | arrival=171.612s | latency=5.508s | out= 67 tok | OK
+2026-04-12 02:20:32,079 [INFO] req  274 | prompt=336 | max_tok=108 | arrival=134.594s | latency=6.309s | out=108 tok | OK
+2026-04-12 02:20:32,079 [INFO] req  194 | prompt= 91 | max_tok= 87 | arrival=97.384s | latency=6.449s | out= 87 tok | OK
+2026-04-12 02:20:32,080 [INFO] req  208 | prompt=469 | max_tok= 70 | arrival=102.784s | latency=4.810s | out= 70 tok | OK
+2026-04-12 02:20:32,080 [INFO] req  213 | prompt= 89 | max_tok=213 | arrival=104.489s | latency=13.533s | out=213 tok | OK
+2026-04-12 02:20:32,080 [INFO] req  124 | prompt= 86 | max_tok=189 | arrival=62.915s | latency=13.949s | out=189 tok | OK
+2026-04-12 02:20:32,080 [INFO] req   61 | prompt=334 | max_tok= 80 | arrival=27.167s | latency=4.858s | out= 80 tok | OK
+2026-04-12 02:20:32,080 [INFO] req   19 | prompt=190 | max_tok=107 | arrival=7.847s | latency=7.195s | out=107 tok | OK
+2026-04-12 02:20:32,080 [INFO] req  142 | prompt= 35 | max_tok=136 | arrival=67.827s | latency=9.177s | out=136 tok | OK
+2026-04-12 02:20:32,080 [INFO] req   35 | prompt=504 | max_tok=105 | arrival=15.780s | latency=8.417s | out=105 tok | OK
+2026-04-12 02:20:32,081 [INFO] req  282 | prompt=480 | max_tok=226 | arrival=139.185s | latency=12.482s | out=226 tok | OK
+2026-04-12 02:20:32,081 [INFO] req  168 | prompt=283 | max_tok=244 | arrival=79.290s | latency=14.846s | out=244 tok | OK
+2026-04-12 02:20:32,081 [INFO] req  320 | prompt=397 | max_tok=141 | arrival=166.110s | latency=10.217s | out=141 tok | OK
+2026-04-12 02:20:32,081 [INFO] req  156 | prompt=386 | max_tok=127 | arrival=75.413s | latency=8.139s | out=127 tok | OK
+2026-04-12 02:20:32,081 [INFO] req  221 | prompt=392 | max_tok=182 | arrival=109.462s | latency=11.675s | out=182 tok | OK
+2026-04-12 02:20:32,081 [INFO] req  218 | prompt=247 | max_tok= 93 | arrival=107.576s | latency=5.667s | out= 93 tok | OK
+2026-04-12 02:20:32,082 [INFO] req  248 | prompt=300 | max_tok=235 | arrival=123.046s | latency=13.336s | out=235 tok | OK
+2026-04-12 02:20:32,082 [INFO] req  305 | prompt=175 | max_tok= 71 | arrival=156.255s | latency=3.821s | out= 71 tok | OK
+2026-04-12 02:20:32,082 [INFO] req  178 | prompt=145 | max_tok=179 | arrival=87.216s | latency=10.825s | out=179 tok | OK
+2026-04-12 02:20:32,082 [INFO] req  151 | prompt=433 | max_tok=153 | arrival=74.005s | latency=9.869s | out=153 tok | OK
+2026-04-12 02:20:32,082 [INFO] req  181 | prompt=382 | max_tok=144 | arrival=88.810s | latency=8.743s | out=144 tok | OK
+2026-04-12 02:20:32,082 [INFO] req  247 | prompt=494 | max_tok=162 | arrival=121.901s | latency=8.317s | out=162 tok | OK
+2026-04-12 02:20:32,083 [INFO] req  228 | prompt=246 | max_tok= 92 | arrival=111.913s | latency=5.785s | out= 92 tok | OK
+2026-04-12 02:20:32,083 [INFO] req   82 | prompt= 99 | max_tok=171 | arrival=37.875s | latency=9.675s | out=171 tok | OK
+2026-04-12 02:20:32,083 [INFO] req  150 | prompt=187 | max_tok=163 | arrival=73.510s | latency=10.413s | out=163 tok | OK
+2026-04-12 02:20:32,083 [INFO] req    7 | prompt=294 | max_tok=149 | arrival=4.858s | latency=10.726s | out=149 tok | OK
+2026-04-12 02:20:32,083 [INFO] req  327 | prompt=356 | max_tok=129 | arrival=168.328s | latency=9.232s | out=129 tok | OK
+2026-04-12 02:20:32,083 [INFO] req  206 | prompt=442 | max_tok=213 | arrival=101.587s | latency=13.308s | out=213 tok | OK
+2026-04-12 02:20:32,083 [INFO] req   33 | prompt= 75 | max_tok=171 | arrival=15.006s | latency=11.819s | out=171 tok | OK
+2026-04-12 02:20:32,084 [INFO] req   29 | prompt= 49 | max_tok= 90 | arrival=10.776s | latency=5.447s | out= 90 tok | OK
+2026-04-12 02:20:32,084 [INFO] req  205 | prompt=150 | max_tok=110 | arrival=101.294s | latency=7.507s | out=110 tok | OK
+2026-04-12 02:20:32,084 [INFO] req  131 | prompt=472 | max_tok=241 | arrival=64.976s | latency=16.981s | out=241 tok | OK
+2026-04-12 02:20:32,084 [INFO] req  289 | prompt= 36 | max_tok=129 | arrival=144.744s | latency=7.325s | out=129 tok | OK
+2026-04-12 02:20:32,084 [INFO] req  287 | prompt= 42 | max_tok=140 | arrival=143.230s | latency=8.057s | out=140 tok | OK
+2026-04-12 02:20:32,084 [INFO] req  249 | prompt=440 | max_tok=161 | arrival=123.562s | latency=9.186s | out=161 tok | OK
+2026-04-12 02:20:32,085 [INFO] req  174 | prompt=112 | max_tok= 97 | arrival=84.930s | latency=5.782s | out= 97 tok | OK
+2026-04-12 02:20:32,085 [INFO] req  141 | prompt=488 | max_tok=144 | arrival=67.806s | latency=9.529s | out=144 tok | OK
+2026-04-12 02:20:32,085 [INFO] req  329 | prompt=288 | max_tok= 90 | arrival=169.101s | latency=5.950s | out= 90 tok | OK
+2026-04-12 02:20:32,085 [INFO] req   86 | prompt=467 | max_tok=113 | arrival=39.673s | latency=6.253s | out=113 tok | OK
+2026-04-12 02:20:32,085 [INFO] req  273 | prompt=149 | max_tok=239 | arrival=134.570s | latency=13.365s | out=239 tok | OK
+2026-04-12 02:20:32,085 [INFO] req   95 | prompt= 47 | max_tok= 87 | arrival=44.687s | latency=5.626s | out= 87 tok | OK
+2026-04-12 02:20:32,085 [INFO] req  314 | prompt=398 | max_tok=201 | arrival=163.912s | latency=14.223s | out=201 tok | OK
+2026-04-12 02:20:32,086 [INFO] req  258 | prompt=231 | max_tok=135 | arrival=127.370s | latency=7.749s | out=135 tok | OK
+2026-04-12 02:20:32,086 [INFO] req  129 | prompt=204 | max_tok= 92 | arrival=64.684s | latency=7.178s | out= 92 tok | OK
+2026-04-12 02:20:32,086 [INFO] req   18 | prompt=254 | max_tok= 89 | arrival=7.686s | latency=6.262s | out= 89 tok | OK
+2026-04-12 02:20:32,086 [INFO] req  253 | prompt=449 | max_tok=226 | arrival=124.520s | latency=12.467s | out=226 tok | OK
+2026-04-12 02:20:32,086 [INFO] req   98 | prompt= 53 | max_tok=101 | arrival=47.007s | latency=6.478s | out=101 tok | OK
+2026-04-12 02:20:32,086 [INFO] req   68 | prompt=104 | max_tok=249 | arrival=30.965s | latency=14.171s | out=249 tok | OK
+2026-04-12 02:20:32,087 [INFO] req   46 | prompt=270 | max_tok=150 | arrival=19.844s | latency=9.010s | out=150 tok | OK
+2026-04-12 02:20:32,087 [INFO] req  123 | prompt= 89 | max_tok=136 | arrival=62.793s | latency=10.023s | out=136 tok | OK
+2026-04-12 02:20:32,087 [INFO] req  317 | prompt= 81 | max_tok=184 | arrival=164.977s | latency=13.255s | out=184 tok | OK
+2026-04-12 02:20:32,087 [INFO] req  197 | prompt=239 | max_tok=121 | arrival=98.659s | latency=8.630s | out=121 tok | OK
+2026-04-12 02:20:32,087 [INFO] req  190 | prompt=326 | max_tok=156 | arrival=94.771s | latency=10.399s | out=156 tok | OK
+2026-04-12 02:20:32,087 [INFO] req  158 | prompt=413 | max_tok=247 | arrival=75.899s | latency=14.662s | out=247 tok | OK
+2026-04-12 02:20:32,087 [INFO] req  333 | prompt=197 | max_tok= 89 | arrival=171.298s | latency=7.036s | out= 89 tok | OK
+2026-04-12 02:20:32,088 [INFO] req  196 | prompt= 78 | max_tok=151 | arrival=97.985s | latency=10.328s | out=151 tok | OK
+2026-04-12 02:20:32,088 [INFO] req  202 | prompt=352 | max_tok=256 | arrival=100.731s | latency=17.292s | out=256 tok | OK
+2026-04-12 02:20:32,088 [INFO] req  264 | prompt=477 | max_tok=187 | arrival=131.690s | latency=11.051s | out=187 tok | OK
+2026-04-12 02:20:32,088 [INFO] req  293 | prompt=231 | max_tok=117 | arrival=147.270s | latency=6.491s | out=117 tok | OK
+2026-04-12 02:20:32,088 [INFO] req  232 | prompt=254 | max_tok=162 | arrival=115.530s | latency=10.379s | out=162 tok | OK
+2026-04-12 02:20:32,088 [INFO] req  173 | prompt= 56 | max_tok= 82 | arrival=82.251s | latency=4.101s | out= 82 tok | OK
+2026-04-12 02:20:32,088 [INFO] req   62 | prompt=410 | max_tok= 72 | arrival=27.367s | latency=3.984s | out= 72 tok | OK
+2026-04-12 02:20:32,088 [INFO] req    6 | prompt=407 | max_tok=188 | arrival=4.664s | latency=14.785s | out=188 tok | OK
+2026-04-12 02:20:32,088 [INFO] req   49 | prompt=196 | max_tok= 86 | arrival=20.312s | latency=4.982s | out= 86 tok | OK
+2026-04-12 02:20:32,088 [INFO] req  275 | prompt=125 | max_tok=158 | arrival=135.069s | latency=8.686s | out=158 tok | OK
+2026-04-12 02:20:32,088 [INFO] req  140 | prompt=141 | max_tok=112 | arrival=67.643s | latency=7.491s | out=112 tok | OK
+2026-04-12 02:20:32,089 [INFO] req   28 | prompt=299 | max_tok=152 | arrival=10.577s | latency=11.234s | out=152 tok | OK
+2026-04-12 02:20:32,089 [INFO] req   73 | prompt=490 | max_tok=127 | arrival=32.063s | latency=7.375s | out=127 tok | OK
+2026-04-12 02:20:32,089 [INFO] req  200 | prompt=294 | max_tok= 85 | arrival=100.508s | latency=6.451s | out= 85 tok | OK
+2026-04-12 02:20:32,089 [INFO] req  334 | prompt= 71 | max_tok= 76 | arrival=171.510s | latency=6.000s | out= 76 tok | OK
+2026-04-12 02:20:32,089 [INFO] req  100 | prompt=272 | max_tok=160 | arrival=48.170s | latency=10.040s | out=160 tok | OK
+2026-04-12 02:20:32,089 [INFO] req  184 | prompt=337 | max_tok=116 | arrival=90.818s | latency=7.121s | out=116 tok | OK
+2026-04-12 02:20:32,089 [INFO] req  102 | prompt=166 | max_tok= 89 | arrival=48.488s | latency=5.292s | out= 89 tok | OK
+2026-04-12 02:20:32,089 [INFO] req   60 | prompt= 99 | max_tok=176 | arrival=26.940s | latency=10.016s | out=176 tok | OK
+2026-04-12 02:20:32,089 [INFO] req  224 | prompt=229 | max_tok= 97 | arrival=109.902s | latency=5.583s | out= 97 tok | OK
+2026-04-12 02:20:32,089 [INFO] req  324 | prompt=373 | max_tok=177 | arrival=167.461s | latency=12.267s | out=177 tok | OK
+2026-04-12 02:20:32,090 [INFO] req  132 | prompt=106 | max_tok=118 | arrival=65.127s | latency=8.443s | out=118 tok | OK
+2026-04-12 02:20:32,090 [INFO] req  217 | prompt=295 | max_tok=185 | arrival=106.992s | latency=11.906s | out=185 tok | OK
+2026-04-12 02:20:32,090 [INFO] req  201 | prompt=406 | max_tok=225 | arrival=100.722s | latency=14.448s | out=225 tok | OK
+2026-04-12 02:20:32,090 [INFO] req  163 | prompt= 66 | max_tok=119 | arrival=78.410s | latency=6.999s | out=119 tok | OK
+2026-04-12 02:20:32,090 [INFO] req   17 | prompt= 68 | max_tok=154 | arrival=7.365s | latency=11.538s | out=154 tok | OK
+2026-04-12 02:20:32,090 [INFO] req  244 | prompt=328 | max_tok=125 | arrival=119.348s | latency=7.014s | out=125 tok | OK
+2026-04-12 02:20:32,090 [INFO] req  309 | prompt=344 | max_tok= 80 | arrival=160.692s | latency=4.584s | out= 80 tok | OK
+2026-04-12 02:20:32,090 [INFO] req   84 | prompt=495 | max_tok=125 | arrival=38.430s | latency=6.704s | out=125 tok | OK
+2026-04-12 02:20:32,090 [INFO] req  187 | prompt=298 | max_tok=148 | arrival=92.720s | latency=9.685s | out=148 tok | OK
+2026-04-12 02:20:32,090 [INFO] req  231 | prompt=244 | max_tok=245 | arrival=115.493s | latency=14.092s | out=245 tok | OK
+2026-04-12 02:20:32,091 [INFO] req  225 | prompt=402 | max_tok= 99 | arrival=110.002s | latency=5.789s | out= 99 tok | OK
+2026-04-12 02:20:32,091 [INFO] req  207 | prompt= 39 | max_tok=239 | arrival=101.694s | latency=15.407s | out=239 tok | OK
+2026-04-12 02:20:32,091 [INFO] req  304 | prompt=338 | max_tok=130 | arrival=155.968s | latency=7.084s | out=130 tok | OK
+2026-04-12 02:20:32,091 [INFO] req  177 | prompt=474 | max_tok=218 | arrival=86.743s | latency=13.109s | out=218 tok | OK
+2026-04-12 02:20:32,091 [INFO] req  153 | prompt= 61 | max_tok= 90 | arrival=74.635s | latency=6.365s | out= 90 tok | OK
+2026-04-12 02:20:32,091 [INFO] req   59 | prompt=351 | max_tok=147 | arrival=26.855s | latency=8.628s | out=147 tok | OK
+2026-04-12 02:20:32,091 [INFO] req  271 | prompt= 51 | max_tok=147 | arrival=133.295s | latency=8.148s | out=147 tok | OK
+2026-04-12 02:20:32,091 [INFO] req  198 | prompt=183 | max_tok=149 | arrival=100.068s | latency=10.628s | out=149 tok | OK
+2026-04-12 02:20:32,091 [INFO] req  130 | prompt=185 | max_tok=123 | arrival=64.920s | latency=8.966s | out=123 tok | OK
+2026-04-12 02:20:32,091 [INFO] req  306 | prompt=495 | max_tok=158 | arrival=158.220s | latency=9.725s | out=158 tok | OK
+2026-04-12 02:20:32,092 [INFO] req  186 | prompt=494 | max_tok= 92 | arrival=91.167s | latency=5.646s | out= 92 tok | OK
+2026-04-12 02:20:32,092 [INFO] req    5 | prompt=272 | max_tok=135 | arrival=4.120s | latency=9.927s | out=135 tok | OK
+2026-04-12 02:20:32,092 [INFO] req  135 | prompt=238 | max_tok=178 | arrival=65.278s | latency=12.295s | out=178 tok | OK
+2026-04-12 02:20:32,092 [INFO] req   42 | prompt=192 | max_tok= 68 | arrival=18.166s | latency=5.169s | out= 68 tok | OK
+2026-04-12 02:20:32,092 [INFO] req  272 | prompt=474 | max_tok= 93 | arrival=134.074s | latency=5.733s | out= 93 tok | OK
+2026-04-12 02:20:32,092 [INFO] req  220 | prompt= 80 | max_tok=201 | arrival=108.870s | latency=12.699s | out=201 tok | OK
+2026-04-12 02:20:32,092 [INFO] req  284 | prompt=209 | max_tok=161 | arrival=140.377s | latency=8.827s | out=161 tok | OK
+2026-04-12 02:20:32,092 [INFO] req   27 | prompt=258 | max_tok=200 | arrival=10.295s | latency=14.130s | out=200 tok | OK
+2026-04-12 02:20:32,092 [INFO] req  252 | prompt= 52 | max_tok= 86 | arrival=124.510s | latency=4.360s | out= 86 tok | OK
+2026-04-12 02:20:32,092 [INFO] req  182 | prompt=132 | max_tok=193 | arrival=89.447s | latency=11.824s | out=193 tok | OK
+2026-04-12 02:20:32,092 [INFO] req   55 | prompt= 93 | max_tok=151 | arrival=25.164s | latency=8.978s | out=151 tok | OK
+2026-04-12 02:20:32,093 [INFO] req  180 | prompt=378 | max_tok= 80 | arrival=87.824s | latency=4.716s | out= 80 tok | OK
+2026-04-12 02:20:32,093 [INFO] req  318 | prompt=245 | max_tok= 64 | arrival=165.537s | latency=4.408s | out= 64 tok | OK
+2026-04-12 02:20:32,093 [INFO] req  291 | prompt=364 | max_tok=150 | arrival=147.109s | latency=8.823s | out=150 tok | OK
+2026-04-12 02:20:32,093 [INFO] req   83 | prompt=181 | max_tok=224 | arrival=38.250s | latency=13.020s | out=224 tok | OK
+2026-04-12 02:20:32,093 [INFO] req  136 | prompt=418 | max_tok=139 | arrival=65.456s | latency=9.679s | out=139 tok | OK
+2026-04-12 02:20:32,093 [INFO] req   85 | prompt=337 | max_tok=120 | arrival=38.607s | latency=6.272s | out=120 tok | OK
+2026-04-12 02:20:32,093 [INFO] req  161 | prompt=267 | max_tok=189 | arrival=77.859s | latency=11.382s | out=189 tok | OK
+2026-04-12 02:20:32,093 [INFO] req   16 | prompt=229 | max_tok=126 | arrival=7.246s | latency=8.549s | out=126 tok | OK
+2026-04-12 02:20:32,093 [INFO] req  126 | prompt=161 | max_tok=109 | arrival=64.137s | latency=8.580s | out=109 tok | OK
+2026-04-12 02:20:32,093 [INFO] req   58 | prompt= 41 | max_tok=210 | arrival=26.084s | latency=12.128s | out=210 tok | OK
+2026-04-12 02:20:32,094 [INFO] req   30 | prompt=243 | max_tok=193 | arrival=10.841s | latency=13.449s | out=193 tok | OK
+2026-04-12 02:20:32,094 [INFO] req  134 | prompt=373 | max_tok= 74 | arrival=65.273s | latency=5.701s | out= 74 tok | OK
+2026-04-12 02:20:32,094 [INFO] req  148 | prompt=333 | max_tok=187 | arrival=72.379s | latency=11.845s | out=187 tok | OK
+2026-04-12 02:20:32,094 [INFO] req  188 | prompt= 93 | max_tok=204 | arrival=93.015s | latency=13.492s | out=204 tok | OK
+2026-04-12 02:20:32,094 [INFO] req  326 | prompt=448 | max_tok=100 | arrival=168.321s | latency=6.830s | out=100 tok | OK
+2026-04-12 02:20:32,094 [INFO] req  162 | prompt=298 | max_tok=166 | arrival=78.336s | latency=10.114s | out=166 tok | OK
+2026-04-12 02:20:32,094 [INFO] req  216 | prompt=367 | max_tok=161 | arrival=105.875s | latency=9.346s | out=161 tok | OK
+2026-04-12 02:20:32,094 [INFO] req  125 | prompt=163 | max_tok=151 | arrival=63.986s | latency=11.380s | out=151 tok | OK
+2026-04-12 02:20:32,094 [INFO] req  147 | prompt=186 | max_tok=218 | arrival=71.688s | latency=13.387s | out=218 tok | OK
+2026-04-12 02:20:32,094 [INFO] req   45 | prompt=483 | max_tok= 93 | arrival=18.885s | latency=6.070s | out= 93 tok | OK
+2026-04-12 02:20:32,095 [INFO] req  233 | prompt=471 | max_tok=155 | arrival=115.755s | latency=9.895s | out=155 tok | OK
+2026-04-12 02:20:32,095 [INFO] req  226 | prompt=316 | max_tok=152 | arrival=110.697s | latency=9.648s | out=152 tok | OK
+2026-04-12 02:20:32,095 [INFO] req  167 | prompt=331 | max_tok=204 | arrival=79.247s | latency=12.488s | out=204 tok | OK
+2026-04-12 02:20:32,095 [INFO] req  257 | prompt=242 | max_tok=223 | arrival=125.342s | latency=11.924s | out=223 tok | OK
+2026-04-12 02:20:32,095 [INFO] req    4 | prompt=278 | max_tok= 88 | arrival=3.596s | latency=7.233s | out= 88 tok | OK
+2026-04-12 02:20:32,095 [INFO] req  164 | prompt= 48 | max_tok=103 | arrival=79.061s | latency=6.225s | out=103 tok | OK
+2026-04-12 02:20:32,095 [INFO] req  265 | prompt=356 | max_tok=104 | arrival=131.697s | latency=6.425s | out=104 tok | OK
+2026-04-12 02:20:32,095 [INFO] req  251 | prompt=281 | max_tok=225 | arrival=124.190s | latency=12.589s | out=225 tok | OK
+2026-04-12 02:20:32,095 [INFO] req   26 | prompt=415 | max_tok=215 | arrival=9.638s | latency=15.183s | out=215 tok | OK
+2026-04-12 02:20:32,095 [INFO] req  137 | prompt=505 | max_tok=161 | arrival=65.891s | latency=11.025s | out=161 tok | OK
+2026-04-12 02:20:32,095 [INFO] req  157 | prompt=119 | max_tok=196 | arrival=75.700s | latency=11.690s | out=196 tok | OK
+2026-04-12 02:20:32,096 [INFO] req  283 | prompt=287 | max_tok=212 | arrival=139.844s | latency=11.685s | out=212 tok | OK
+2026-04-12 02:20:32,096 [INFO] req  230 | prompt=290 | max_tok=199 | arrival=115.231s | latency=12.022s | out=199 tok | OK
+2026-04-12 02:20:32,096 [INFO] req  223 | prompt=137 | max_tok=234 | arrival=109.572s | latency=14.344s | out=234 tok | OK
+2026-04-12 02:20:32,096 [INFO] req  295 | prompt=418 | max_tok=183 | arrival=148.835s | latency=10.313s | out=183 tok | OK
+2026-04-12 02:20:32,096 [INFO] req  240 | prompt=175 | max_tok=144 | arrival=118.183s | latency=8.220s | out=144 tok | OK
+2026-04-12 02:20:32,096 [INFO] req   37 | prompt=427 | max_tok= 75 | arrival=16.700s | latency=6.172s | out= 75 tok | OK
+2026-04-12 02:20:32,096 [INFO] req   41 | prompt=233 | max_tok=221 | arrival=18.094s | latency=14.600s | out=221 tok | OK
+2026-04-12 02:20:32,096 [INFO] req  325 | prompt= 87 | max_tok=117 | arrival=167.624s | latency=7.860s | out=117 tok | OK
+2026-04-12 02:20:32,096 [INFO] req  222 | prompt= 65 | max_tok=182 | arrival=109.509s | latency=11.631s | out=182 tok | OK
+2026-04-12 02:20:32,096 [INFO] req   15 | prompt=475 | max_tok=207 | arrival=6.614s | latency=15.599s | out=207 tok | OK
+2026-04-12 02:20:32,097 [INFO] req  307 | prompt=445 | max_tok=153 | arrival=159.600s | latency=9.771s | out=153 tok | OK
+2026-04-12 02:20:32,097 [INFO] req  294 | prompt=284 | max_tok=186 | arrival=148.093s | latency=10.630s | out=186 tok | OK
+2026-04-12 02:20:32,097 [INFO] req   72 | prompt=292 | max_tok=155 | arrival=31.799s | latency=9.024s | out=155 tok | OK
+2026-04-12 02:20:32,097 [INFO] req  114 | prompt=379 | max_tok= 91 | arrival=56.401s | latency=5.154s | out= 91 tok | OK
+2026-04-12 02:20:32,097 [INFO] req  189 | prompt=488 | max_tok=244 | arrival=93.687s | latency=15.672s | out=244 tok | OK
+2026-04-12 02:20:32,097 [INFO] req   69 | prompt=256 | max_tok=215 | arrival=31.302s | latency=12.138s | out=215 tok | OK
+2026-04-12 02:20:32,097 [INFO] req   36 | prompt=509 | max_tok=228 | arrival=16.534s | latency=15.234s | out=228 tok | OK
+2026-04-12 02:20:32,097 [INFO] req  179 | prompt=438 | max_tok= 87 | arrival=87.552s | latency=5.369s | out= 87 tok | OK
+2026-04-12 02:20:32,097 [INFO] req  292 | prompt=100 | max_tok=179 | arrival=147.255s | latency=10.309s | out=179 tok | OK
+2026-04-12 02:20:32,097 [INFO] req  133 | prompt=251 | max_tok= 86 | arrival=65.228s | latency=6.344s | out= 86 tok | OK
+2026-04-12 02:20:32,097 [INFO] req  269 | prompt=273 | max_tok=150 | arrival=132.485s | latency=8.539s | out=150 tok | OK
+2026-04-12 02:20:32,097 [INFO] req   44 | prompt=376 | max_tok= 95 | arrival=18.417s | latency=6.454s | out= 95 tok | OK
+2026-04-12 02:20:32,098 [INFO] req  278 | prompt=442 | max_tok=187 | arrival=137.760s | latency=10.655s | out=187 tok | OK
+2026-04-12 02:20:32,098 [INFO] req  185 | prompt=287 | max_tok=124 | arrival=91.064s | latency=7.431s | out=124 tok | OK
+2026-04-12 02:20:32,098 [INFO] req  122 | prompt=394 | max_tok=180 | arrival=62.288s | latency=13.030s | out=180 tok | OK
+2026-04-12 02:20:32,098 [INFO] req  195 | prompt= 47 | max_tok=196 | arrival=97.979s | latency=13.336s | out=196 tok | OK
+2026-04-12 02:20:32,098 [INFO] req  299 | prompt= 67 | max_tok= 86 | arrival=153.993s | latency=5.157s | out= 86 tok | OK
+2026-04-12 02:20:32,098 [INFO] req  149 | prompt=387 | max_tok= 89 | arrival=72.928s | latency=5.712s | out= 89 tok | OK
+2026-04-12 02:20:32,098 [INFO] req  203 | prompt= 97 | max_tok=189 | arrival=101.254s | latency=12.494s | out=189 tok | OK
+2026-04-12 02:20:32,098 [INFO] req    3 | prompt=385 | max_tok=210 | arrival=2.034s | latency=14.087s | out=210 tok | OK
+2026-04-12 02:20:32,098 [INFO] req  263 | prompt=101 | max_tok=200 | arrival=131.176s | latency=11.722s | out=200 tok | OK
+2026-04-12 02:20:32,098 [INFO] req  143 | prompt=461 | max_tok= 83 | arrival=68.612s | latency=5.226s | out= 83 tok | OK
+2026-04-12 02:20:32,098 [INFO] req   25 | prompt=432 | max_tok=102 | arrival=9.627s | latency=6.692s | out=102 tok | OK
+2026-04-12 02:20:32,098 [INFO] req  285 | prompt=178 | max_tok=177 | arrival=142.185s | latency=10.017s | out=177 tok | OK
+2026-04-12 02:20:32,098 [INFO] req  169 | prompt=493 | max_tok=249 | arrival=79.381s | latency=14.999s | out=249 tok | OK
+2026-04-12 02:20:32,098 [INFO] req  241 | prompt=103 | max_tok=107 | arrival=118.313s | latency=5.846s | out=107 tok | OK
+2026-04-12 02:20:32,098 [INFO] req  175 | prompt= 35 | max_tok=174 | arrival=85.078s | latency=10.882s | out=174 tok | OK
+2026-04-12 02:20:32,099 [INFO] req  236 | prompt=409 | max_tok=181 | arrival=115.982s | latency=10.747s | out=181 tok | OK
+2026-04-12 02:20:32,099 [INFO] req  212 | prompt=353 | max_tok=218 | arrival=103.495s | latency=13.662s | out=218 tok | OK
+2026-04-12 02:20:32,099 [INFO] req  303 | prompt=427 | max_tok=205 | arrival=155.523s | latency=12.377s | out=205 tok | OK
+2026-04-12 02:20:32,099 [INFO] req   43 | prompt=403 | max_tok=203 | arrival=18.193s | latency=12.628s | out=203 tok | OK
+2026-04-12 02:20:32,099 [INFO] req  171 | prompt=511 | max_tok=217 | arrival=80.159s | latency=12.330s | out=217 tok | OK
+2026-04-12 02:20:32,099 [INFO] req  128 | prompt=456 | max_tok= 76 | arrival=64.504s | latency=6.468s | out= 76 tok | OK
+2026-04-12 02:20:32,099 [INFO] req  259 | prompt=147 | max_tok=179 | arrival=127.577s | latency=9.850s | out=179 tok | OK
+2026-04-12 02:20:32,099 [INFO] req  214 | prompt=426 | max_tok=225 | arrival=105.614s | latency=14.550s | out=225 tok | OK
+2026-04-12 02:20:32,099 [INFO] req  166 | prompt=490 | max_tok=182 | arrival=79.199s | latency=11.009s | out=182 tok | OK
+2026-04-12 02:20:32,099 [INFO] req  176 | prompt=358 | max_tok=164 | arrival=85.699s | latency=10.415s | out=164 tok | OK
+2026-04-12 02:20:32,099 [INFO] req   66 | prompt=508 | max_tok=176 | arrival=30.081s | latency=10.575s | out=176 tok | OK
+2026-04-12 02:20:32,099 [INFO] req  191 | prompt=345 | max_tok=254 | arrival=95.102s | latency=16.630s | out=254 tok | OK
+2026-04-12 02:20:32,099 [INFO] req   14 | prompt=294 | max_tok= 93 | arrival=6.271s | latency=6.972s | out= 93 tok | OK
+2026-04-12 02:20:32,099 [INFO] req   96 | prompt=461 | max_tok= 93 | arrival=45.212s | latency=5.909s | out= 93 tok | OK
+2026-04-12 02:20:32,100 [INFO] req  319 | prompt=158 | max_tok=194 | arrival=166.061s | latency=13.768s | out=194 tok | OK
+2026-04-12 02:20:32,100 [INFO] req  145 | prompt=363 | max_tok= 83 | arrival=70.436s | latency=5.943s | out= 83 tok | OK
+2026-04-12 02:20:32,100 [INFO] req   32 | prompt=308 | max_tok=186 | arrival=14.183s | latency=12.722s | out=186 tok | OK
+2026-04-12 02:20:32,100 [INFO] req  101 | prompt=481 | max_tok= 66 | arrival=48.269s | latency=4.070s | out= 66 tok | OK
+2026-04-12 02:20:32,100 [INFO] req   12 | prompt=358 | max_tok=214 | arrival=6.024s | latency=16.397s | out=214 tok | OK
+2026-04-12 02:20:32,100 [INFO] req  105 | prompt=232 | max_tok=102 | arrival=51.299s | latency=6.369s | out=102 tok | OK
+2026-04-12 02:20:32,100 [INFO] req  199 | prompt=279 | max_tok=241 | arrival=100.103s | latency=16.476s | out=241 tok | OK
+2026-04-12 02:20:32,100 [INFO] req  288 | prompt=334 | max_tok=185 | arrival=144.525s | latency=10.303s | out=185 tok | OK
+2026-04-12 02:20:32,100 [INFO] req  298 | prompt=331 | max_tok=214 | arrival=152.271s | latency=12.077s | out=214 tok | OK
+2026-04-12 02:20:32,100 [INFO] req   51 | prompt=252 | max_tok=115 | arrival=22.979s | latency=6.617s | out=115 tok | OK
+2026-04-12 02:20:32,100 [INFO] req   67 | prompt=326 | max_tok=178 | arrival=30.919s | latency=10.678s | out=178 tok | OK
+2026-04-12 02:20:32,100 [INFO] req  160 | prompt=253 | max_tok=167 | arrival=76.422s | latency=9.527s | out=167 tok | OK
+2026-04-12 02:20:32,100 [INFO] req   90 | prompt= 87 | max_tok=164 | arrival=41.739s | latency=9.482s | out=164 tok | OK
+2026-04-12 02:20:32,100 [INFO] req    2 | prompt=128 | max_tok= 82 | arrival=1.308s | latency=4.405s | out= 82 tok | OK
+2026-04-12 02:20:32,100 [INFO] req  296 | prompt=505 | max_tok=210 | arrival=149.564s | latency=11.763s | out=210 tok | OK
+2026-04-12 02:20:32,100 [INFO] req  237 | prompt=499 | max_tok=143 | arrival=117.127s | latency=8.656s | out=143 tok | OK
+2026-04-12 02:20:32,101 [INFO] req   24 | prompt=147 | max_tok=195 | arrival=9.544s | latency=14.150s | out=195 tok | OK
+2026-04-12 02:20:32,101 [INFO] req   64 | prompt=357 | max_tok= 83 | arrival=27.972s | latency=5.149s | out= 83 tok | OK
+2026-04-12 02:20:32,101 [INFO] req  276 | prompt=379 | max_tok=159 | arrival=135.988s | latency=8.895s | out=159 tok | OK
+2026-04-12 02:20:32,101 [INFO] req  192 | prompt=439 | max_tok=247 | arrival=95.477s | latency=16.093s | out=247 tok | OK
+2026-04-12 02:20:32,101 [INFO] req  280 | prompt=327 | max_tok= 75 | arrival=138.767s | latency=4.129s | out= 75 tok | OK
+2026-04-12 02:20:32,101 [INFO] req  268 | prompt=417 | max_tok=255 | arrival=132.319s | latency=14.184s | out=255 tok | OK
+2026-04-12 02:20:32,101 [INFO] req  172 | prompt= 75 | max_tok=112 | arrival=80.881s | latency=5.621s | out=112 tok | OK
+2026-04-12 02:20:32,101 [INFO] req  146 | prompt=417 | max_tok=238 | arrival=70.559s | latency=14.641s | out=238 tok | OK
+2026-04-12 02:20:32,101 [INFO] req  183 | prompt=387 | max_tok=237 | arrival=89.514s | latency=15.306s | out=237 tok | OK
+2026-04-12 02:20:32,101 [INFO] req   74 | prompt=440 | max_tok=148 | arrival=32.299s | latency=8.359s | out=148 tok | OK
+2026-04-12 02:20:32,101 [INFO] req  118 | prompt=439 | max_tok= 67 | arrival=60.555s | latency=5.753s | out= 67 tok | OK
+2026-04-12 02:20:32,101 [INFO] req  267 | prompt=232 | max_tok=225 | arrival=132.021s | latency=12.865s | out=225 tok | OK
+2026-04-12 02:20:32,101 [INFO] req   38 | prompt=473 | max_tok=120 | arrival=17.163s | latency=8.546s | out=120 tok | OK
+2026-04-12 02:20:32,101 [INFO] req   99 | prompt=512 | max_tok=214 | arrival=47.136s | latency=12.981s | out=214 tok | OK
+2026-04-12 02:20:32,101 [INFO] req   13 | prompt=207 | max_tok=154 | arrival=6.233s | latency=11.234s | out=154 tok | OK
+2026-04-12 02:20:32,102 [INFO] req  170 | prompt=227 | max_tok=178 | arrival=79.670s | latency=10.377s | out=178 tok | OK
+2026-04-12 02:20:32,102 [INFO] req  111 | prompt=282 | max_tok=119 | arrival=54.730s | latency=6.824s | out=119 tok | OK
+2026-04-12 02:20:32,102 [INFO] req  246 | prompt=286 | max_tok=184 | arrival=121.265s | latency=9.554s | out=184 tok | OK
+2026-04-12 02:20:32,102 [INFO] req  243 | prompt=295 | max_tok=189 | arrival=119.294s | latency=9.978s | out=189 tok | OK
+2026-04-12 02:20:32,102 [INFO] req  115 | prompt= 35 | max_tok=250 | arrival=56.756s | latency=16.571s | out=250 tok | OK
+2026-04-12 02:20:32,102 [INFO] req   48 | prompt=324 | max_tok=133 | arrival=20.274s | latency=8.016s | out=133 tok | OK
+2026-04-12 02:20:32,102 [INFO] req  301 | prompt=494 | max_tok=190 | arrival=154.879s | latency=11.046s | out=190 tok | OK
+2026-04-12 02:20:32,102 [INFO] req  106 | prompt= 44 | max_tok=202 | arrival=52.166s | latency=12.028s | out=202 tok | OK
+2026-04-12 02:20:32,102 [INFO] req  254 | prompt= 69 | max_tok=118 | arrival=124.568s | latency=5.864s | out=118 tok | OK
+2026-04-12 02:20:32,102 [INFO] req  219 | prompt= 57 | max_tok=101 | arrival=108.128s | latency=6.042s | out=101 tok | OK
+2026-04-12 02:20:32,102 [INFO] req   57 | prompt=295 | max_tok= 98 | arrival=25.742s | latency=5.531s | out= 98 tok | OK
+2026-04-12 02:20:32,102 [INFO] req  120 | prompt=254 | max_tok=108 | arrival=60.897s | latency=8.410s | out=108 tok | OK
+2026-04-12 02:20:32,102 [INFO] req   93 | prompt=386 | max_tok=208 | arrival=43.742s | latency=13.116s | out=208 tok | OK
+2026-04-12 02:20:32,102 [INFO] req  127 | prompt=436 | max_tok=221 | arrival=64.393s | latency=16.410s | out=221 tok | OK
+2026-04-12 02:20:32,102 [INFO] req  250 | prompt=161 | max_tok=218 | arrival=123.919s | latency=12.075s | out=218 tok | OK
+2026-04-12 02:20:32,102 [INFO] req    1 | prompt=240 | max_tok=229 | arrival=1.168s | latency=14.956s | out=229 tok | OK
+2026-04-12 02:20:32,103 [INFO] req   53 | prompt=411 | max_tok=150 | arrival=23.901s | latency=9.092s | out=150 tok | OK
+2026-04-12 02:20:32,103 [INFO] req   23 | prompt=436 | max_tok=138 | arrival=9.404s | latency=10.829s | out=138 tok | OK
+2026-04-12 02:20:32,103 [INFO] req  107 | prompt=429 | max_tok= 89 | arrival=53.031s | latency=5.719s | out= 89 tok | OK
+2026-04-12 02:20:32,103 [INFO] req  238 | prompt=436 | max_tok=106 | arrival=117.672s | latency=5.895s | out=106 tok | OK
+2026-04-12 02:20:32,103 [INFO] req  154 | prompt=111 | max_tok=144 | arrival=74.844s | latency=9.081s | out=144 tok | OK
+2026-04-12 02:20:32,103 [INFO] req  290 | prompt=156 | max_tok= 68 | arrival=145.031s | latency=3.834s | out= 68 tok | OK
+2026-04-12 02:20:32,103 [INFO] req  261 | prompt= 68 | max_tok=256 | arrival=128.879s | latency=14.583s | out=256 tok | OK
+2026-04-12 02:20:32,103 [INFO] req   89 | prompt=438 | max_tok=235 | arrival=41.145s | latency=14.013s | out=235 tok | OK
+2026-04-12 02:20:32,103 [INFO] req  215 | prompt=251 | max_tok=102 | arrival=105.657s | latency=6.635s | out=102 tok | OK
+2026-04-12 02:20:32,103 [INFO] req  239 | prompt=321 | max_tok=125 | arrival=118.156s | latency=7.449s | out=125 tok | OK
+2026-04-12 02:20:32,103 [INFO] req  245 | prompt=196 | max_tok=169 | arrival=120.912s | latency=8.771s | out=169 tok | OK
+2026-04-12 02:20:32,103 [INFO] req   87 | prompt=118 | max_tok= 95 | arrival=40.343s | latency=5.238s | out= 95 tok | OK
+2026-04-12 02:20:32,103 [INFO] req   88 | prompt=175 | max_tok=147 | arrival=40.436s | latency=8.329s | out=147 tok | OK
+2026-04-12 02:20:32,103 [INFO] req   77 | prompt=183 | max_tok= 84 | arrival=35.270s | latency=5.122s | out= 84 tok | OK
+2026-04-12 02:20:32,103 [INFO] req   11 | prompt= 64 | max_tok=251 | arrival=5.410s | latency=18.385s | out=251 tok | OK
+2026-04-12 02:20:32,103 [INFO] req  104 | prompt=478 | max_tok=197 | arrival=49.864s | latency=11.640s | out=197 tok | OK
+2026-04-12 02:20:32,104 [INFO] req  256 | prompt= 64 | max_tok=207 | arrival=125.330s | latency=11.272s | out=207 tok | OK
+2026-04-12 02:20:32,104 [INFO] req  159 | prompt=442 | max_tok=156 | arrival=76.102s | latency=9.026s | out=156 tok | OK
+2026-04-12 02:20:32,104 [INFO] req  262 | prompt=236 | max_tok=124 | arrival=130.214s | latency=7.365s | out=124 tok | OK
+2026-04-12 02:20:32,104 [INFO] req  211 | prompt=170 | max_tok=227 | arrival=103.453s | latency=14.521s | out=227 tok | OK
+2026-04-12 02:20:32,104 [INFO] req   92 | prompt=229 | max_tok=136 | arrival=43.696s | latency=8.415s | out=136 tok | OK
+2026-04-12 02:20:32,104 [INFO] req  103 | prompt=498 | max_tok= 87 | arrival=49.521s | latency=5.634s | out= 87 tok | OK
+2026-04-12 02:20:32,104 [INFO] req  229 | prompt=292 | max_tok=122 | arrival=113.531s | latency=7.790s | out=122 tok | OK
+2026-04-12 02:20:32,104 [INFO] req   22 | prompt=401 | max_tok=224 | arrival=8.727s | latency=16.095s | out=224 tok | OK
+2026-04-12 02:20:32,104 [INFO] req  108 | prompt=304 | max_tok=243 | arrival=53.198s | latency=16.427s | out=243 tok | OK
+2026-04-12 02:20:32,104 [INFO] req   50 | prompt=208 | max_tok=239 | arrival=21.438s | latency=13.563s | out=239 tok | OK
+2026-04-12 02:20:32,104 [INFO] req   31 | prompt=443 | max_tok=173 | arrival=11.529s | latency=12.167s | out=173 tok | OK
+2026-04-12 02:20:32,104 [INFO] req   94 | prompt= 34 | max_tok=244 | arrival=44.165s | latency=14.829s | out=244 tok | OK
+2026-04-12 02:20:32,104 [INFO] req   79 | prompt=383 | max_tok=204 | arrival=36.997s | latency=12.128s | out=204 tok | OK
+2026-04-12 02:20:32,104 [INFO] req  210 | prompt=503 | max_tok=218 | arrival=103.275s | latency=13.883s | out=218 tok | OK
+2026-04-12 02:20:32,104 [INFO] req   70 | prompt=164 | max_tok=157 | arrival=31.424s | latency=9.276s | out=157 tok | OK
+2026-04-12 02:20:32,105 [INFO] req   54 | prompt= 70 | max_tok= 82 | arrival=24.091s | latency=4.591s | out= 82 tok | OK
+2026-04-12 02:20:32,105 [INFO] req  312 | prompt= 58 | max_tok=135 | arrival=163.271s | latency=9.126s | out=135 tok | OK
+2026-04-12 02:20:32,105 [INFO] req  113 | prompt=103 | max_tok=186 | arrival=56.182s | latency=12.773s | out=186 tok | OK
+2026-04-12 02:20:32,105 [INFO] req  110 | prompt=276 | max_tok=191 | arrival=54.153s | latency=12.605s | out=191 tok | OK
+2026-04-12 02:20:32,105 [INFO] req  311 | prompt=245 | max_tok=222 | arrival=163.251s | latency=15.485s | out=222 tok | OK
+2026-04-12 02:20:32,105 [INFO] req  116 | prompt=119 | max_tok=244 | arrival=56.919s | latency=16.264s | out=244 tok | OK
+2026-04-12 02:20:32,105 [INFO] req  117 | prompt=239 | max_tok=154 | arrival=58.404s | latency=10.957s | out=154 tok | OK
+2026-04-12 02:20:32,105 [INFO] req  235 | prompt= 76 | max_tok=122 | arrival=115.800s | latency=7.527s | out=122 tok | OK
+2026-04-12 02:20:32,105 [INFO] req   10 | prompt=111 | max_tok=210 | arrival=5.299s | latency=16.082s | out=210 tok | OK
+2026-04-12 02:20:32,105 [INFO] req  165 | prompt=274 | max_tok=230 | arrival=79.180s | latency=14.042s | out=230 tok | OK
+2026-04-12 02:20:32,105 [INFO] req  138 | prompt=413 | max_tok=228 | arrival=67.357s | latency=15.343s | out=228 tok | OK
+2026-04-12 02:20:32,105 [INFO] req  255 | prompt=266 | max_tok= 97 | arrival=125.024s | latency=4.559s | out= 97 tok | OK
+2026-04-12 02:20:32,105 [INFO] req  281 | prompt=389 | max_tok=168 | arrival=138.891s | latency=9.193s | out=168 tok | OK
+2026-04-12 02:20:32,105 [INFO] req  308 | prompt=148 | max_tok=143 | arrival=160.375s | latency=9.087s | out=143 tok | OK
+2026-04-12 02:20:32,105 [INFO] req  234 | prompt=500 | max_tok= 89 | arrival=115.785s | latency=5.862s | out= 89 tok | OK
+2026-04-12 02:20:32,105 [INFO] req  193 | prompt=162 | max_tok=228 | arrival=95.638s | latency=14.758s | out=228 tok | OK
+2026-04-12 02:20:32,106 [INFO] req   52 | prompt=158 | max_tok=214 | arrival=23.538s | latency=12.144s | out=214 tok | OK
+2026-04-12 02:20:32,106 [INFO] req  297 | prompt=279 | max_tok=203 | arrival=150.075s | latency=11.203s | out=203 tok | OK
+2026-04-12 02:20:32,106 [INFO] req   97 | prompt=208 | max_tok=179 | arrival=45.269s | latency=11.181s | out=179 tok | OK
+2026-04-12 02:20:32,106 [INFO] req  266 | prompt=256 | max_tok= 95 | arrival=131.810s | latency=5.668s | out= 95 tok | OK
+2026-04-12 02:20:32,106 [INFO] req   78 | prompt= 89 | max_tok=118 | arrival=36.662s | latency=6.726s | out=118 tok | OK
+2026-04-12 02:20:32,106 [INFO] req  277 | prompt=161 | max_tok=111 | arrival=136.083s | latency=6.070s | out=111 tok | OK
+2026-04-12 02:20:32,106 [INFO] req   21 | prompt=334 | max_tok=199 | arrival=8.690s | latency=14.692s | out=199 tok | OK
+2026-04-12 02:20:32,106 [INFO] req  155 | prompt=194 | max_tok=134 | arrival=74.900s | latency=8.552s | out=134 tok | OK
+2026-04-12 02:20:32,106 [INFO] req    0 | prompt= 74 | max_tok=213 | arrival=0.000s | latency=11.035s | out=213 tok | OK
+2026-04-12 02:20:32,106 [INFO] req   63 | prompt=122 | max_tok=127 | arrival=27.825s | latency=7.124s | out=127 tok | OK
+2026-04-12 02:20:32,106 [INFO] req  286 | prompt=216 | max_tok=129 | arrival=143.158s | latency=7.607s | out=129 tok | OK
+2026-04-12 02:20:32,106 [INFO] req  112 | prompt=272 | max_tok= 68 | arrival=55.429s | latency=3.897s | out= 68 tok | OK
+2026-04-12 02:20:32,106 [INFO] req   76 | prompt=293 | max_tok= 91 | arrival=33.568s | latency=5.387s | out= 91 tok | OK
+2026-04-12 02:20:32,106 [INFO] req  313 | prompt=209 | max_tok= 85 | arrival=163.344s | latency=5.978s | out= 85 tok | OK
+2026-04-12 02:20:32,106 [INFO] req  121 | prompt=400 | max_tok=180 | arrival=61.876s | latency=13.199s | out=180 tok | OK
+2026-04-12 02:20:32,107 [INFO] req  242 | prompt=200 | max_tok=173 | arrival=118.542s | latency=9.327s | out=173 tok | OK
+2026-04-12 02:20:32,107 [INFO] req  152 | prompt=362 | max_tok=187 | arrival=74.184s | latency=11.223s | out=187 tok | OK
+2026-04-12 02:20:32,107 [INFO] req    9 | prompt=444 | max_tok=223 | arrival=5.092s | latency=17.069s | out=223 tok | OK
+2026-04-12 02:20:32,107 [INFO] req   47 | prompt=146 | max_tok=122 | arrival=20.008s | latency=6.899s | out=122 tok | OK
+2026-04-12 02:20:32,107 [INFO] req   91 | prompt= 42 | max_tok=212 | arrival=42.284s | latency=12.820s | out=212 tok | OK
+2026-04-12 02:20:32,107 [INFO] req   40 | prompt=511 | max_tok=192 | arrival=17.950s | latency=12.425s | out=192 tok | OK
+2026-04-12 02:20:32,107 [INFO] req  300 | prompt=421 | max_tok=148 | arrival=154.448s | latency=8.557s | out=148 tok | OK
+2026-04-12 02:20:32,107 [INFO] req   71 | prompt=244 | max_tok=245 | arrival=31.567s | latency=14.016s | out=245 tok | OK
+2026-04-12 02:20:32,107 [INFO] req  227 | prompt=154 | max_tok=186 | arrival=111.137s | latency=11.335s | out=186 tok | OK
+2026-04-12 02:20:32,107 [INFO] req   65 | prompt=413 | max_tok= 96 | arrival=29.337s | latency=5.571s | out= 96 tok | OK
+2026-04-12 02:20:32,107 [INFO] req  119 | prompt=170 | max_tok=224 | arrival=60.574s | latency=16.340s | out=224 tok | OK
+2026-04-12 02:20:32,107 [INFO] req   20 | prompt=484 | max_tok=148 | arrival=7.995s | latency=11.296s | out=148 tok | OK
+2026-04-12 02:20:32,107 [INFO] req   39 | prompt= 92 | max_tok=171 | arrival=17.573s | latency=11.321s | out=171 tok | OK
+2026-04-12 02:20:32,107 [INFO] req  260 | prompt=276 | max_tok=134 | arrival=127.845s | latency=7.607s | out=134 tok | OK
+2026-04-12 02:20:32,107 [INFO] req  209 | prompt=107 | max_tok= 73 | arrival=102.788s | latency=5.060s | out= 73 tok | OK
+2026-04-12 02:20:32,107 [INFO] req  204 | prompt=359 | max_tok=237 | arrival=101.265s | latency=15.694s | out=237 tok | OK
+2026-04-12 02:20:32,108 [INFO] req  310 | prompt=291 | max_tok=218 | arrival=161.877s | latency=14.704s | out=218 tok | OK
+2026-04-12 02:20:32,108 [INFO] req  139 | prompt=269 | max_tok= 99 | arrival=67.395s | latency=6.630s | out= 99 tok | OK
+2026-04-12 02:20:32,108 [INFO] req   75 | prompt=206 | max_tok=223 | arrival=32.313s | latency=12.162s | out=223 tok | OK
+2026-04-12 02:20:32,108 [INFO] req   34 | prompt=321 | max_tok= 69 | arrival=15.302s | latency=6.351s | out= 69 tok | OK
+2026-04-12 02:20:32,108 [INFO] req    8 | prompt= 76 | max_tok=171 | arrival=4.935s | latency=12.585s | out=171 tok | OK
+2026-04-12 02:20:32,108 [INFO] req   80 | prompt=186 | max_tok= 84 | arrival=37.060s | latency=5.127s | out= 84 tok | OK
+2026-04-12 02:20:32,108 [INFO] req  144 | prompt= 83 | max_tok= 74 | arrival=69.097s | latency=4.601s | out= 74 tok | OK
+2026-04-12 02:20:32,108 [INFO] req   81 | prompt=501 | max_tok=108 | arrival=37.731s | latency=5.911s | out=108 tok | OK
+2026-04-12 02:20:32,108 [INFO] req  279 | prompt=227 | max_tok=193 | arrival=138.471s | latency=10.974s | out=193 tok | OK
+2026-04-12 02:20:32,236 [INFO] req  316 | prompt=221 | max_tok=218 | arrival=164.975s | latency=15.186s | out=218 tok | OK
+2026-04-12 02:20:32,336 [INFO] req  321 | prompt=325 | max_tok=193 | arrival=166.836s | latency=13.426s | out=193 tok | OK
+2026-04-12 02:20:32,563 [INFO] req  315 | prompt= 35 | max_tok=231 | arrival=164.700s | latency=15.788s | out=231 tok | OK
+2026-04-12 02:20:33,204 [INFO] req  340 | prompt=217 | max_tok=109 | arrival=174.049s | latency=7.081s | out=109 tok | OK
+2026-04-12 02:20:33,288 [INFO] req  339 | prompt=503 | max_tok=118 | arrival=173.468s | latency=7.745s | out=118 tok | OK
+2026-04-12 02:20:33,448 [INFO] req  337 | prompt=248 | max_tok=145 | arrival=171.975s | latency=9.399s | out=145 tok | OK
+2026-04-12 02:20:33,488 [INFO] req  345 | prompt=117 | max_tok= 94 | arrival=176.002s | latency=5.412s | out= 94 tok | OK
+2026-04-12 02:20:33,806 [INFO] req  322 | prompt=231 | max_tok=228 | arrival=166.919s | latency=14.812s | out=228 tok | OK
+2026-04-12 02:20:33,858 [INFO] req  323 | prompt=406 | max_tok=228 | arrival=167.129s | latency=14.654s | out=228 tok | OK
+2026-04-12 02:20:34,208 [INFO] req  344 | prompt=443 | max_tok=110 | arrival=175.824s | latency=6.308s | out=110 tok | OK
+2026-04-12 02:20:34,354 [INFO] req  328 | prompt=236 | max_tok=219 | arrival=168.634s | latency=13.645s | out=219 tok | OK
+2026-04-12 02:20:34,554 [INFO] req  331 | prompt=385 | max_tok=178 | arrival=170.798s | latency=11.681s | out=178 tok | OK
+2026-04-12 02:20:35,022 [INFO] req  346 | prompt= 32 | max_tok=118 | arrival=176.549s | latency=6.399s | out=118 tok | OK
+2026-04-12 02:20:35,343 [INFO] req  336 | prompt=495 | max_tok=186 | arrival=171.780s | latency=11.487s | out=186 tok | OK
+2026-04-12 02:20:36,550 [INFO] req  348 | prompt=337 | max_tok=148 | arrival=176.833s | latency=7.642s | out=148 tok | OK
+2026-04-12 02:20:36,949 [INFO] req  338 | prompt=494 | max_tok=209 | arrival=172.752s | latency=12.121s | out=209 tok | OK
+2026-04-12 02:20:37,122 [INFO] req  330 | prompt=121 | max_tok=256 | arrival=169.913s | latency=15.134s | out=256 tok | OK
+2026-04-12 02:20:37,333 [INFO] req  332 | prompt=270 | max_tok=240 | arrival=171.003s | latency=14.255s | out=240 tok | OK
+2026-04-12 02:20:37,580 [INFO] req  343 | prompt=330 | max_tok=190 | arrival=175.458s | latency=10.048s | out=190 tok | OK
+2026-04-12 02:20:38,231 [INFO] req  342 | prompt=505 | max_tok=207 | arrival=175.155s | latency=11.001s | out=207 tok | OK
+2026-04-12 02:20:39,127 [INFO] req  341 | prompt=460 | max_tok=239 | arrival=174.476s | latency=12.576s | out=239 tok | OK
+2026-04-12 02:20:39,166 [INFO] req  347 | prompt=152 | max_tok=216 | arrival=176.595s | latency=10.497s | out=216 tok | OK
+2026-04-12 02:20:39,832 [INFO] req  350 | prompt=154 | max_tok=221 | arrival=177.732s | latency=10.025s | out=221 tok | OK
+2026-04-12 02:20:40,382 [INFO] req  349 | prompt=488 | max_tok=255 | arrival=177.489s | latency=10.818s | out=255 tok | OK
+2026-04-12 02:20:40,426 [INFO] Done: 351 requests, 351 succeeded, 0 failed
+2026-04-12 02:20:40,428 [INFO] Latency (s): mean=9.915  p50=9.869  p90=14.704  p99=16.806  max=18.385
+2026-04-12 02:20:40,428 [INFO] Results written to /users/sorendu/experiments/results/e5_vllm/r10_pinned_c6off/rate2/vllm_rate2.jsonl

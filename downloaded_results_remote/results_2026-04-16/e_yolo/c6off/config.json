@@ -1,0 +1,10 @@
+{
+  "cmd": "/users/sorendu/pradyut/vllm_venv/bin/python3 /users/sorendu/pradyut/workload/yolo_inference.py --num_frames 3000 --output_dir /users/sorendu/pradyut/experiments/results/e_yolo/c6off/yolo_output",
+  "output": "/users/sorendu/pradyut/experiments/results/e_yolo/c6off",
+  "rapl_interval_ms": 500.0,
+  "gpu_interval_ms": 500.0,
+  "cstate_interval_ms": 500.0,
+  "cpuidle_snapshot": true,
+  "msr_snapshot": true,
+  "trace_idle": true
+}

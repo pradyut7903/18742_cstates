@@ -1,0 +1,88 @@
+{
+  "workloads": [
+    {
+      "name": "memcached",
+      "c6_on_residency_pct": 2.761,
+      "idle_hist_bins_url": "analysis/idle_hist_memcached_c6on.csv",
+      "shallow_miss_rate": 0.053,
+      "edp_off": 1399618.789,
+      "edp_on": 1437980.762,
+      "edp_reduction_pct": -2.741,
+      "perf_delta_pct": null,
+      "primary_metric_name": "ops_per_sec",
+      "primary_metric_direction": "higher_is_better"
+    },
+    {
+      "name": "redis",
+      "c6_on_residency_pct": 31.486,
+      "idle_hist_bins_url": "analysis/idle_hist_redis_c6on.csv",
+      "shallow_miss_rate": null,
+      "edp_off": 1259862.236,
+      "edp_on": 1202701.709,
+      "edp_reduction_pct": 4.537,
+      "perf_delta_pct": null,
+      "primary_metric_name": "ops_per_sec",
+      "primary_metric_direction": "higher_is_better"
+    },
+    {
+      "name": "whisper",
+      "c6_on_residency_pct": 90.823,
+      "idle_hist_bins_url": null,
+      "shallow_miss_rate": null,
+      "edp_off": 34388.242,
+      "edp_on": 13015.844,
+      "edp_reduction_pct": 62.15,
+      "perf_delta_pct": 29.613,
+      "primary_metric_name": "mean_chunk_ms",
+      "primary_metric_direction": "lower_is_better"
+    },
+    {
+      "name": "yolo",
+      "c6_on_residency_pct": 79.629,
+      "idle_hist_bins_url": null,
+      "shallow_miss_rate": null,
+      "edp_off": 480244.135,
+      "edp_on": 165600.994,
+      "edp_reduction_pct": 65.517,
+      "perf_delta_pct": 37.669,
+      "primary_metric_name": "fps",
+      "primary_metric_direction": "higher_is_better"
+    },
+    {
+      "name": "augment",
+      "c6_on_residency_pct": 64.013,
+      "idle_hist_bins_url": null,
+      "shallow_miss_rate": null,
+      "edp_off": -23967819.611,
+      "edp_on": 1540270.757,
+      "edp_reduction_pct": 106.426,
+      "perf_delta_pct": 1.709,
+      "primary_metric_name": "final_avg_loss",
+      "primary_metric_direction": "lower_is_better"
+    },
+    {
+      "name": "dlrm",
+      "c6_on_residency_pct": 95.874,
+      "idle_hist_bins_url": "analysis/idle_hist_dlrm_c6on.csv",
+      "shallow_miss_rate": null,
+      "edp_off": 259498.812,
+      "edp_on": 51804.309,
+      "edp_reduction_pct": 80.037,
+      "perf_delta_pct": 124.489,
+      "primary_metric_name": "throughput_qps",
+      "primary_metric_direction": "higher_is_better"
+    },
+    {
+      "name": "rl",
+      "c6_on_residency_pct": 82.158,
+      "idle_hist_bins_url": null,
+      "shallow_miss_rate": null,
+      "edp_off": 5349.971,
+      "edp_on": 2698.32,
+      "edp_reduction_pct": 49.564,
+      "perf_delta_pct": 26.666,
+      "primary_metric_name": "duration_s",
+      "primary_metric_direction": "lower_is_better"
+    }
+  ]
+}

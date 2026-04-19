@@ -1,0 +1,15 @@
+{
+  "n_iter": 600,
+  "n_critic": 5,
+  "batch_size": 64,
+  "latent_dim": 128,
+  "lambda_gp": 10.0,
+  "lr": 0.0001,
+  "total_elapsed_s": 112.00203037261963,
+  "final_loss_C": -3.6757036685943603,
+  "final_loss_G": 9.57038402557373,
+  "avg_time_critic_s": 0.16867431697832824,
+  "avg_time_gen_s": 0.010019883644963557,
+  "device": "cuda",
+  "gpu_name": "Tesla P100-PCIE-12GB"
+}

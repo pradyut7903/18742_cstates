@@ -1,0 +1,10 @@
+{
+  "cmd": "memtier_benchmark --server=localhost --port=6379 --protocol=redis --clients=50 --threads=8 --test-time=120 --data-size=256 --key-pattern=R:R --key-minimum=1 --key-maximum=1000000 --ratio=1:1 --hide-histogram",
+  "output": "/users/sorendu/pradyut/experiments/results/e_next/teo_vs_menu/redis/menu",
+  "rapl_interval_ms": 500.0,
+  "gpu_interval_ms": 500.0,
+  "cstate_interval_ms": 500.0,
+  "cpuidle_snapshot": true,
+  "msr_snapshot": true,
+  "trace_idle": true
+}

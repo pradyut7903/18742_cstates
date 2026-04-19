@@ -1,0 +1,30 @@
+  0%|          | 0.00/170M [00:00<?, ?B/s]  0%|          | 98.3k/170M [00:00<03:12, 885kB/s]  0%|          | 786k/170M [00:00<00:39, 4.25MB/s]  2%|▏         | 3.64M/170M [00:00<00:11, 15.0MB/s]  4%|▍         | 7.44M/170M [00:00<00:06, 24.0MB/s]  7%|▋         | 12.6M/170M [00:00<00:04, 33.9MB/s] 10%|▉         | 16.3M/170M [00:00<00:04, 34.7MB/s] 12%|█▏        | 21.2M/170M [00:00<00:03, 39.2MB/s] 15%|█▍        | 25.1M/170M [00:00<00:03, 38.2MB/s] 18%|█▊        | 30.0M/170M [00:00<00:03, 41.3MB/s] 20%|██        | 34.1M/170M [00:01<00:03, 40.9MB/s] 23%|██▎       | 38.8M/170M [00:01<00:03, 42.6MB/s] 25%|██▌       | 43.1M/170M [00:01<00:03, 41.9MB/s] 28%|██▊       | 47.4M/170M [00:01<00:02, 42.3MB/s] 30%|███       | 51.7M/170M [00:01<00:02, 42.2MB/s] 33%|███▎      | 55.9M/170M [00:01<00:02, 41.5MB/s] 35%|███▌      | 60.4M/170M [00:01<00:02, 42.5MB/s] 38%|███▊      | 65.4M/170M [00:01<00:02, 44.4MB/s] 41%|████      | 70.1M/170M [00:01<00:02, 45.1MB/s] 44%|████▎     | 74.6M/170M [00:01<00:02, 44.0MB/s] 46%|████▋     | 79.0M/170M [00:02<00:02, 43.2MB/s] 49%|████▉     | 83.4M/170M [00:02<00:02, 41.6MB/s] 51%|█████▏    | 87.6M/170M [00:02<00:02, 39.8MB/s] 54%|█████▎    | 91.6M/170M [00:02<00:02, 37.3MB/s] 56%|█████▌    | 95.4M/170M [00:02<00:02, 36.5MB/s] 58%|█████▊    | 99.1M/170M [00:02<00:02, 33.5MB/s] 60%|██████    | 102M/170M [00:02<00:02, 33.0MB/s]  62%|██████▏   | 106M/170M [00:02<00:02, 31.8MB/s] 64%|██████▍   | 109M/170M [00:02<00:01, 32.7MB/s] 66%|██████▌   | 113M/170M [00:03<00:01, 31.2MB/s] 68%|██████▊   | 116M/170M [00:03<00:01, 32.6MB/s] 72%|███████▏  | 122M/170M [00:03<00:01, 39.5MB/s] 74%|███████▍  | 126M/170M [00:03<00:01, 40.9MB/s] 78%|███████▊  | 133M/170M [00:03<00:00, 48.4MB/s] 81%|████████  | 138M/170M [00:03<00:00, 48.5MB/s] 84%|████████▍ | 144M/170M [00:03<00:00, 50.6MB/s] 87%|████████▋ | 149M/170M [00:03<00:00, 50.7MB/s] 90%|█████████ | 154M/170M [00:03<00:00, 50.9MB/s] 94%|█████████▍| 160M/170M [00:04<00:00, 54.8MB/s] 97%|█████████▋| 166M/170M [00:04<00:00, 54.6MB/s]100%|██████████| 170M/170M [00:04<00:00, 40.7MB/s]
+[augment_train] 8 workers, batch=128
+[augment_train] Epoch 0 step 0/391 loss=2.4760
+[augment_train] Epoch 0 step 50/391 loss=3.0400
+[augment_train] Epoch 0 step 100/391 loss=2.6497
+[augment_train] Epoch 0 step 150/391 loss=2.3633
+[augment_train] Epoch 0 step 200/391 loss=2.0673
+[augment_train] Epoch 0 step 250/391 loss=2.1222
+[augment_train] Epoch 0 step 300/391 loss=2.0943
+[augment_train] Epoch 0 step 350/391 loss=2.1016
+[augment_train] Epoch 0 done in 33.2s, avg_loss=2.3619
+[augment_train] Epoch 1 step 0/391 loss=1.9307
+[augment_train] Epoch 1 step 50/391 loss=1.9536
+[augment_train] Epoch 1 step 100/391 loss=1.8323
+[augment_train] Epoch 1 step 150/391 loss=1.9149
+[augment_train] Epoch 1 step 200/391 loss=1.9743
+[augment_train] Epoch 1 step 250/391 loss=1.8526
+[augment_train] Epoch 1 step 300/391 loss=2.0002
+[augment_train] Epoch 1 step 350/391 loss=1.8165
+[augment_train] Epoch 1 done in 31.1s, avg_loss=1.8905
+[augment_train] Epoch 2 step 0/391 loss=1.7345
+[augment_train] Epoch 2 step 50/391 loss=1.7878
+[augment_train] Epoch 2 step 100/391 loss=1.7487
+[augment_train] Epoch 2 step 150/391 loss=1.6602
+[augment_train] Epoch 2 step 200/391 loss=1.8098
+[augment_train] Epoch 2 step 250/391 loss=1.7511
+[augment_train] Epoch 2 step 300/391 loss=1.9420
+[augment_train] Epoch 2 step 350/391 loss=1.7021
+[augment_train] Epoch 2 done in 31.1s, avg_loss=1.7900
+[augment_train] Training complete

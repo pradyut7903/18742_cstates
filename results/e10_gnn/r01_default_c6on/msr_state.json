@@ -1,0 +1,18 @@
+{
+  "label": "before",
+  "timestamp_s": 1775981331.0269911,
+  "kernel_cmdline": "BOOT_IMAGE=/boot/vmlinuz-5.15.0-168-generic root=UUID=571337a8-0ea6-44bd-9cfc-6cb9719427c1 emulabcnet=38:0e:4d:7d:e1:82 ro console=ttyS0,115200",
+  "cpuidle_governor": "menu",
+  "cpuidle_driver": "intel_idle",
+  "cpufreq_driver": "intel_pstate",
+  "rdmsr_available": true,
+  "msr_device_present": true,
+  "register": "0xE2",
+  "pkg_cst_config_control": {
+    "raw_hex": "8400",
+    "raw_value": 33792,
+    "c1_auto_demotion": false,
+    "c3_auto_demotion": false,
+    "pkg_c_state_limit": 0
+  }
+}

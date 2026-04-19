@@ -1,0 +1,10 @@
+{
+  "cmd": "/users/sorendu/pradyut/vllm_venv/bin/python3 /users/sorendu/pradyut/workload/whisper_streaming.py --audio /tmp/test_audio.wav --model_size base --chunk_seconds 5.0 --output_dir /users/sorendu/pradyut/experiments/results/e_whisper/c6on/whisper_output",
+  "output": "/users/sorendu/pradyut/experiments/results/e_whisper/c6on",
+  "rapl_interval_ms": 500.0,
+  "gpu_interval_ms": 500.0,
+  "cstate_interval_ms": 500.0,
+  "cpuidle_snapshot": true,
+  "msr_snapshot": true,
+  "trace_idle": true
+}

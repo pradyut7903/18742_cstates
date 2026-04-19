@@ -1,0 +1,4 @@
+Found RAPL domains: package-0_0, dram_0, package-1_1, dram_1
+Sampling interval: 500.0ms
+
+Done: 394 samples in 197.2s → /users/sorendu/experiments/results/e5_vllm/r11_pinned_c6on/rate2/rapl_trace.csv

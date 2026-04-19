@@ -1,0 +1,30 @@
+  0%|          | 0.00/170M [00:00<?, ?B/s]  0%|          | 98.3k/170M [00:00<03:07, 909kB/s]  1%|          | 918k/170M [00:00<00:36, 4.71MB/s]  4%|▎         | 6.32M/170M [00:00<00:06, 26.0MB/s]  8%|▊         | 13.5M/170M [00:00<00:03, 42.9MB/s] 13%|█▎        | 21.7M/170M [00:00<00:02, 56.5MB/s] 17%|█▋        | 29.2M/170M [00:00<00:02, 61.5MB/s] 22%|██▏       | 37.2M/170M [00:00<00:01, 67.3MB/s] 26%|██▋       | 45.0M/170M [00:00<00:01, 70.6MB/s] 31%|███       | 52.5M/170M [00:00<00:01, 71.9MB/s] 35%|███▌      | 60.2M/170M [00:01<00:01, 73.5MB/s] 40%|███▉      | 67.5M/170M [00:01<00:01, 73.5MB/s] 44%|████▍     | 75.3M/170M [00:01<00:01, 74.6MB/s] 49%|████▊     | 83.0M/170M [00:01<00:01, 75.2MB/s] 53%|█████▎    | 90.9M/170M [00:01<00:01, 76.0MB/s] 58%|█████▊    | 98.7M/170M [00:01<00:00, 76.5MB/s] 62%|██████▏   | 106M/170M [00:01<00:00, 76.0MB/s]  67%|██████▋   | 114M/170M [00:01<00:00, 76.0MB/s] 71%|███████▏  | 122M/170M [00:01<00:00, 75.6MB/s] 76%|███████▌  | 129M/170M [00:01<00:00, 75.9MB/s] 80%|████████  | 137M/170M [00:02<00:00, 76.1MB/s] 85%|████████▍ | 145M/170M [00:02<00:00, 76.4MB/s] 89%|████████▉ | 153M/170M [00:02<00:00, 77.0MB/s] 94%|█████████▍| 160M/170M [00:02<00:00, 76.3MB/s] 99%|█████████▊| 168M/170M [00:02<00:00, 76.7MB/s]100%|██████████| 170M/170M [00:02<00:00, 68.8MB/s]
+[augment_train] 8 workers, batch=128
+[augment_train] Epoch 0 step 0/391 loss=2.5231
+[augment_train] Epoch 0 step 50/391 loss=2.6345
+[augment_train] Epoch 0 step 100/391 loss=2.2033
+[augment_train] Epoch 0 step 150/391 loss=2.2671
+[augment_train] Epoch 0 step 200/391 loss=2.1951
+[augment_train] Epoch 0 step 250/391 loss=2.0301
+[augment_train] Epoch 0 step 300/391 loss=1.8851
+[augment_train] Epoch 0 step 350/391 loss=1.9611
+[augment_train] Epoch 0 done in 30.9s, avg_loss=2.2451
+[augment_train] Epoch 1 step 0/391 loss=1.9619
+[augment_train] Epoch 1 step 50/391 loss=1.7445
+[augment_train] Epoch 1 step 100/391 loss=1.8503
+[augment_train] Epoch 1 step 150/391 loss=1.7424
+[augment_train] Epoch 1 step 200/391 loss=2.0284
+[augment_train] Epoch 1 step 250/391 loss=1.9008
+[augment_train] Epoch 1 step 300/391 loss=1.8950
+[augment_train] Epoch 1 step 350/391 loss=1.9257
+[augment_train] Epoch 1 done in 30.4s, avg_loss=1.8458
+[augment_train] Epoch 2 step 0/391 loss=1.9400
+[augment_train] Epoch 2 step 50/391 loss=1.8908
+[augment_train] Epoch 2 step 100/391 loss=1.6929
+[augment_train] Epoch 2 step 150/391 loss=1.6247
+[augment_train] Epoch 2 step 200/391 loss=1.8134
+[augment_train] Epoch 2 step 250/391 loss=1.7171
+[augment_train] Epoch 2 step 300/391 loss=1.6346
+[augment_train] Epoch 2 step 350/391 loss=1.7612
+[augment_train] Epoch 2 done in 30.3s, avg_loss=1.7594
+[augment_train] Training complete

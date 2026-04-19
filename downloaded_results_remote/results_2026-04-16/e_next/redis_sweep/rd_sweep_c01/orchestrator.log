@@ -1,0 +1,2 @@
+[ftrace_sampler] Parsed 3678732 idle events -> /users/sorendu/pradyut/experiments/results/e_next/redis_sweep/rd_sweep_c01/idle_events.csv
+[orchestrator] Done. Duration=120.1s  returncode=0

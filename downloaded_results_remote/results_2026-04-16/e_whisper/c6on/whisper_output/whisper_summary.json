@@ -1,0 +1,9 @@
+{
+  "chunks": 60,
+  "chunk_seconds": 5.0,
+  "model_size": "base",
+  "mean_latency_ms": 103.8,
+  "p50_latency_ms": 84.04,
+  "p99_latency_ms": 534.66,
+  "total_time_s": 6.23
+}

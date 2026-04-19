@@ -1,0 +1,61 @@
+{
+  "experiment": "E10",
+  "workload": "GraphSAGE_ogbn-products",
+  "args": {
+    "dataset_root": "/proj/cpu-utilization-PG0/datasets",
+    "hidden_channels": 256,
+    "num_layers": 3,
+    "num_neighbors": "15,10,5",
+    "batch_size": 1024,
+    "num_workers": 4,
+    "prefetch": 2,
+    "lr": 0.003,
+    "dropout": 0.5,
+    "epochs": 3,
+    "max_steps_per_epoch": null,
+    "eval_every": 1,
+    "log_interval": 50,
+    "output_dir": "/users/sorendu/experiments/results/e10_gnn/r11_pinned_c6on/gnn_output",
+    "no_pin_memory": false
+  },
+  "total_time_s": 231.41802501678467,
+  "total_steps": 579,
+  "step_time_mean_ms": 24.09847359582816,
+  "step_time_std_ms": 37.146892041052915,
+  "step_time_cv": 1.541462445467237,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6591909034590092,
+      "train_acc": 0.8277750934567556,
+      "val_acc": 0.888360501487679,
+      "epoch_wall_s": 60.92063903808594,
+      "step_mean_ms": 28.309060393694192,
+      "step_std_ms": 64.18289345992044,
+      "step_cv": 2.26722090268376,
+      "num_steps": 193
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.38657881491418816,
+      "train_acc": 0.8940060524375048,
+      "val_acc": 0.8944129389924471,
+      "epoch_wall_s": 58.70751166343689,
+      "step_mean_ms": 21.881754139860202,
+      "step_std_ms": 1.9979750318139942,
+      "step_cv": 0.09130780919315999,
+      "num_steps": 193
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.37578606512177265,
+      "train_acc": 0.8966965897820613,
+      "val_acc": 0.9033135823818121,
+      "epoch_wall_s": 58.68405747413635,
+      "step_mean_ms": 22.104606253930083,
+      "step_std_ms": 1.9636414525509966,
+      "step_cv": 0.08883403893258092,
+      "num_steps": 193
+    }
+  ]
+}

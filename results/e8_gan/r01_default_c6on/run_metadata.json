@@ -1,0 +1,114 @@
+{
+  "train_duration_s": 128.7653877735138,
+  "train_returncode": 0,
+  "end_time": "2026-04-12 02:45:15",
+  "perf_mode": "system-wide",
+  "capabilities": {
+    "commands": {
+      "perf": true,
+      "trace-cmd": true,
+      "rdmsr": true,
+      "nvidia-smi": true
+    },
+    "python_modules": {
+      "pynvml": false
+    },
+    "trace_events": {
+      "power:cpu_idle": true,
+      "power:cpu_frequency": true,
+      "sched:sched_migrate_task": true,
+      "irq:irq_handler_entry": true,
+      "irq:irq_handler_exit": true
+    },
+    "cache_events": {
+      "requested": [
+        "l2_rqsts.all_rfo",
+        "l2_lines_out.demand_dirty"
+      ],
+      "supported": [
+        "l2_rqsts.all_rfo"
+      ],
+      "unsupported": {
+        "l2_lines_out.demand_dirty": "event syntax error: 'l2_lines_out.demand_dirty'\n                     \\___ parser error\nRun 'perf list' for a list of valid events\n\n Usage: perf stat [<options>] [<command>]\n\n    -e, --event <event>   event selector. use 'perf list' to list available events"
+      }
+    },
+    "gpu_backend_requested": "nvidia-smi"
+  },
+  "collectors": {
+    "ftrace": {
+      "returncode": -9,
+      "log_path": "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/ftrace_sampler.log",
+      "expected_outputs": {
+        "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/ftrace_trace.dat": false,
+        "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/ftrace_report.txt": false,
+        "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/idle_events.csv": false,
+        "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/cpu_frequency_events.csv": false
+      }
+    },
+    "cache_events": "requested",
+    "RAPL": {
+      "returncode": 0,
+      "log_path": "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/rapl_sampler.log",
+      "expected_outputs": {
+        "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/rapl_trace.csv": true
+      }
+    },
+    "GPU": {
+      "returncode": 0,
+      "log_path": "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/gpu_sampler.log",
+      "expected_outputs": {
+        "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/gpu_trace.csv": true,
+        "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/gpu_sampler_metadata.json": true
+      }
+    },
+    "C-state": {
+      "returncode": 0,
+      "log_path": "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/cstate_monitor.log",
+      "expected_outputs": {
+        "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/cstate_trace.csv": true
+      }
+    },
+    "perf": {
+      "returncode": 0,
+      "log_path": "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/perf_topdown.log",
+      "expected_outputs": {
+        "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/tma_results.json": true,
+        "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/tma_results_raw.txt": true,
+        "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/perf_topdown.log": true
+      }
+    },
+    "cache-events": {
+      "returncode": 0,
+      "log_path": "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/cache_events.log",
+      "expected_outputs": {
+        "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/cache_events.csv": true,
+        "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/cache_events_raw.txt": true,
+        "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/cache_events_metadata.json": true
+      }
+    }
+  },
+  "snapshots": {
+    "before": {
+      "success": true,
+      "stdout": "",
+      "stderr": "",
+      "snapshot_path": "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/cpuidle_before.json",
+      "msr_path": "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/msr_state.json"
+    },
+    "after": {
+      "success": true,
+      "stdout": "",
+      "stderr": "",
+      "snapshot_path": "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/cpuidle_after.json",
+      "msr_path": null
+    }
+  },
+  "output_files": {
+    "rapl": "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/rapl_trace.csv",
+    "gpu": "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/gpu_trace.csv",
+    "cstate": "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/cstate_trace.csv",
+    "tma": "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/tma_results.json",
+    "perf_log": "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/perf_topdown.log",
+    "training_log": "/users/sorendu/experiments/results/e8_gan/r01_default_c6on/training_output.log"
+  }
+}

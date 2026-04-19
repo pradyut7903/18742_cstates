@@ -1,0 +1,15 @@
+workload,experiment,condition,path,cpu_pkg0_w,cpu_pkg1_w,cpu_w,gpu_w,duration_s,sys_edp,c6_event_pct,edp_formula,primary_metric_name,primary_metric_direction,mean_chunk_ms,fps,mean_latency_ms,final_avg_loss,throughput_qps
+memcached,e_memcached,c6off,/users/sorendu/pradyut/experiments/results/e_memcached/c6off,37.105,33.789,70.894,24.267,121.276,1399618.789,0.0,(cpu_w + gpu_w) * duration_s^2,ops_per_sec,higher_is_better,,,,,
+memcached,e_memcached,c6on,/users/sorendu/pradyut/experiments/results/e_memcached/c6on,39.716,35.337,75.053,24.411,120.239,1437980.762,2.761,(cpu_w + gpu_w) * duration_s^2,ops_per_sec,higher_is_better,,,,,
+redis,e_redis,c6off,/users/sorendu/pradyut/experiments/results/e_redis/c6off,32.654,28.489,61.143,24.517,121.275,1259862.236,0.0,(cpu_w + gpu_w) * duration_s^2,ops_per_sec,higher_is_better,,,,,
+redis,e_redis,c6on,/users/sorendu/pradyut/experiments/results/e_redis/c6on,33.016,25.698,58.713,24.501,120.221,1202701.709,31.486,(cpu_w + gpu_w) * duration_s^2,ops_per_sec,higher_is_better,,,,,
+whisper,e_whisper,c6off,/users/sorendu/pradyut/experiments/results/e_whisper/c6off,29.245,29.656,58.901,37.103,18.926,34388.242,0.0,(cpu_w + gpu_w) * duration_s^2,mean_chunk_ms,lower_is_better,147.47,,,,
+whisper,e_whisper,c6on,/users/sorendu/pradyut/experiments/results/e_whisper/c6on,28.112,30.307,58.419,41.892,11.391,13015.844,90.823,(cpu_w + gpu_w) * duration_s^2,mean_chunk_ms,lower_is_better,103.8,,,,
+yolo,e_yolo,c6off,/users/sorendu/pradyut/experiments/results/e_yolo/c6off,28.03,30.76,58.791,41.437,69.221,480244.135,0.0,(cpu_w + gpu_w) * duration_s^2,fps,higher_is_better,,81.5,12.26,,
+yolo,e_yolo,c6on,/users/sorendu/pradyut/experiments/results/e_yolo/c6on,25.323,29.312,54.635,49.401,39.897,165600.994,79.629,(cpu_w + gpu_w) * duration_s^2,fps,higher_is_better,,112.2,8.91,,
+augment,e_augment,c6off,/users/sorendu/pradyut/experiments/results/e_augment/c6off,-2048.353,33.696,-2014.657,75.424,111.173,-23967819.611,0.0,(cpu_w + gpu_w) * duration_s^2,final_avg_loss,lower_is_better,,,,1.79,
+augment,e_augment,c6on,/users/sorendu/pradyut/experiments/results/e_augment/c6on,27.7,33.141,60.84,83.649,103.248,1540270.757,64.013,(cpu_w + gpu_w) * duration_s^2,final_avg_loss,lower_is_better,,,,1.7594,
+dlrm,e_pstate_dlrm,default_c6off,/users/sorendu/pradyut/experiments/results/e_pstate_dlrm/default_c6off,28.186,30.474,58.661,30.117,54.065,259498.812,0.0,(cpu_w + gpu_w) * duration_s^2,throughput_qps,higher_is_better,,,,,253.13
+dlrm,e_pstate_dlrm,default_c6on,/users/sorendu/pradyut/experiments/results/e_pstate_dlrm/default_c6on,25.446,29.646,55.092,31.801,24.417,51804.309,95.874,(cpu_w + gpu_w) * duration_s^2,throughput_qps,higher_is_better,,,,,568.25
+rl,e_pstate_rl,default_c6off,/users/sorendu/pradyut/experiments/results/e_pstate_rl/default_c6off,27.783,28.02,55.803,27.499,8.014,5349.971,0.0,(cpu_w + gpu_w) * duration_s^2,duration_s,lower_is_better,,,,,
+rl,e_pstate_rl,default_c6on,/users/sorendu/pradyut/experiments/results/e_pstate_rl/default_c6on,24.576,25.483,50.059,28.064,5.877,2698.32,82.158,(cpu_w + gpu_w) * duration_s^2,duration_s,lower_is_better,,,,,

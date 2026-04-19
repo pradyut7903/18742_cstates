@@ -1,0 +1,2 @@
+[ftrace_sampler] Parsed 7540 idle events -> /users/sorendu/pradyut/experiments/results/e_pkgc6_baseline/rl_default/idle_events.csv
+[orchestrator] Done. Duration=6.1s  returncode=0

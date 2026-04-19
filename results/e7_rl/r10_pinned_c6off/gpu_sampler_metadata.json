@@ -1,0 +1,10 @@
+{
+  "backend": "nvidia-smi",
+  "gpus": [
+    {
+      "index": 0,
+      "name": "Tesla P100-PCIE-12GB"
+    }
+  ],
+  "interval_ms": 500.0
+}

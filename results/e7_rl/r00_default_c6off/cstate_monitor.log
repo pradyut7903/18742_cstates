@@ -1,0 +1,4 @@
+Discovered C-states: POLL(exit=0us), C1(exit=2us), C1E(exit=10us), C6(exit=92us)
+Discovered C-states: POLL(exit=0us), C1(exit=2us), C1E(exit=10us), C6(exit=92us)
+  100 samples, avg C0: 3.8%  200 samples, avg C0: 7.5%
+Done: 231 samples in 129.3s -> /users/sorendu/experiments/results/e7_rl/r00_default_c6off/cstate_trace.csv

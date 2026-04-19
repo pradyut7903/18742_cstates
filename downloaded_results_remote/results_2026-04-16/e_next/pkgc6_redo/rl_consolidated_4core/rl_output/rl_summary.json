@@ -1,0 +1,9 @@
+{
+  "mode": "synthetic_grpo_stand_in",
+  "steps": 10,
+  "batch_size": 4,
+  "num_generations": 4,
+  "total_optimizer_steps": 160,
+  "elapsed_s": 0.716,
+  "device": "cuda"
+}

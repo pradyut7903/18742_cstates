@@ -1,0 +1,4 @@
+{
+  "MSR_PKG_CST_CONFIG_CONTROL": "8400",
+  "rdmsr_path": "/usr/sbin/rdmsr"
+}

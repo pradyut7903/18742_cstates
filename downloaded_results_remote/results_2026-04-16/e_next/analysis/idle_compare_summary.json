@@ -1,0 +1,41 @@
+{
+  "memcached": {
+    "events": 5178417,
+    "pct_lt_276us": 97.297,
+    "pct_276_4000us": 2.429,
+    "pct_gt_4000us": 0.275,
+    "median_us": 19.0,
+    "p90_us": 87.0,
+    "p99_us": 3932.0,
+    "c6_event_pct": 2.761,
+    "c1e_event_pct": 29.86,
+    "c1_event_pct": 67.203,
+    "poll_event_pct": 0.176
+  },
+  "redis": {
+    "events": 1469562,
+    "pct_lt_276us": 74.07,
+    "pct_276_4000us": 24.665,
+    "pct_gt_4000us": 1.264,
+    "median_us": 59.0,
+    "p90_us": 1289.0,
+    "p99_us": 7936.0,
+    "c6_event_pct": 31.486,
+    "c1e_event_pct": 54.013,
+    "c1_event_pct": 14.181,
+    "poll_event_pct": 0.321
+  },
+  "dlrm": {
+    "events": 14761,
+    "pct_lt_276us": 8.522,
+    "pct_276_4000us": 57.035,
+    "pct_gt_4000us": 34.442,
+    "median_us": 3976.0,
+    "p90_us": 70062.0,
+    "p99_us": 1097582.8,
+    "c6_event_pct": 95.874,
+    "c1e_event_pct": 2.209,
+    "c1_event_pct": 1.219,
+    "poll_event_pct": 0.698
+  }
+}

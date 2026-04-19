@@ -1,0 +1,8 @@
+{
+  "num_frames": 3000,
+  "mean_latency_ms": 12.26,
+  "p50_latency_ms": 11.59,
+  "p99_latency_ms": 12.84,
+  "mean_detections": 0.21,
+  "fps": 81.5
+}

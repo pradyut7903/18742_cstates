@@ -1,0 +1,17 @@
+{
+  "batch_size": 1,
+  "num_queries": 10000,
+  "num_tables": 26,
+  "table_size": 100000,
+  "embedding_dim": 128,
+  "device": "cuda",
+  "gpu_name": "Tesla P100-PCIE-12GB",
+  "total_time_s": 18.859,
+  "throughput_qps": 530.26,
+  "latency_mean_ms": 1.5045,
+  "latency_p50_ms": 1.4643,
+  "latency_p90_ms": 1.5371,
+  "latency_p99_ms": 3.3927,
+  "latency_min_ms": 1.4402,
+  "latency_max_ms": 4.1085
+}

@@ -1,0 +1,10 @@
+{
+  "cmd": "taskset -c 0-19 /proj/cpu-utilization-PG0/gan_venv/bin/python3 /users/sorendu/pradyut/workload/dlrm_inference.py --batch_size 1 --num_queries 10000 --num_tables 26 --table_size 100000 --embedding_dim 128 --warmup 200 --output_dir /users/sorendu/pradyut/experiments/results/e_next/dlrm_stress_sweep/stress_cpu_4/dlrm_output",
+  "output": "/users/sorendu/pradyut/experiments/results/e_next/dlrm_stress_sweep/stress_cpu_4",
+  "rapl_interval_ms": 500.0,
+  "gpu_interval_ms": 500.0,
+  "cstate_interval_ms": 500.0,
+  "cpuidle_snapshot": true,
+  "msr_snapshot": true,
+  "trace_idle": true
+}

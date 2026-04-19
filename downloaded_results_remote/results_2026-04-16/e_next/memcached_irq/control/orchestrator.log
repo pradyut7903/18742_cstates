@@ -1,0 +1,2 @@
+[ftrace_sampler] Parsed 1430503 idle events -> /users/sorendu/pradyut/experiments/results/e_next/memcached_irq/control/idle_events.csv
+[orchestrator] Done. Duration=121.2s  returncode=0

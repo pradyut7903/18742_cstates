@@ -1,0 +1,2 @@
+[ftrace_sampler] Parsed 13267 idle events -> /users/sorendu/pradyut/experiments/results/e_pstate_dlrm/maxfreq_c6on/idle_events.csv
+[orchestrator] Done. Duration=23.8s  returncode=0

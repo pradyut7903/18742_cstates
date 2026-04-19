@@ -1,0 +1,50 @@
+{
+  "GAN": {
+    "c6off": {
+      "elapsed_mean_s": 51.3,
+      "elapsed_std_s": 0.7937253933193777,
+      "c6_residency_mean": 0.0018014821318492451,
+      "c0_residency_mean": 0,
+      "n_trials": 3
+    },
+    "c6on": {
+      "elapsed_mean_s": 56.266666666666666,
+      "elapsed_std_s": 2.8219378684395835,
+      "c6_residency_mean": 0.9860006123109469,
+      "c0_residency_mean": 0,
+      "n_trials": 3
+    }
+  },
+  "GNN": {
+    "c6off": {
+      "elapsed_mean_s": 251.86666666666667,
+      "elapsed_std_s": 19.89706846078924,
+      "c6_residency_mean": 0,
+      "c0_residency_mean": 0,
+      "n_trials": 3
+    },
+    "c6on": {
+      "elapsed_mean_s": 245.6,
+      "elapsed_std_s": 4.680811895387385,
+      "c6_residency_mean": 0.9984477124668628,
+      "c0_residency_mean": 0,
+      "n_trials": 3
+    }
+  },
+  "VLLM": {
+    "c6off": {
+      "elapsed_mean_s": 94.39999999999999,
+      "elapsed_std_s": 0.3464101615137722,
+      "c6_residency_mean": 0,
+      "c0_residency_mean": 0,
+      "n_trials": 3
+    },
+    "c6on": {
+      "elapsed_mean_s": 94.03333333333333,
+      "elapsed_std_s": 0.05773502691895929,
+      "c6_residency_mean": 0.9932161229238188,
+      "c0_residency_mean": 0,
+      "n_trials": 3
+    }
+  }
+}

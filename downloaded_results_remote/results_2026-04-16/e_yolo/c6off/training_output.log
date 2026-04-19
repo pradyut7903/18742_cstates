@@ -1,0 +1,12 @@
+Creating new Ultralytics Settings v0.0.6 file ✅ 
+View Ultralytics Settings with 'yolo settings' or at '/tmp/Ultralytics/Ultralytics/settings.json'
+Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/quickstart/#ultralytics-settings.
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolov8n.pt to 'yolov8n.pt': 100% ━━━━━━━━━━━━ 6.2MB 107.1MB/s 0.1s
+[yolo] Processing 3000 synthetic frames
+[yolo] Frame 0/3000: 1610.0ms, 2 detections
+[yolo] Frame 500/3000: 12.4ms, 1 detections
+[yolo] Frame 1000/3000: 11.6ms, 0 detections
+[yolo] Frame 1500/3000: 12.3ms, 4 detections
+[yolo] Frame 2000/3000: 12.4ms, 2 detections
+[yolo] Frame 2500/3000: 12.4ms, 1 detections
+[yolo] Done. FPS=81.5, mean_lat=12.3ms

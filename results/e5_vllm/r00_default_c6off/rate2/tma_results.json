@@ -1,0 +1,7 @@
+{
+  "mode": "interval",
+  "duration_s": 60.0,
+  "interval_s": 1.0,
+  "raw_timeseries_path": "/users/sorendu/experiments/results/e5_vllm/r00_default_c6off/rate2/tma_results_raw.txt",
+  "returncode": 0
+}

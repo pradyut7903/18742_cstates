@@ -1,0 +1,10 @@
+{
+  "cmd": "taskset -c 0-1 /users/sorendu/pradyut/rl_venv/bin/python3 /users/sorendu/pradyut/workload/rl_train.py --steps 15 --batch_size 4 --num_generations 4 --max_completion_length 64 --output_dir /users/sorendu/pradyut/experiments/results/e_pkgc6_consolidate_rl/consolidated_2core/rl_output",
+  "output": "/users/sorendu/pradyut/experiments/results/e_pkgc6_consolidate_rl/consolidated_2core",
+  "rapl_interval_ms": 500.0,
+  "gpu_interval_ms": 500.0,
+  "cstate_interval_ms": 500.0,
+  "cpuidle_snapshot": true,
+  "msr_snapshot": true,
+  "trace_idle": true
+}

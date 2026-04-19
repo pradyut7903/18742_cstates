@@ -1,0 +1,53 @@
+{
+  "cmd": "/users/sorendu/pradyut/rl_venv/bin/python /users/sorendu/pradyut/workload/rl_train.py --steps 15 --batch_size 4 --num_generations 4 --max_completion_length 64 --output_dir /users/sorendu/experiments/results/e7_rl/r01_default_c6on/rl_output",
+  "output": "/users/sorendu/experiments/results/e7_rl/r01_default_c6on",
+  "rapl_interval_ms": 500.0,
+  "gpu_interval_ms": 500.0,
+  "cstate_interval_ms": 500.0,
+  "perf_duration": 60.0,
+  "perf_interval": 1.0,
+  "perf_cores": null,
+  "trace_idle_events": true,
+  "trace_sched_migrate": false,
+  "trace_gpu_irq": false,
+  "gpu_irq_filter": null,
+  "trace_cpu_frequency": true,
+  "cache_events": "l2_rqsts.all_rfo,l2_lines_out.demand_dirty",
+  "cache_interval_ms": 100.0,
+  "msr_snapshot": true,
+  "cpuidle_snapshot": true,
+  "gpu_backend": "nvidia-smi",
+  "start_time": "2026-04-12 02:54:54",
+  "perf_mode": "system-wide",
+  "capabilities": {
+    "commands": {
+      "perf": true,
+      "trace-cmd": true,
+      "rdmsr": true,
+      "nvidia-smi": true
+    },
+    "python_modules": {
+      "pynvml": false
+    },
+    "trace_events": {
+      "power:cpu_idle": true,
+      "power:cpu_frequency": true,
+      "sched:sched_migrate_task": true,
+      "irq:irq_handler_entry": true,
+      "irq:irq_handler_exit": true
+    },
+    "cache_events": {
+      "requested": [
+        "l2_rqsts.all_rfo",
+        "l2_lines_out.demand_dirty"
+      ],
+      "supported": [
+        "l2_rqsts.all_rfo"
+      ],
+      "unsupported": {
+        "l2_lines_out.demand_dirty": "event syntax error: 'l2_lines_out.demand_dirty'\n                     \\___ parser error\nRun 'perf list' for a list of valid events\n\n Usage: perf stat [<options>] [<command>]\n\n    -e, --event <event>   event selector. use 'perf list' to list available events"
+      }
+    },
+    "gpu_backend_requested": "nvidia-smi"
+  }
+}

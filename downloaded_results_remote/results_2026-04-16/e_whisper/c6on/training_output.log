@@ -1,0 +1,8 @@
+[whisper] Processing 60 chunks of 5.0s each
+[whisper] Chunk 0/60: 1169.6ms
+[whisper] Chunk 10/60: 83.7ms
+[whisper] Chunk 20/60: 83.0ms
+[whisper] Chunk 30/60: 82.7ms
+[whisper] Chunk 40/60: 83.6ms
+[whisper] Chunk 50/60: 84.6ms
+[whisper] Done. Mean=103.8ms

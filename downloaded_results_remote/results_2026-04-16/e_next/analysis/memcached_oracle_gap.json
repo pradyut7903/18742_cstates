@@ -1,0 +1,14 @@
+{
+  "memcached_c6on": {
+    "events": 5178417,
+    "shallow_miss_rate": 0.053,
+    "deep_mistake_rate": 0.771,
+    "ambiguous_fraction": 1.171
+  },
+  "dlrm_c6on_reference": {
+    "events": 14761,
+    "shallow_miss_rate": 0.921,
+    "deep_mistake_rate": 5.616,
+    "ambiguous_fraction": 1.741
+  }
+}

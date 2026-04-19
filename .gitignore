@@ -1,0 +1,5 @@
+# GitHub hard-limits normal Git blobs to 100 MiB; keep huge traces/datasets local only.
+# See: https://docs.github.com/en/repositories/working-with-files/managing-large-files
+**/idle_events.csv
+**/ftrace_report.txt
+**/cifar-10-python.tar.gz

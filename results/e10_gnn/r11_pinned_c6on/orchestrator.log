@@ -1,0 +1,90 @@
+======================================================================
+18-742 ML Training CPU Profiling Orchestrator
+======================================================================
+Output directory: /users/sorendu/experiments/results/e10_gnn/r11_pinned_c6on
+Training command: taskset -c 0-9,20-29 /proj/cpu-utilization-PG0/gnn_venv/bin/python /users/sorendu/pradyut/18742_Profiler/gnn_train.py --epochs 3 --batch_size 1024 --num_workers 4 --prefetch 2 --hidden_channels 256 --num_layers 3 --num_neighbors 15,10,5 --lr 0.003 --dropout 0.5 --log_interval 50 --eval_every 1 --output_dir /users/sorendu/experiments/results/e10_gnn/r11_pinned_c6on/gnn_output
+
+[0/7] Collecting system info...
+  Governor: powersave
+  cpuidle: menu / intel_idle
+  GPU: Tesla P100-PCIE-12GB, 570.211.01, 250.00 W
+[1/7] Capturing pre-run state snapshot...
+[2/7] Starting core samplers...
+[3/7] Starting perf TopDown...
+[4/7] Starting optional collectors...
+[5/7] Starting training: taskset -c 0-9,20-29 /proj/cpu-utilization-PG0/gnn_venv/bin/python /users/sorendu/pradyut/18742_Profiler/gnn_train.py --epochs 3 --batch_size 1024 --num_workers 4 --prefetch 2 --hidden_channels 256 --num_layers 3 --num_neighbors 15,10,5 --lr 0.003 --dropout 0.5 --log_interval 50 --eval_every 1 --output_dir /users/sorendu/experiments/results/e10_gnn/r11_pinned_c6on/gnn_output
+Device: cuda
+  GPU: Tesla P100-PCIE-12GB
+  CUDA: 12.4
+
+Loading ogbn-products from /proj/cpu-utilization-PG0/datasets ...
+  Nodes: 2,449,029
+  Edges: 123,718,280
+  Node features: torch.Size([2449029, 100])
+  Classes: 47
+  Train nodes: 196,615
+  Val nodes:   39,323
+  Test nodes:  2,213,091
+
+Model: GraphSAGE (3 layers, 256 hidden)
+  Parameters: 206,895
+  Fan-out: [15, 10, 5]
+
+Training for 3 epochs ...
+  batch_size=1024, num_workers=4, prefetch=2, pin_memory=True
+
+Epoch 1/3
+  step   50 | loss 0.5833 | step_time 24.0ms | avg_step_time 40.6ms | nodes 51200
+  step  100 | loss 0.4867 | step_time 24.0ms | avg_step_time 26.6ms | nodes 102400
+  step  150 | loss 0.3810 | step_time 22.0ms | avg_step_time 22.8ms | nodes 153600
+  train_loss=0.6592 | train_acc=0.8278 | val_acc=0.8884
+  steps=193 | epoch_wall=60.9s | step_mean=28.3ms | step_std=64.2ms | step_CV=2.267
+
+Epoch 2/3
+  step   50 | loss 0.4127 | step_time 19.7ms | avg_step_time 22.5ms | nodes 51200
+  step  100 | loss 0.3623 | step_time 21.8ms | avg_step_time 21.4ms | nodes 102400
+  step  150 | loss 0.3800 | step_time 20.0ms | avg_step_time 21.6ms | nodes 153600
+  train_loss=0.3866 | train_acc=0.8940 | val_acc=0.8944
+  steps=193 | epoch_wall=58.7s | step_mean=21.9ms | step_std=2.0ms | step_CV=0.091
+
+Epoch 3/3
+  step   50 | loss 0.3912 | step_time 22.6ms | avg_step_time 22.4ms | nodes 51200
+  step  100 | loss 0.3344 | step_time 22.1ms | avg_step_time 22.3ms | nodes 102400
+  step  150 | loss 0.3241 | step_time 20.8ms | avg_step_time 22.5ms | nodes 153600
+  train_loss=0.3758 | train_acc=0.8967 | val_acc=0.9033
+  steps=193 | epoch_wall=58.7s | step_mean=22.1ms | step_std=2.0ms | step_CV=0.089
+
+Total training time: 231.4s
+Summary saved to /users/sorendu/experiments/results/e10_gnn/r11_pinned_c6on/gnn_output/summary.json
+Step times saved to /users/sorendu/experiments/results/e10_gnn/r11_pinned_c6on/gnn_output/step_times_ms.json
+Step timestamps saved to /users/sorendu/experiments/results/e10_gnn/r11_pinned_c6on/gnn_output/step_timestamps.json
+
+Done.
+Overall step CV=1.541 (high CV = irregular = governor stress)
+
+  Training finished in 279.6s (exit code: 0)
+[6/7] Stopping profilers...
+  RAPL: stopped
+  GPU: stopped
+  C-state: stopped
+  perf: already exited
+  ftrace: already exited
+  cache-events: stopped
+[7/7] Capturing post-run state snapshot...
+
+======================================================================
+Profiling complete! Output files:
+  RAPL trace     /users/sorendu/experiments/results/e10_gnn/r11_pinned_c6on/rapl_trace.csv
+  GPU trace      /users/sorendu/experiments/results/e10_gnn/r11_pinned_c6on/gpu_trace.csv
+  C-state trace  /users/sorendu/experiments/results/e10_gnn/r11_pinned_c6on/cstate_trace.csv
+  TMA results    /users/sorendu/experiments/results/e10_gnn/r11_pinned_c6on/tma_results.json
+  Training log   /users/sorendu/experiments/results/e10_gnn/r11_pinned_c6on/training_output.log
+  Run metadata   /users/sorendu/experiments/results/e10_gnn/r11_pinned_c6on/run_metadata.json
+  cpuidle before  /users/sorendu/experiments/results/e10_gnn/r11_pinned_c6on/cpuidle_before.json
+  cpuidle after   /users/sorendu/experiments/results/e10_gnn/r11_pinned_c6on/cpuidle_after.json
+  msr state       /users/sorendu/experiments/results/e10_gnn/r11_pinned_c6on/msr_state.json
+  idle events     /users/sorendu/experiments/results/e10_gnn/r11_pinned_c6on/idle_events.csv
+  cache events    /users/sorendu/experiments/results/e10_gnn/r11_pinned_c6on/cache_events.csv
+
+Next: python3 analyze_results.py --input /users/sorendu/experiments/results/e10_gnn/r11_pinned_c6on
+======================================================================

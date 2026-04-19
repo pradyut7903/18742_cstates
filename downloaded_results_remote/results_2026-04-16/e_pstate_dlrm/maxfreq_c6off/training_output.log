@@ -1,0 +1,26 @@
+[DLRM] Using device: cuda
+[DLRM] Model loaded. Warming up 200 queries...
+[DLRM] Warmup done. Running 10000 inference queries...
+[DLRM] Query 0/10000
+[DLRM] Query 500/10000
+[DLRM] Query 1000/10000
+[DLRM] Query 1500/10000
+[DLRM] Query 2000/10000
+[DLRM] Query 2500/10000
+[DLRM] Query 3000/10000
+[DLRM] Query 3500/10000
+[DLRM] Query 4000/10000
+[DLRM] Query 4500/10000
+[DLRM] Query 5000/10000
+[DLRM] Query 5500/10000
+[DLRM] Query 6000/10000
+[DLRM] Query 6500/10000
+[DLRM] Query 7000/10000
+[DLRM] Query 7500/10000
+[DLRM] Query 8000/10000
+[DLRM] Query 8500/10000
+[DLRM] Query 9000/10000
+[DLRM] Query 9500/10000
+[DLRM] Done. Mean latency=3.490ms  P99=3.509ms
+[DLRM] Throughput=223.8 QPS  Total=44.7s
+[DLRM] Summary -> /users/sorendu/pradyut/experiments/results/e_pstate_dlrm/maxfreq_c6off/dlrm_output/dlrm_summary.json

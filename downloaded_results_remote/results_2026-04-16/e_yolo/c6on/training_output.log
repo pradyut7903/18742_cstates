@@ -1,0 +1,8 @@
+[yolo] Processing 3000 synthetic frames
+[yolo] Frame 0/3000: 962.5ms, 2 detections
+[yolo] Frame 500/3000: 8.4ms, 0 detections
+[yolo] Frame 1000/3000: 8.4ms, 0 detections
+[yolo] Frame 1500/3000: 9.0ms, 1 detections
+[yolo] Frame 2000/3000: 8.5ms, 0 detections
+[yolo] Frame 2500/3000: 9.0ms, 1 detections
+[yolo] Done. FPS=112.2, mean_lat=8.9ms

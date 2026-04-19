@@ -1,0 +1,2 @@
+[ftrace_sampler] Parsed 55412 idle events -> /users/sorendu/pradyut/experiments/results/e_yolo/c6off/idle_events.csv
+[orchestrator] Done. Duration=69.2s  returncode=0

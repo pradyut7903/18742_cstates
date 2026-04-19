@@ -1,0 +1,13 @@
+{
+  "experiment": "E5-R00",
+  "workload": "vLLM_inference",
+  "placement": "default",
+  "c6_mode": "off",
+  "model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+  "server_flags": "--dtype float16 --tensor-parallel-size 1 --gpu-memory-utilization 0.60 --enforce-eager",
+  "rates_tested": [2, 5],
+  "duration_per_rate_s": 180,
+  "cpu_topology": "2-socket Xeon Silver 4114, 10c/socket HT, 40 logical CPUs",
+  "gpu": "Tesla P100-PCIE-12GB",
+  "socket0_cpus": "0-9,20-29"
+}

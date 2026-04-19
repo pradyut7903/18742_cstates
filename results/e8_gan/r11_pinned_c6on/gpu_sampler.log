@@ -1,0 +1,4 @@
+Discovered GPUs: gpu0=Tesla P100-PCIE-12GB
+Using backend: nvidia-smi
+Sampling interval: 500.0ms
+Done: 287 GPU samples in 143.7s -> /users/sorendu/experiments/results/e8_gan/r11_pinned_c6on/gpu_trace.csv

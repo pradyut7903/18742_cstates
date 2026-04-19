@@ -1,0 +1,3 @@
+Running TMA timeseries: 1.0s intervals for 60.0s total
+Raw timeseries saved to /users/sorendu/experiments/results/e5_vllm/r10_pinned_c6off/rate2/tma_results_raw.txt
+Summary saved to /users/sorendu/experiments/results/e5_vllm/r10_pinned_c6off/rate2/tma_results.json
