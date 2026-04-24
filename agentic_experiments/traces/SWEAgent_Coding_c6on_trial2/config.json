@@ -1,0 +1,9 @@
+{
+  "cmd": "/users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/swe_agent_runner.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_tasks 10 --max_steps 5 --output '/users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6on_trial2/workload_traces'",
+  "output": "/users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6on_trial2",
+  "workload_tag": "A4",
+  "cstate_config": "c6on",
+  "interval_ms": 250.0,
+  "skip_ftrace": false,
+  "skip_perf": false
+}

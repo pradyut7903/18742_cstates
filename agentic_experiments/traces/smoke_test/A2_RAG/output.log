@@ -1,0 +1,11 @@
+[A2-RAG] Building synthetic corpus of 1000 passages...
+[A2-RAG] FAISS index built: 1000 vectors, dim=384
+[A2-RAG] Running 5 queries, corpus_size=1000
+  Query 1/5: retrieval=0.000s gen=0.658s (retrieval=0%)
+  Query 2/5: retrieval=0.000s gen=0.458s (retrieval=0%)
+  Query 3/5: retrieval=0.000s gen=0.236s (retrieval=0%)
+  Query 4/5: retrieval=0.000s gen=0.360s (retrieval=0%)
+  Query 5/5: retrieval=0.000s gen=0.459s (retrieval=0%)
+
+[A2-RAG] DONE. Total=2.2s
+  Avg retrieval=0.000s (0% of latency)

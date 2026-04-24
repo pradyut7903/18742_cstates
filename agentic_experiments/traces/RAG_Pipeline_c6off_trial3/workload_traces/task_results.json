@@ -1,0 +1,242 @@
+[
+  {
+    "query": "What is machine learning?",
+    "answer": "Machine learning is a field of artificial intelligence that involves the use of algorithms and data to learn and improve from experience. It is a powerful tool for automating tasks and making predictions based on data, and it has numerous applications in various fields, including healthcare, finance, and marketing. In this context, machine learning refers to the use of algorithms and data to learn and improve from experience in a specific context, such as a synthetic document about topic 50.",
+    "retrieval_s": 0.0107,
+    "generation_s": 0.5537,
+    "total_s": 0.5647,
+    "retrieval_pct": 1.9
+  },
+  {
+    "query": "How does the internet work?",
+    "answer": "The internet works by connecting computers and devices through a network of routers, servers, and other devices. Each device on the network has a unique IP address, which is a numerical identifier assigned to it by the Internet Assigned Numbers Authority (IANA). When a device sends a request to a website, it sends an HTTP request to the server that hosts the website, which then sends the request to the router that connects to the internet. The router then forwards the request to the appropriate server on the internet, which then responds to the request with the requested content. This process is repeated for each request sent by",
+    "retrieval_s": 0.0108,
+    "generation_s": 0.4526,
+    "total_s": 0.4636,
+    "retrieval_pct": 2.3
+  },
+  {
+    "query": "What causes climate change?",
+    "answer": "The passage does not provide a specific cause for climate change. The context suggests that the topic being discussed is one of several related issues, including topics 96, 28, and 83. The document is a synthetic one, meaning it is not based on real-life events or data. Therefore, the cause of climate change is not explicitly stated in the passage.",
+    "retrieval_s": 0.011,
+    "generation_s": 0.2954,
+    "total_s": 0.3065,
+    "retrieval_pct": 3.6
+  },
+  {
+    "query": "What is quantum computing?",
+    "answer": "The passage does not provide a clear definition of quantum computing. However, it does mention that quantum computing is a type of computing that utilizes quantum mechanics to perform calculations. This means that quantum computing involves the use of quantum bits (qubits) that can exist in multiple states simultaneously, which allows for more efficient and powerful calculations than classical computing. The passage also mentions that quantum computing is still in its early stages of development, with significant research and development required to fully realize its potential.",
+    "retrieval_s": 0.0112,
+    "generation_s": 0.3646,
+    "total_s": 0.376,
+    "retrieval_pct": 3.0
+  },
+  {
+    "query": "How do vaccines work?",
+    "answer": "The context provided in the question does not provide a specific passage or passage number to answer the question. However, based on the context, the question can be answered as follows:\n\nHow do vaccines work?\n\nThe answer to this question is that vaccines work by stimulating the body's immune system to produce antibodies against a specific pathogen, such as a virus or bacteria. These antibodies help the body recognize and fight off the pathogen, preventing infection and reducing the risk of severe illness or death. The specific mechanisms by which vaccines",
+    "retrieval_s": 0.0117,
+    "generation_s": 0.4546,
+    "total_s": 0.4665,
+    "retrieval_pct": 2.5
+  },
+  {
+    "query": "What is artificial intelligence?",
+    "answer": "Artificial intelligence (AI) is a field of computer science that involves the development of machines that can perform tasks that are typically done by humans, such as learning, reasoning, and problem-solving. AI is based on the principles of computer science, including programming, algorithms, and data analysis. It has been used in various fields, including healthcare, finance, and education, to improve decision-making, automate tasks, and enhance the quality of human interactions. AI is a rapidly evolving field that continues to advance with the development of new technologies and techniques.",
+    "retrieval_s": 0.0126,
+    "generation_s": 0.4431,
+    "total_s": 0.4559,
+    "retrieval_pct": 2.8
+  },
+  {
+    "query": "How does a computer processor work?",
+    "answer": "A computer processor is a complex and sophisticated device that is responsible for executing instructions and processing data. It consists of various components, including the central processing unit (CPU), memory, input/output (I/O) devices, and peripheral devices.\n\nThe CPU is the brain of the computer processor and is responsible for executing instructions. It receives and executes instructions from the memory, which is a collection of random-access memory (RAM) chips. The CPU then performs the necessary calculations and manipulations to execute the instructions.\n\nMemory is a critical component of the computer processor, as it stores and",
+    "retrieval_s": 0.0124,
+    "generation_s": 0.465,
+    "total_s": 0.4776,
+    "retrieval_pct": 2.6
+  },
+  {
+    "query": "What is the greenhouse effect?",
+    "answer": "The greenhouse effect is a natural phenomenon that occurs in the Earth's atmosphere due to the presence of greenhouse gases such as carbon dioxide, methane, and nitrous oxide. These gases trap heat from the Earth's surface, causing the Earth's temperature to increase. The greenhouse effect is responsible for the warming of the Earth's climate, which has significant impacts on the environment, agriculture, and human health.",
+    "retrieval_s": 0.0143,
+    "generation_s": 0.3647,
+    "total_s": 0.3792,
+    "retrieval_pct": 3.8
+  },
+  {
+    "query": "What is DNA and how does it work?",
+    "answer": "DNA is a molecule that is responsible for carrying genetic information in living organisms. It is made up of nucleotides (adenine, guanine, cytosine, and thymine) and is composed of a double helix structure. DNA is stored in the nucleus of cells and is responsible for the transmission of genetic information from one generation to the next. It is essential for the development, growth, and maintenance of all living organisms.",
+    "retrieval_s": 0.0129,
+    "generation_s": 0.368,
+    "total_s": 0.3811,
+    "retrieval_pct": 3.4
+  },
+  {
+    "query": "How do neural networks learn?",
+    "answer": "Neural networks learn by processing and analyzing large amounts of data. They use a process called backpropagation, which involves updating the weights of the neural network based on the errors or misclassifications of the network. This process involves iteratively adjusting the weights of the network until the errors are minimized.\n\nThe process of backpropagation works by propagating errors or misclassifications backward through the network, starting from the output layer and working its way up to the input layer. This process involves calculating the error or misclassification for each node in the network, and then updating the weights of the node",
+    "retrieval_s": 0.0128,
+    "generation_s": 0.4642,
+    "total_s": 0.4772,
+    "retrieval_pct": 2.7
+  },
+  {
+    "query": "What is blockchain technology?",
+    "answer": "Blockchain technology is a decentralized, distributed ledger technology that enables secure and transparent transactions without the need for a central authority. It is a peer-to-peer network that records transactions in a public and immutable ledger, making them tamper-proof and tamper-evident. The technology is used in various industries, including finance, healthcare, supply chain management, and e-commerce, among others.",
+    "retrieval_s": 0.0178,
+    "generation_s": 0.327,
+    "total_s": 0.3451,
+    "retrieval_pct": 5.2
+  },
+  {
+    "query": "How does GPS work?",
+    "answer": "GPS (Global Positioning System) works by using satellites to transmit signals to a receiver on Earth. These signals are then processed by a receiver on the ground to determine the location of the receiver. The receiver uses this information to calculate the position of the satellite that sent the signal, which is then used to determine the location of the receiver. The process is repeated continuously, allowing for precise and accurate location tracking.",
+    "retrieval_s": 0.0127,
+    "generation_s": 0.3132,
+    "total_s": 0.3261,
+    "retrieval_pct": 3.9
+  },
+  {
+    "query": "What is the difference between RAM and storage?",
+    "answer": "The passage does not explicitly state the difference between RAM and storage, but it does provide examples of synthetic documents that use the two terms interchangeably. The context suggests that RAM refers to the temporary storage of data in a computer's memory, while storage refers to the permanent storage of data in a computer's hard drive or other storage devices. The examples provided in the passage demonstrate how the terms are used interchangeably, with RAM being used to refer to the temporary storage of data and storage being used to refer to the permanent storage of data.",
+    "retrieval_s": 0.0124,
+    "generation_s": 0.4139,
+    "total_s": 0.4264,
+    "retrieval_pct": 2.9
+  },
+  {
+    "query": "How does encryption work?",
+    "answer": "Encryption is a process of converting plaintext (unencrypted text) into ciphertext (encrypted text) using a key. The key is used to encrypt the plaintext, which is then decrypted to reveal the original text. The process of encryption is called encryption, and the process of decryption is called decryption. The key is typically a secret code that is used to encrypt and decrypt the text.\n\nIn the context of the given passage, encryption is used to protect the content of the document. The document is encrypted using a key, which is then used to decrypt the content. The key",
+    "retrieval_s": 0.0126,
+    "generation_s": 0.4648,
+    "total_s": 0.4775,
+    "retrieval_pct": 2.6
+  },
+  {
+    "query": "What is photosynthesis?",
+    "answer": "Photosynthesis is a process in which plants and other organisms convert light energy into chemical energy through the process of photosynthesis. It is the primary process by which organisms obtain energy from the sun and convert it into usable forms. The process involves the collaboration of chlorophyll, which absorbs light energy, and the enzyme complexes of the chloroplasts, which convert the absorbed energy into chemical energy. The process is essential for the survival and growth of plants and other organisms, as it provides them with the necessary energy to carry out their metabolic processes.",
+    "retrieval_s": 0.0175,
+    "generation_s": 0.4503,
+    "total_s": 0.4681,
+    "retrieval_pct": 3.7
+  },
+  {
+    "query": "How do electric vehicles work?",
+    "answer": "To answer the question \"How do electric vehicles work?\" in a concise manner, we can use the following context:\n\nPassage 73901: This is a synthetic document about topic 1.\n\nIn this passage, the author discusses the concept of electric vehicles (EVs) and how they work. The passage provides a brief overview of the technology behind EVs, including the use of electric motors, batteries, and charging systems. The author also mentions some of the benefits and drawbacks of EVs, such as their low emissions and the need for",
+    "retrieval_s": 0.0125,
+    "generation_s": 0.4635,
+    "total_s": 0.4762,
+    "retrieval_pct": 2.6
+  },
+  {
+    "query": "What causes earthquakes?",
+    "answer": "The passage does not provide a specific cause for earthquakes. The context suggests that the topic being discussed is earthquakes, and the document is a synthetic one about earthquakes. Therefore, the question is not specific to a particular cause, but rather about the topic being discussed.",
+    "retrieval_s": 0.0186,
+    "generation_s": 0.2308,
+    "total_s": 0.2496,
+    "retrieval_pct": 7.4
+  },
+  {
+    "query": "What is the ozone layer?",
+    "answer": "The ozone layer is a layer of oxygen-rich gas in the Earth's atmosphere that protects the planet from the sun's ultraviolet (UV) radiation. It is formed by the interaction of oxygen atoms with ozone molecules, which are present in the stratosphere. The ozone layer is essential for protecting life on Earth from the damaging effects of UV radiation, which can cause skin cancer, eye damage, and other health problems. The ozone layer is essential for maintaining the Earth's climate by regulating the amount of UV radiation that reaches the surface of",
+    "retrieval_s": 0.0124,
+    "generation_s": 0.4644,
+    "total_s": 0.477,
+    "retrieval_pct": 2.6
+  },
+  {
+    "query": "How does the human immune system work?",
+    "answer": "The human immune system works by identifying and eliminating foreign invaders, such as viruses, bacteria, and other pathogens, through a series of processes. The immune system consists of several components, including lymphocytes (T and B cells), antibodies, and natural killer cells.\n\nLymphocytes are a type of white blood cell that are responsible for recognizing and attacking foreign invaders. They are divided into two main types: B cells and T cells. B cells produce antibodies, which are proteins that bind to specific antig",
+    "retrieval_s": 0.0178,
+    "generation_s": 0.4651,
+    "total_s": 0.4831,
+    "retrieval_pct": 3.7
+  },
+  {
+    "query": "What is dark matter?",
+    "answer": "The context provided in the question does not provide a clear answer to the question. The only passage that mentions dark matter is passage 39903, which is a synthetic document about topic 3. The passage does not provide any information about dark matter. Therefore, the question is not clear and requires further context to answer.",
+    "retrieval_s": 0.0127,
+    "generation_s": 0.2605,
+    "total_s": 0.2733,
+    "retrieval_pct": 4.6
+  },
+  {
+    "query": "How do solar panels generate electricity?",
+    "answer": "The passage does not provide a direct answer to the question \"How do solar panels generate electricity?\" Instead, it provides a brief summary of the process of generating electricity from solar panels. The passage mentions that solar panels convert sunlight into electricity through the process of photoelectric effect, which involves the absorption of light energy by the solar cells and the release of electrons. The passage also mentions that solar panels can generate electricity in various forms, including direct current (DC) and alternating current (AC). However, it does not provide a detailed explanation of how these different forms of electricity are generated",
+    "retrieval_s": 0.0127,
+    "generation_s": 0.4636,
+    "total_s": 0.4765,
+    "retrieval_pct": 2.7
+  },
+  {
+    "query": "What is CRISPR gene editing?",
+    "answer": "CRISPR gene editing is a technology that allows for precise and targeted changes to DNA sequences. It is a synthetic document about topic 41, which is about a topic related to genetics and biology. The passage does not directly mention CRISPR gene editing, but it is mentioned in the context of a synthetic document about topic 41.",
+    "retrieval_s": 0.0175,
+    "generation_s": 0.2908,
+    "total_s": 0.3086,
+    "retrieval_pct": 5.7
+  },
+  {
+    "query": "How does 5G wireless work?",
+    "answer": "The context provided in the question does not provide a specific answer to the question. However, based on the given context, it can be inferred that 5G wireless refers to the fifth-generation wireless technology, which is a high-speed wireless communication system that uses radio waves to transmit data at a faster rate than previous generations. It is a significant advancement in wireless technology that promises to revolutionize the way we communicate, connect, and access information.",
+    "retrieval_s": 0.0182,
+    "generation_s": 0.3527,
+    "total_s": 0.3712,
+    "retrieval_pct": 4.9
+  },
+  {
+    "query": "What causes inflation?",
+    "answer": "The passage does not provide a specific cause for inflation. The context suggests that the causes of inflation are not explicitly mentioned in the given passage. The question asks what causes inflation, and the answer provided is that inflation is caused by various factors, including monetary policy, fiscal policy, and global economic conditions.",
+    "retrieval_s": 0.0176,
+    "generation_s": 0.2598,
+    "total_s": 0.2776,
+    "retrieval_pct": 6.3
+  },
+  {
+    "query": "How does natural language processing work?",
+    "answer": "Natural language processing (NLP) is a field of computer science that involves analyzing and understanding human language. It involves the use of algorithms, machine learning, and natural language processing techniques to extract meaning and information from text. NLP is used in various applications, including search engines, chatbots, and natural language generation.\n\nNLP works by breaking down text into its component parts, such as words, sentences, and phrases. This process involves analyzing the syntax, semantics, and pragmatics of the text. NLP algorithms then use this information to identify and extract meaning from the text.",
+    "retrieval_s": 0.0176,
+    "generation_s": 0.4664,
+    "total_s": 0.4842,
+    "retrieval_pct": 3.6
+  },
+  {
+    "query": "What is reinforcement learning?",
+    "answer": "Reinforcement learning (RL) is a machine learning technique that allows machines to learn and improve their behavior based on feedback from their environment. In RL, a machine is programmed to make decisions based on the rewards it receives from interacting with the environment. This process is repeated repeatedly, and the machine learns to optimize its behavior based on the feedback it receives. RL is used in a variety of applications, including robotics, gaming, and healthcare.",
+    "retrieval_s": 0.0169,
+    "generation_s": 0.3579,
+    "total_s": 0.375,
+    "retrieval_pct": 4.5
+  },
+  {
+    "query": "How do rockets work?",
+    "answer": "The context provided in the question does not provide a specific passage that directly addresses the question. However, based on the context, the question can be rephrased as follows:\n\nHow do rockets work?\n\nThe answer to this question can be found in the following synthetic documents:\n\n- Passage 61877: This synthetic document discusses the principles of rocket science and the various types of rockets.\n- Passage 30110: This synthetic document provides an overview of the history and development of rockets.\n- Passage 790",
+    "retrieval_s": 0.0177,
+    "generation_s": 0.4544,
+    "total_s": 0.4724,
+    "retrieval_pct": 3.8
+  },
+  {
+    "query": "What is the big bang theory?",
+    "answer": "The big bang theory is a hypothetical theory that proposes that the universe began as a single, infinitely dense and expanding singularity, known as the big bang. It is a scientific theory that has been extensively studied and debated by scientists and philosophers for over 50 years. The theory has been tested and confirmed by numerous observations and experiments, including the detection of gravitational waves and the expansion of the universe. The big bang theory has had a profound impact on our understanding of the universe and has contributed to our understanding of the origins and evolution of the cosmos.",
+    "retrieval_s": 0.017,
+    "generation_s": 0.4478,
+    "total_s": 0.4651,
+    "retrieval_pct": 3.7
+  },
+  {
+    "query": "How does WiFi work?",
+    "answer": "The context provided in the question does not provide a specific answer to the question. However, based on the given context, the question can be rephrased as follows:\n\nHow does WiFi work, according to the given passages?\n\nThe given passages do not provide a specific answer to this question. However, they provide examples of how WiFi works, which can be used to answer the question.",
+    "retrieval_s": 0.0185,
+    "generation_s": 0.3217,
+    "total_s": 0.3406,
+    "retrieval_pct": 5.4
+  },
+  {
+    "query": "What is deep learning?",
+    "answer": "Deep learning is a type of artificial intelligence (AI) that involves the use of neural networks, which are complex computational models that mimic the structure and function of the human brain. These networks can learn from data by processing it in a way that mimics the way the brain processes information. Deep learning has been used in a wide range of applications, including image recognition, speech recognition, natural language processing, and robotics. It has also been applied to a variety of fields, including finance, healthcare, and transportation. Overall, deep learning has the potential to revolutionize many areas of technology and society by",
+    "retrieval_s": 0.0171,
+    "generation_s": 0.4662,
+    "total_s": 0.4835,
+    "retrieval_pct": 3.5
+  }
+]

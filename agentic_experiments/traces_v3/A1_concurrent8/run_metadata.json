@@ -1,0 +1,18 @@
+{
+  "workload_tag": "A1",
+  "cstate_config": "c6on",
+  "command": "/users/sorendu/agentic_venv/bin/python3 /users/sorendu/agentic_experiments/workloads/react_hotpotqa.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_tasks 20 --max_steps 6 --concurrency 8 --output /users/sorendu/agentic_experiments/traces_v3/A1_concurrent8/workload_traces",
+  "duration_s": 22.941,
+  "returncode": 0,
+  "end_time": "2026-04-21 14:27:45",
+  "traces": {
+    "gpu": "gpu_trace.csv",
+    "rapl": "rapl_trace.csv",
+    "cstate": "cstate_trace.csv",
+    "cpu": "cpu_trace.csv",
+    "memory": "memory_trace.csv",
+    "idle_events": "idle_events.csv",
+    "cpuidle_before": "cpuidle_before.json",
+    "cpuidle_after": "cpuidle_after.json"
+  }
+}

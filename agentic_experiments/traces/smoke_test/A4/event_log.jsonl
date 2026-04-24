@@ -1,0 +1,6 @@
+{"type": "llm", "step": 0, "duration_s": 1.6307, "input_tokens": 167, "output_tokens": 404}
+{"type": "tool", "step": 0, "tool": "python_exec", "duration_s": 0.0186, "returncode": 1, "stdout_len": 7, "stderr_len": 214}
+{"type": "llm", "step": 1, "duration_s": 1.6055, "input_tokens": 702, "output_tokens": 433}
+{"type": "tool", "step": 1, "tool": "python_exec", "duration_s": 0.0185, "returncode": 1, "stdout_len": 7, "stderr_len": 214}
+{"type": "llm", "step": 2, "duration_s": 1.6839, "input_tokens": 1263, "output_tokens": 433}
+{"type": "tool", "step": 2, "tool": "python_exec", "duration_s": 0.0183, "returncode": 1, "stdout_len": 7, "stderr_len": 214}

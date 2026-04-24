@@ -1,0 +1,82 @@
+[
+  {
+    "task_id": "T01",
+    "status": "FAILED",
+    "steps": 5,
+    "llm_calls": 5,
+    "tool_calls": 5,
+    "duration_s": 3.709
+  },
+  {
+    "task_id": "T02",
+    "status": "FAILED",
+    "steps": 5,
+    "llm_calls": 3,
+    "tool_calls": 3,
+    "duration_s": 4.207
+  },
+  {
+    "task_id": "T03",
+    "status": "FAILED",
+    "steps": 5,
+    "llm_calls": 3,
+    "tool_calls": 3,
+    "duration_s": 3.141
+  },
+  {
+    "task_id": "T04",
+    "status": "PASSED",
+    "steps": 1,
+    "llm_calls": 1,
+    "tool_calls": 1,
+    "duration_s": 1.869
+  },
+  {
+    "task_id": "T05",
+    "status": "FAILED",
+    "steps": 5,
+    "llm_calls": 4,
+    "tool_calls": 4,
+    "duration_s": 2.536
+  },
+  {
+    "task_id": "T06",
+    "status": "FAILED",
+    "steps": 5,
+    "llm_calls": 3,
+    "tool_calls": 3,
+    "duration_s": 4.927
+  },
+  {
+    "task_id": "T07",
+    "status": "FAILED",
+    "steps": 5,
+    "llm_calls": 3,
+    "tool_calls": 3,
+    "duration_s": 3.441
+  },
+  {
+    "task_id": "T08",
+    "status": "FAILED",
+    "steps": 5,
+    "llm_calls": 3,
+    "tool_calls": 3,
+    "duration_s": 4.7
+  },
+  {
+    "task_id": "T09",
+    "status": "FAILED",
+    "steps": 5,
+    "llm_calls": 3,
+    "tool_calls": 3,
+    "duration_s": 5.159
+  },
+  {
+    "task_id": "T10",
+    "status": "FAILED",
+    "steps": 5,
+    "llm_calls": 3,
+    "tool_calls": 3,
+    "duration_s": 5.919
+  }
+]

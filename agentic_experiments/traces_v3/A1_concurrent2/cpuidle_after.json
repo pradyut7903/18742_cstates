@@ -1,0 +1,1026 @@
+{
+  "cpu0": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 254629241,
+      "usage": 12206549,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 1759366,
+      "usage": 5879,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4507654346,
+      "usage": 123210,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3342098389,
+      "usage": 171672,
+      "disable": "0"
+    }
+  },
+  "cpu1": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 253759012,
+      "usage": 12166022,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 4931551,
+      "usage": 28965,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4491476194,
+      "usage": 93266,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3158874936,
+      "usage": 105079,
+      "disable": "0"
+    }
+  },
+  "cpu2": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 261811442,
+      "usage": 12679680,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 1611460,
+      "usage": 8118,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4506209236,
+      "usage": 208423,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3354955889,
+      "usage": 83369,
+      "disable": "0"
+    }
+  },
+  "cpu3": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 257559004,
+      "usage": 12379644,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 44070156,
+      "usage": 25138,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4541588328,
+      "usage": 96977,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3257413731,
+      "usage": 135248,
+      "disable": "0"
+    }
+  },
+  "cpu4": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 262384843,
+      "usage": 12658150,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 4382763,
+      "usage": 9526,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4470891234,
+      "usage": 86921,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3349290665,
+      "usage": 52160,
+      "disable": "0"
+    }
+  },
+  "cpu5": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 258207367,
+      "usage": 12413150,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 2802061,
+      "usage": 7213,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4518549799,
+      "usage": 29644,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3341940040,
+      "usage": 229988,
+      "disable": "0"
+    }
+  },
+  "cpu6": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 261530380,
+      "usage": 12531409,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 990265,
+      "usage": 6169,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4506177830,
+      "usage": 57293,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3355614724,
+      "usage": 64160,
+      "disable": "0"
+    }
+  },
+  "cpu7": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 205282991,
+      "usage": 9848785,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 8571422,
+      "usage": 30709,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4520666719,
+      "usage": 61748,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3207749734,
+      "usage": 159657,
+      "disable": "0"
+    }
+  },
+  "cpu8": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 254321177,
+      "usage": 12202020,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 1232861,
+      "usage": 9993,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4516844186,
+      "usage": 63240,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3353731429,
+      "usage": 80137,
+      "disable": "0"
+    }
+  },
+  "cpu9": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 233657927,
+      "usage": 11223594,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 20369728,
+      "usage": 11171,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4453090079,
+      "usage": 56035,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3309951045,
+      "usage": 221170,
+      "disable": "0"
+    }
+  },
+  "cpu10": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 261316170,
+      "usage": 12428260,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 932908,
+      "usage": 7535,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4458675698,
+      "usage": 160678,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3363447078,
+      "usage": 68859,
+      "disable": "0"
+    }
+  },
+  "cpu11": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 257507878,
+      "usage": 12364807,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 31308439,
+      "usage": 17757,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4551061808,
+      "usage": 70807,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3289071457,
+      "usage": 187734,
+      "disable": "0"
+    }
+  },
+  "cpu12": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 262924295,
+      "usage": 12591681,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 1137241,
+      "usage": 12320,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4470294668,
+      "usage": 134084,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3360853209,
+      "usage": 60843,
+      "disable": "0"
+    }
+  },
+  "cpu13": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 254572836,
+      "usage": 12242206,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 17321220,
+      "usage": 11769,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4533997762,
+      "usage": 53475,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3322040222,
+      "usage": 267866,
+      "disable": "0"
+    }
+  },
+  "cpu14": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 263265407,
+      "usage": 12619383,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 795944,
+      "usage": 7692,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4518745385,
+      "usage": 106522,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3368415710,
+      "usage": 37302,
+      "disable": "0"
+    }
+  },
+  "cpu15": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 96573590,
+      "usage": 4654483,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 7878521,
+      "usage": 20309,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4499317015,
+      "usage": 45107,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3244843312,
+      "usage": 259434,
+      "disable": "0"
+    }
+  },
+  "cpu16": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 255878917,
+      "usage": 12271419,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 1449987,
+      "usage": 7923,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4518188786,
+      "usage": 57319,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3354762644,
+      "usage": 23520,
+      "disable": "0"
+    }
+  },
+  "cpu17": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 257343323,
+      "usage": 12339060,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 25225530,
+      "usage": 22669,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4513321896,
+      "usage": 51270,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3221164827,
+      "usage": 276399,
+      "disable": "0"
+    }
+  },
+  "cpu18": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 263126512,
+      "usage": 12753854,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 1121879,
+      "usage": 12317,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4512166098,
+      "usage": 209672,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3365330674,
+      "usage": 40838,
+      "disable": "0"
+    }
+  },
+  "cpu19": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 255024692,
+      "usage": 12252493,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 6486123,
+      "usage": 21477,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4506318931,
+      "usage": 47926,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3287113985,
+      "usage": 226482,
+      "disable": "0"
+    }
+  },
+  "cpu20": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 262878786,
+      "usage": 12679486,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 1438760,
+      "usage": 9427,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4493550572,
+      "usage": 60868,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3366290627,
+      "usage": 26986,
+      "disable": "0"
+    }
+  },
+  "cpu21": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 250179032,
+      "usage": 12022003,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 14498062,
+      "usage": 13028,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4527049124,
+      "usage": 47627,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3303635622,
+      "usage": 224962,
+      "disable": "0"
+    }
+  },
+  "cpu22": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 263454310,
+      "usage": 12621596,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 1194813,
+      "usage": 7988,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4517267466,
+      "usage": 94562,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3365395730,
+      "usage": 39017,
+      "disable": "0"
+    }
+  },
+  "cpu23": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 254510905,
+      "usage": 12228042,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 13327788,
+      "usage": 10094,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4526245207,
+      "usage": 54934,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3324149723,
+      "usage": 215445,
+      "disable": "0"
+    }
+  },
+  "cpu24": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 262499288,
+      "usage": 12598936,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 1336311,
+      "usage": 7257,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4519433838,
+      "usage": 48310,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3370879283,
+      "usage": 20151,
+      "disable": "0"
+    }
+  },
+  "cpu25": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 254340315,
+      "usage": 12234442,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 5650702,
+      "usage": 7053,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4515263986,
+      "usage": 39244,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3349330185,
+      "usage": 152659,
+      "disable": "0"
+    }
+  },
+  "cpu26": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 260825589,
+      "usage": 12397053,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 710193,
+      "usage": 9218,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4510303837,
+      "usage": 705526,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3354040131,
+      "usage": 354822,
+      "disable": "0"
+    }
+  },
+  "cpu27": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 258111765,
+      "usage": 12410594,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 3794630,
+      "usage": 7016,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4511409990,
+      "usage": 38834,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3356701186,
+      "usage": 192071,
+      "disable": "0"
+    }
+  },
+  "cpu28": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 262484262,
+      "usage": 12570171,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 7144791,
+      "usage": 51899,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4480559474,
+      "usage": 558844,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3359066503,
+      "usage": 70248,
+      "disable": "0"
+    }
+  },
+  "cpu29": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 256547948,
+      "usage": 12351788,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 2826729,
+      "usage": 7276,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4515771960,
+      "usage": 31421,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3361194024,
+      "usage": 140419,
+      "disable": "0"
+    }
+  },
+  "cpu30": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 263340802,
+      "usage": 12624763,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 1646872,
+      "usage": 10424,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4509769133,
+      "usage": 61278,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3354948429,
+      "usage": 41251,
+      "disable": "0"
+    }
+  },
+  "cpu31": {
+    "state0": {
+      "name": "POLL",
+      "time_us": 260402757,
+      "usage": 12597431,
+      "disable": "0"
+    },
+    "state1": {
+      "name": "C1",
+      "time_us": 8688282,
+      "usage": 13973,
+      "disable": "0"
+    },
+    "state2": {
+      "name": "C1E",
+      "time_us": 4441988342,
+      "usage": 37240,
+      "disable": "0"
+    },
+    "state3": {
+      "name": "C3",
+      "time_us": 0,
+      "usage": 0,
+      "disable": "1"
+    },
+    "state4": {
+      "name": "C6",
+      "time_us": 3250094618,
+      "usage": 66986,
+      "disable": "0"
+    }
+  }
+}

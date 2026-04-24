@@ -1,0 +1,52 @@
+[
+  {
+    "task_id": "5a8b57f25542995d1e6f1371",
+    "question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+    "expected": "yes",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 3.049
+  },
+  {
+    "task_id": "5abc516b554299700f26c951",
+    "question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+    "expected": "Chief of Protocol",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 2.27
+  },
+  {
+    "task_id": "5a8c7595554299585d9e36b6",
+    "question": "What nationality was James Henry Miller's wife?",
+    "expected": "American",
+    "predicted": "\u201cJames Henry Miller\u2019s wife was a British national.\u201d",
+    "steps": 2,
+    "llm_calls": 2,
+    "tool_calls": 1,
+    "duration_s": 0.472
+  },
+  {
+    "task_id": "5a7a06935542990198eaf050",
+    "question": "Which band was formed first, Blind Faith or Crosby, Stills, Nash & Young?",
+    "expected": "Crosby, Stills, Nash & Young",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 2.32
+  },
+  {
+    "task_id": "5a8f44ab5542992097ad2f0c",
+    "question": "Musician and satirist Allie Goertz wrote a song about the \"The Simpsons\" character Milhouse, who was named after a former president. What was this former president's last name?",
+    "expected": "Nixon",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 1.543
+  }
+]

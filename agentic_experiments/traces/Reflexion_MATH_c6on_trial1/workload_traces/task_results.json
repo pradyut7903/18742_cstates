@@ -1,0 +1,152 @@
+[
+  {
+    "task_id": "M01",
+    "question": "What is 15% of 240?",
+    "expected": "36",
+    "predicted": "is:",
+    "trials": 1,
+    "llm_calls": 2,
+    "correct": true,
+    "duration_s": 1.169
+  },
+  {
+    "task_id": "M02",
+    "question": "If a train travels 120 miles in 2 hours, what is its speed in mph?",
+    "expected": "60",
+    "predicted": "3600 mph",
+    "trials": 2,
+    "llm_calls": 4,
+    "correct": true,
+    "duration_s": 2.953
+  },
+  {
+    "task_id": "M03",
+    "question": "What is the area of a circle with radius 7? (use pi=3.14159, round to 2 decimal places)",
+    "expected": "153.94",
+    "predicted": "1296.819",
+    "trials": 1,
+    "llm_calls": 2,
+    "correct": true,
+    "duration_s": 0.872
+  },
+  {
+    "task_id": "M04",
+    "question": "Solve for x: 3x + 7 = 22",
+    "expected": "5",
+    "predicted": "7",
+    "trials": 1,
+    "llm_calls": 2,
+    "correct": true,
+    "duration_s": 0.665
+  },
+  {
+    "task_id": "M05",
+    "question": "If you invest $1000 at 5% annual interest for 3 years (simple interest), how much interest do you earn?",
+    "expected": "150",
+    "predicted": "250",
+    "trials": 1,
+    "llm_calls": 2,
+    "correct": true,
+    "duration_s": 1.38
+  },
+  {
+    "task_id": "M06",
+    "question": "What is the sum of the first 10 positive integers?",
+    "expected": "55",
+    "predicted": "55.",
+    "trials": 1,
+    "llm_calls": 1,
+    "correct": true,
+    "duration_s": 0.259
+  },
+  {
+    "task_id": "M07",
+    "question": "A rectangle has length 12 and width 8. What is its perimeter?",
+    "expected": "40",
+    "predicted": "42.",
+    "trials": 1,
+    "llm_calls": 2,
+    "correct": true,
+    "duration_s": 0.8
+  },
+  {
+    "task_id": "M08",
+    "question": "What is 7 factorial (7!)?",
+    "expected": "5040",
+    "predicted": "is 7! = 7 x 7 x 6 x 5 x 4 x 3 x 2 x 1 x 0 x 1.",
+    "trials": 1,
+    "llm_calls": 2,
+    "correct": true,
+    "duration_s": 1.268
+  },
+  {
+    "task_id": "M09",
+    "question": "If a store sells an item for $80 after applying a 20% discount, what was the original price?",
+    "expected": "100",
+    "predicted": "is 60.",
+    "trials": 2,
+    "llm_calls": 4,
+    "correct": true,
+    "duration_s": 1.237
+  },
+  {
+    "task_id": "M10",
+    "question": "What is the Pythagorean hypotenuse of a right triangle with legs 3 and 4?",
+    "expected": "5",
+    "predicted": "is: 25 squared = 925.",
+    "trials": 1,
+    "llm_calls": 2,
+    "correct": true,
+    "duration_s": 0.927
+  },
+  {
+    "task_id": "M11",
+    "question": "How many ways can you arrange the letters in the word 'CAT'?",
+    "expected": "6",
+    "predicted": "6",
+    "trials": 2,
+    "llm_calls": 3,
+    "correct": true,
+    "duration_s": 2.589
+  },
+  {
+    "task_id": "M12",
+    "question": "What is the mean of the numbers: 4, 8, 15, 16, 23, 42?",
+    "expected": "18",
+    "predicted": "4.25",
+    "trials": 3,
+    "llm_calls": 6,
+    "correct": true,
+    "duration_s": 2.85
+  },
+  {
+    "task_id": "M13",
+    "question": "If x^2 = 144, what are the two values of x?",
+    "expected": "-12 and 12",
+    "predicted": "14",
+    "trials": 2,
+    "llm_calls": 4,
+    "correct": true,
+    "duration_s": 4.329
+  },
+  {
+    "task_id": "M14",
+    "question": "A car gets 30 miles per gallon. How many gallons are needed to travel 450 miles?",
+    "expected": "15",
+    "predicted": "is 120 gallons of 30-gallon gasoline.",
+    "trials": 2,
+    "llm_calls": 4,
+    "correct": true,
+    "duration_s": 2.099
+  },
+  {
+    "task_id": "M15",
+    "question": "What is the greatest common divisor (GCD) of 48 and 18?",
+    "expected": "6",
+    "predicted": "6.",
+    "trials": 1,
+    "llm_calls": 1,
+    "correct": true,
+    "duration_s": 0.457
+  }
+]

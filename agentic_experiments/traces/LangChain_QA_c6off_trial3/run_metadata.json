@@ -1,0 +1,18 @@
+{
+  "workload_tag": "A3",
+  "cstate_config": "c6off",
+  "command": "/users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/langchain_qa.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_queries 15 --output '/users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6off_trial3/workload_traces'",
+  "duration_s": 11.805,
+  "returncode": 0,
+  "end_time": "2026-04-20 04:43:19",
+  "traces": {
+    "gpu": "gpu_trace.csv",
+    "rapl": "rapl_trace.csv",
+    "cstate": "cstate_trace.csv",
+    "cpu": "cpu_trace.csv",
+    "memory": "memory_trace.csv",
+    "idle_events": "idle_events.csv",
+    "cpuidle_before": "cpuidle_before.json",
+    "cpuidle_after": "cpuidle_after.json"
+  }
+}

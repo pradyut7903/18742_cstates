@@ -1,0 +1,9 @@
+{
+  "cmd": "/users/sorendu/agentic_venv/bin/python3 /users/sorendu/agentic_experiments/workloads/react_hotpotqa.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_tasks 40 --max_steps 6 --concurrency 8 --enable_qos --enable_aligner --output /users/sorendu/agentic_experiments/traces_v3/Opt_ApproachAC/workload_traces",
+  "output": "/users/sorendu/agentic_experiments/traces_v3/Opt_ApproachAC",
+  "workload_tag": "A1_AppAC_Both",
+  "cstate_config": "c6on",
+  "interval_ms": 250.0,
+  "skip_ftrace": true,
+  "skip_perf": false
+}

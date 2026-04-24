@@ -1,0 +1,7 @@
+[A5-Reflexion] Running 2 tasks, max_trials=2
+  Task 1/2: What is 15% of 240?...
+    -> CORRECT in 1 trials, 2 LLM calls, 1.4s
+  Task 2/2: If a train travels 120 miles in 2 hours, what is its sp...
+    -> CORRECT in 1 trials, 2 LLM calls, 1.3s
+
+[A5-Reflexion] DONE. Total=2.7s  acc=100%  retry_rate=0%

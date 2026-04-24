@@ -1,0 +1,22 @@
+[
+  {
+    "task_id": "M01",
+    "question": "What is 15% of 240?",
+    "expected": "36",
+    "predicted": "is:",
+    "trials": 1,
+    "llm_calls": 2,
+    "correct": true,
+    "duration_s": 1.383
+  },
+  {
+    "task_id": "M02",
+    "question": "If a train travels 120 miles in 2 hours, what is its speed in mph?",
+    "expected": "60",
+    "predicted": "1.67 mph",
+    "trials": 1,
+    "llm_calls": 2,
+    "correct": true,
+    "duration_s": 1.33
+  }
+]

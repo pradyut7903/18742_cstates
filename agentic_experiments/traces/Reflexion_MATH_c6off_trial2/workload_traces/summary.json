@@ -1,0 +1,9 @@
+{
+  "workload": "A5_Reflexion_MATH",
+  "num_tasks": 15,
+  "total_duration_s": 26.946,
+  "accuracy": 1.0,
+  "avg_trials": 1.47,
+  "avg_llm_calls": 2.8,
+  "retry_rate": 0.33
+}

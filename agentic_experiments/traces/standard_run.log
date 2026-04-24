@@ -1,0 +1,350 @@
+[04:36:16] === Agentic Workload Profiling Experiment Runner ===
+[04:36:16] Workloads: A1,A2,A3,A4,A5 | Trials: 3 | Model: TinyLlama/TinyLlama-1.1B-Chat-v1.0
+[04:36:16] Checking vLLM server at http://localhost:8000...
+[04:36:16] vLLM server is UP
+[04:36:16] Setting C6: DISABLED
+[c6_disable] C6 disabled on all 32 cores via state4
+[c6_disable] Verified: 32 cores have C6 disabled
+[04:36:18] Cool-down: 10s sleep before workload
+[04:36:28] === A1 (ReAct_HotpotQA) | c6off | trial 1 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6off_trial1/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/react_hotpotqa.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_tasks 20 --max_steps 6 --output '/users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6off_trial1/workload_traces'
+[orchestrator] Workload done. Duration=44.9s rc=0
+[ftrace_sampler] Parsed 169065 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6off_trial1/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6off_trial1/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6off_trial1
+[04:37:19] === Done: A1 c6off trial1 -> /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6off_trial1 ===
+[04:37:19] Cool-down: 15s between trials
+[04:37:34] === A1 (ReAct_HotpotQA) | c6off | trial 2 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6off_trial2/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/react_hotpotqa.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_tasks 20 --max_steps 6 --output '/users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6off_trial2/workload_traces'
+[orchestrator] Workload done. Duration=44.7s rc=0
+[ftrace_sampler] Parsed 161396 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6off_trial2/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6off_trial2/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6off_trial2
+[04:38:23] === Done: A1 c6off trial2 -> /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6off_trial2 ===
+[04:38:23] Cool-down: 15s between trials
+[04:38:38] === A1 (ReAct_HotpotQA) | c6off | trial 3 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6off_trial3/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/react_hotpotqa.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_tasks 20 --max_steps 6 --output '/users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6off_trial3/workload_traces'
+[orchestrator] Workload done. Duration=44.4s rc=0
+[ftrace_sampler] Parsed 162239 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6off_trial3/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6off_trial3/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6off_trial3
+[04:39:27] === Done: A1 c6off trial3 -> /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6off_trial3 ===
+[04:39:27] Cool-down: 15s between trials
+[04:39:42] Setting C6: DISABLED
+[c6_disable] C6 disabled on all 32 cores via state4
+[c6_disable] Verified: 32 cores have C6 disabled
+[04:39:44] Cool-down: 10s sleep before workload
+[04:39:54] === A2 (RAG_Pipeline) | c6off | trial 1 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6off_trial1/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/rag_pipeline.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_queries 30 --corpus_size 100000 --output '/users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6off_trial1/workload_traces'
+[orchestrator] Workload done. Duration=20.5s rc=0
+[ftrace_sampler] Parsed 76124 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6off_trial1/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6off_trial1/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6off_trial1
+[04:40:18] === Done: A2 c6off trial1 -> /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6off_trial1 ===
+[04:40:18] Cool-down: 15s between trials
+[04:40:33] === A2 (RAG_Pipeline) | c6off | trial 2 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6off_trial2/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/rag_pipeline.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_queries 30 --corpus_size 100000 --output '/users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6off_trial2/workload_traces'
+[orchestrator] Workload done. Duration=20.1s rc=0
+[ftrace_sampler] Parsed 71969 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6off_trial2/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6off_trial2/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6off_trial2
+[04:40:58] === Done: A2 c6off trial2 -> /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6off_trial2 ===
+[04:40:58] Cool-down: 15s between trials
+[04:41:13] === A2 (RAG_Pipeline) | c6off | trial 3 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6off_trial3/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/rag_pipeline.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_queries 30 --corpus_size 100000 --output '/users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6off_trial3/workload_traces'
+[orchestrator] Workload done. Duration=20.3s rc=0
+[ftrace_sampler] Parsed 72314 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6off_trial3/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6off_trial3/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6off_trial3
+[04:41:37] === Done: A2 c6off trial3 -> /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6off_trial3 ===
+[04:41:37] Cool-down: 15s between trials
+[04:41:52] Setting C6: DISABLED
+[c6_disable] C6 disabled on all 32 cores via state4
+[c6_disable] Verified: 32 cores have C6 disabled
+[04:41:54] Cool-down: 10s sleep before workload
+[04:42:04] === A3 (LangChain_QA) | c6off | trial 1 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6off_trial1/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/langchain_qa.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_queries 15 --output '/users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6off_trial1/workload_traces'
+[orchestrator] Workload done. Duration=11.9s rc=0
+[ftrace_sampler] Parsed 47236 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6off_trial1/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6off_trial1/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6off_trial1
+[04:42:19] === Done: A3 c6off trial1 -> /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6off_trial1 ===
+[04:42:19] Cool-down: 15s between trials
+[04:42:34] === A3 (LangChain_QA) | c6off | trial 2 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6off_trial2/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/langchain_qa.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_queries 15 --output '/users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6off_trial2/workload_traces'
+[orchestrator] Workload done. Duration=12.0s rc=0
+[ftrace_sampler] Parsed 46867 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6off_trial2/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6off_trial2/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6off_trial2
+[04:42:49] === Done: A3 c6off trial2 -> /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6off_trial2 ===
+[04:42:49] Cool-down: 15s between trials
+[04:43:04] === A3 (LangChain_QA) | c6off | trial 3 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6off_trial3/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/langchain_qa.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_queries 15 --output '/users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6off_trial3/workload_traces'
+[orchestrator] Workload done. Duration=11.8s rc=0
+[ftrace_sampler] Parsed 46342 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6off_trial3/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6off_trial3/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6off_trial3
+[04:43:20] === Done: A3 c6off trial3 -> /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6off_trial3 ===
+[04:43:20] Cool-down: 15s between trials
+[04:43:35] Setting C6: DISABLED
+[c6_disable] C6 disabled on all 32 cores via state4
+[c6_disable] Verified: 32 cores have C6 disabled
+[04:43:37] Cool-down: 10s sleep before workload
+[04:43:47] === A4 (SWEAgent_Coding) | c6off | trial 1 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6off_trial1/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/swe_agent_runner.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_tasks 10 --max_steps 5 --output '/users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6off_trial1/workload_traces'
+[orchestrator] Workload done. Duration=37.7s rc=0
+[ftrace_sampler] Parsed 182738 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6off_trial1/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6off_trial1/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6off_trial1
+[04:44:30] === Done: A4 c6off trial1 -> /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6off_trial1 ===
+[04:44:30] Cool-down: 15s between trials
+[04:44:45] === A4 (SWEAgent_Coding) | c6off | trial 2 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6off_trial2/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/swe_agent_runner.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_tasks 10 --max_steps 5 --output '/users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6off_trial2/workload_traces'
+[orchestrator] Workload done. Duration=36.7s rc=0
+[ftrace_sampler] Parsed 177119 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6off_trial2/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6off_trial2/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6off_trial2
+[04:45:27] === Done: A4 c6off trial2 -> /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6off_trial2 ===
+[04:45:27] Cool-down: 15s between trials
+[04:45:42] === A4 (SWEAgent_Coding) | c6off | trial 3 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6off_trial3/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/swe_agent_runner.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_tasks 10 --max_steps 5 --output '/users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6off_trial3/workload_traces'
+[orchestrator] Workload done. Duration=36.9s rc=0
+[ftrace_sampler] Parsed 178901 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6off_trial3/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6off_trial3/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6off_trial3
+[04:46:24] === Done: A4 c6off trial3 -> /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6off_trial3 ===
+[04:46:24] Cool-down: 15s between trials
+[04:46:39] Setting C6: DISABLED
+[c6_disable] C6 disabled on all 32 cores via state4
+[c6_disable] Verified: 32 cores have C6 disabled
+[04:46:41] Cool-down: 10s sleep before workload
+[04:46:51] === A5 (Reflexion_MATH) | c6off | trial 1 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6off_trial1/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/reflexion_math.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_tasks 15 --max_trials 3 --output '/users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6off_trial1/workload_traces'
+[orchestrator] Workload done. Duration=24.3s rc=0
+[ftrace_sampler] Parsed 116453 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6off_trial1/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6off_trial1/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6off_trial1
+[04:47:21] === Done: A5 c6off trial1 -> /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6off_trial1 ===
+[04:47:21] Cool-down: 15s between trials
+[04:47:36] === A5 (Reflexion_MATH) | c6off | trial 2 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6off_trial2/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/reflexion_math.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_tasks 15 --max_trials 3 --output '/users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6off_trial2/workload_traces'
+[orchestrator] Workload done. Duration=27.7s rc=0
+[ftrace_sampler] Parsed 132833 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6off_trial2/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6off_trial2/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6off_trial2
+[04:48:08] === Done: A5 c6off trial2 -> /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6off_trial2 ===
+[04:48:08] Cool-down: 15s between trials
+[04:48:23] === A5 (Reflexion_MATH) | c6off | trial 3 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6off_trial3/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/reflexion_math.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_tasks 15 --max_trials 3 --output '/users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6off_trial3/workload_traces'
+[orchestrator] Workload done. Duration=22.4s rc=0
+[ftrace_sampler] Parsed 104753 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6off_trial3/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6off_trial3/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6off_trial3
+[04:48:49] === Done: A5 c6off trial3 -> /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6off_trial3 ===
+[04:48:49] Cool-down: 15s between trials
+[04:49:04] Setting C6: ENABLED
+[c6_enable] C6 enabled on all 32 cores via state4
+[c6_enable] Verified: 32 cores have C6 enabled
+[04:49:06] Cool-down: 10s sleep before workload
+[04:49:16] === A1 (ReAct_HotpotQA) | c6on | trial 1 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6on_trial1/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/react_hotpotqa.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_tasks 20 --max_steps 6 --output '/users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6on_trial1/workload_traces'
+[orchestrator] Workload done. Duration=44.8s rc=0
+[ftrace_sampler] Parsed 163860 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6on_trial1/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6on_trial1/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6on_trial1
+[04:50:06] === Done: A1 c6on trial1 -> /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6on_trial1 ===
+[04:50:06] Cool-down: 15s between trials
+[04:50:21] === A1 (ReAct_HotpotQA) | c6on | trial 2 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6on_trial2/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/react_hotpotqa.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_tasks 20 --max_steps 6 --output '/users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6on_trial2/workload_traces'
+[orchestrator] Workload done. Duration=44.7s rc=0
+[ftrace_sampler] Parsed 165008 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6on_trial2/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6on_trial2/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6on_trial2
+[04:51:12] === Done: A1 c6on trial2 -> /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6on_trial2 ===
+[04:51:12] Cool-down: 15s between trials
+[04:51:27] === A1 (ReAct_HotpotQA) | c6on | trial 3 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6on_trial3/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/react_hotpotqa.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_tasks 20 --max_steps 6 --output '/users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6on_trial3/workload_traces'
+[orchestrator] Workload done. Duration=44.5s rc=0
+[ftrace_sampler] Parsed 165331 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6on_trial3/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6on_trial3/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6on_trial3
+[04:52:16] === Done: A1 c6on trial3 -> /users/sorendu/cstates_master/agentic_experiments/traces/ReAct_HotpotQA_c6on_trial3 ===
+[04:52:16] Cool-down: 15s between trials
+[04:52:31] Setting C6: ENABLED
+[c6_enable] C6 enabled on all 32 cores via state4
+[c6_enable] Verified: 32 cores have C6 enabled
+[04:52:33] Cool-down: 10s sleep before workload
+[04:52:43] === A2 (RAG_Pipeline) | c6on | trial 1 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6on_trial1/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/rag_pipeline.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_queries 30 --corpus_size 100000 --output '/users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6on_trial1/workload_traces'
+[orchestrator] Workload done. Duration=20.5s rc=0
+[ftrace_sampler] Parsed 75226 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6on_trial1/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6on_trial1/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6on_trial1
+[04:53:07] === Done: A2 c6on trial1 -> /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6on_trial1 ===
+[04:53:07] Cool-down: 15s between trials
+[04:53:22] === A2 (RAG_Pipeline) | c6on | trial 2 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6on_trial2/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/rag_pipeline.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_queries 30 --corpus_size 100000 --output '/users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6on_trial2/workload_traces'
+[orchestrator] Workload done. Duration=20.4s rc=0
+[ftrace_sampler] Parsed 73198 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6on_trial2/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6on_trial2/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6on_trial2
+[04:53:46] === Done: A2 c6on trial2 -> /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6on_trial2 ===
+[04:53:46] Cool-down: 15s between trials
+[04:54:01] === A2 (RAG_Pipeline) | c6on | trial 3 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6on_trial3/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/rag_pipeline.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_queries 30 --corpus_size 100000 --output '/users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6on_trial3/workload_traces'
+[orchestrator] Workload done. Duration=20.5s rc=0
+[ftrace_sampler] Parsed 72729 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6on_trial3/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6on_trial3/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6on_trial3
+[04:54:26] === Done: A2 c6on trial3 -> /users/sorendu/cstates_master/agentic_experiments/traces/RAG_Pipeline_c6on_trial3 ===
+[04:54:26] Cool-down: 15s between trials
+[04:54:41] Setting C6: ENABLED
+[c6_enable] C6 enabled on all 32 cores via state4
+[c6_enable] Verified: 32 cores have C6 enabled
+[04:54:43] Cool-down: 10s sleep before workload
+[04:54:53] === A3 (LangChain_QA) | c6on | trial 1 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6on_trial1/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/langchain_qa.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_queries 15 --output '/users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6on_trial1/workload_traces'
+[orchestrator] Workload done. Duration=12.2s rc=0
+[ftrace_sampler] Parsed 47060 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6on_trial1/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6on_trial1/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6on_trial1
+[04:55:09] === Done: A3 c6on trial1 -> /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6on_trial1 ===
+[04:55:09] Cool-down: 15s between trials
+[04:55:24] === A3 (LangChain_QA) | c6on | trial 2 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6on_trial2/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/langchain_qa.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_queries 15 --output '/users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6on_trial2/workload_traces'
+[orchestrator] Workload done. Duration=12.0s rc=0
+[ftrace_sampler] Parsed 46430 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6on_trial2/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6on_trial2/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6on_trial2
+[04:55:39] === Done: A3 c6on trial2 -> /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6on_trial2 ===
+[04:55:39] Cool-down: 15s between trials
+[04:55:54] === A3 (LangChain_QA) | c6on | trial 3 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6on_trial3/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/langchain_qa.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_queries 15 --output '/users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6on_trial3/workload_traces'
+[orchestrator] Workload done. Duration=118.1s rc=0
+[ftrace_sampler] Parsed 194229 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6on_trial3/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6on_trial3/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6on_trial3
+[04:57:57] === Done: A3 c6on trial3 -> /users/sorendu/cstates_master/agentic_experiments/traces/LangChain_QA_c6on_trial3 ===
+[04:57:57] Cool-down: 15s between trials
+[04:58:12] Setting C6: ENABLED
+[c6_enable] C6 enabled on all 32 cores via state4
+[c6_enable] Verified: 32 cores have C6 enabled
+[04:58:14] Cool-down: 10s sleep before workload
+[04:58:24] === A4 (SWEAgent_Coding) | c6on | trial 1 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6on_trial1/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/swe_agent_runner.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_tasks 10 --max_steps 5 --output '/users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6on_trial1/workload_traces'
+[orchestrator] Workload done. Duration=34.3s rc=0
+[ftrace_sampler] Parsed 167368 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6on_trial1/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6on_trial1/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6on_trial1
+[04:59:04] === Done: A4 c6on trial1 -> /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6on_trial1 ===
+[04:59:04] Cool-down: 15s between trials
+[04:59:19] === A4 (SWEAgent_Coding) | c6on | trial 2 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6on_trial2/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/swe_agent_runner.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_tasks 10 --max_steps 5 --output '/users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6on_trial2/workload_traces'
+[orchestrator] Workload done. Duration=39.7s rc=0
+[ftrace_sampler] Parsed 196605 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6on_trial2/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6on_trial2/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6on_trial2
+[05:00:04] === Done: A4 c6on trial2 -> /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6on_trial2 ===
+[05:00:04] Cool-down: 15s between trials
+[05:00:19] === A4 (SWEAgent_Coding) | c6on | trial 3 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6on_trial3/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/swe_agent_runner.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_tasks 10 --max_steps 5 --output '/users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6on_trial3/workload_traces'
+[orchestrator] Workload done. Duration=40.3s rc=0
+[ftrace_sampler] Parsed 194048 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6on_trial3/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6on_trial3/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6on_trial3
+[05:01:05] === Done: A4 c6on trial3 -> /users/sorendu/cstates_master/agentic_experiments/traces/SWEAgent_Coding_c6on_trial3 ===
+[05:01:05] Cool-down: 15s between trials
+[05:01:20] Setting C6: ENABLED
+[c6_enable] C6 enabled on all 32 cores via state4
+[c6_enable] Verified: 32 cores have C6 enabled
+[05:01:22] Cool-down: 10s sleep before workload
+[05:01:32] === A5 (Reflexion_MATH) | c6on | trial 1 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6on_trial1/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/reflexion_math.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_tasks 15 --max_trials 3 --output '/users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6on_trial1/workload_traces'
+[orchestrator] Workload done. Duration=24.6s rc=0
+[ftrace_sampler] Parsed 116923 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6on_trial1/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6on_trial1/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6on_trial1
+[05:02:01] === Done: A5 c6on trial1 -> /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6on_trial1 ===
+[05:02:01] Cool-down: 15s between trials
+[05:02:16] === A5 (Reflexion_MATH) | c6on | trial 2 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6on_trial2/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/reflexion_math.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_tasks 15 --max_trials 3 --output '/users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6on_trial2/workload_traces'
+[orchestrator] Workload done. Duration=24.7s rc=0
+[ftrace_sampler] Parsed 115737 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6on_trial2/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6on_trial2/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6on_trial2
+[05:02:46] === Done: A5 c6on trial2 -> /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6on_trial2 ===
+[05:02:46] Cool-down: 15s between trials
+[05:03:01] === A5 (Reflexion_MATH) | c6on | trial 3 ===
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6on_trial3/cpuidle_before.json
+[orchestrator] ftrace started
+[orchestrator] Starting workload: /users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/reflexion_math.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_tasks 15 --max_trials 3 --output '/users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6on_trial3/workload_traces'
+[orchestrator] Workload done. Duration=18.2s rc=0
+[ftrace_sampler] Parsed 85900 idle events -> /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6on_trial3/idle_events.csv
+[orchestrator] C-state snapshot -> /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6on_trial3/cpuidle_after.json
+[orchestrator] All traces written to: /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6on_trial3
+[05:03:23] === Done: A5 c6on trial3 -> /users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6on_trial3 ===
+[05:03:23] Cool-down: 15s between trials
+[05:03:38] Re-enabling C6 (cleanup)
+[c6_enable] C6 enabled on all 32 cores via state4
+[c6_enable] Verified: 32 cores have C6 enabled
+[05:03:38] === ALL EXPERIMENTS COMPLETE ===
+[05:03:38] Traces stored in: /users/sorendu/cstates_master/agentic_experiments/traces
+[05:03:38] Next: run python3 analysis/summarize_runs.py --traces_dir /users/sorendu/cstates_master/agentic_experiments/traces

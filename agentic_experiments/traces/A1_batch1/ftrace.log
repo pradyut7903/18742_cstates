@@ -1,0 +1,65 @@
+CPU0 data recorded at offset=0x2fd000
+    37409 bytes in size (212992 uncompressed)
+CPU1 data recorded at offset=0x307000
+    15487 bytes in size (81920 uncompressed)
+CPU2 data recorded at offset=0x30b000
+    6728 bytes in size (40960 uncompressed)
+CPU3 data recorded at offset=0x30d000
+    4584 bytes in size (28672 uncompressed)
+CPU4 data recorded at offset=0x30f000
+    8710 bytes in size (57344 uncompressed)
+CPU5 data recorded at offset=0x312000
+    5245 bytes in size (32768 uncompressed)
+CPU6 data recorded at offset=0x314000
+    3937 bytes in size (24576 uncompressed)
+CPU7 data recorded at offset=0x315000
+    6883 bytes in size (40960 uncompressed)
+CPU8 data recorded at offset=0x317000
+    7482 bytes in size (49152 uncompressed)
+CPU9 data recorded at offset=0x319000
+    10535 bytes in size (69632 uncompressed)
+CPU10 data recorded at offset=0x31c000
+    15403 bytes in size (90112 uncompressed)
+CPU11 data recorded at offset=0x320000
+    30036 bytes in size (151552 uncompressed)
+CPU12 data recorded at offset=0x328000
+    2044 bytes in size (12288 uncompressed)
+CPU13 data recorded at offset=0x329000
+    2195 bytes in size (12288 uncompressed)
+CPU14 data recorded at offset=0x32a000
+    5194 bytes in size (32768 uncompressed)
+CPU15 data recorded at offset=0x32c000
+    9303 bytes in size (57344 uncompressed)
+CPU16 data recorded at offset=0x32f000
+    4262 bytes in size (24576 uncompressed)
+CPU17 data recorded at offset=0x331000
+    13366 bytes in size (69632 uncompressed)
+CPU18 data recorded at offset=0x335000
+    2715 bytes in size (16384 uncompressed)
+CPU19 data recorded at offset=0x336000
+    1686 bytes in size (12288 uncompressed)
+CPU20 data recorded at offset=0x337000
+    2031 bytes in size (12288 uncompressed)
+CPU21 data recorded at offset=0x338000
+    33185 bytes in size (176128 uncompressed)
+CPU22 data recorded at offset=0x341000
+    3184 bytes in size (20480 uncompressed)
+CPU23 data recorded at offset=0x342000
+    1876 bytes in size (12288 uncompressed)
+CPU24 data recorded at offset=0x343000
+    2897 bytes in size (16384 uncompressed)
+CPU25 data recorded at offset=0x344000
+    1057 bytes in size (8192 uncompressed)
+CPU26 data recorded at offset=0x345000
+    2353 bytes in size (16384 uncompressed)
+CPU27 data recorded at offset=0x346000
+    1561 bytes in size (8192 uncompressed)
+CPU28 data recorded at offset=0x347000
+    7229 bytes in size (45056 uncompressed)
+CPU29 data recorded at offset=0x349000
+    14029 bytes in size (81920 uncompressed)
+CPU30 data recorded at offset=0x34d000
+    2387 bytes in size (16384 uncompressed)
+CPU31 data recorded at offset=0x34e000
+    155 bytes in size (4096 uncompressed)
+Hit Ctrl^C to stop recording

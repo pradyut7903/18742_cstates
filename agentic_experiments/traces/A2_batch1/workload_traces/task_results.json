@@ -1,0 +1,42 @@
+[
+  {
+    "query": "What is machine learning?",
+    "answer": "Machine learning is a field of artificial intelligence that involves the use of algorithms and data to learn and improve from experience. It is a powerful tool for automating tasks and making predictions based on data, and it has numerous applications in various fields, including healthcare, finance, and marketing. In this context, machine learning refers to the use of algorithms and data to learn and improve from experience in a specific context, such as a synthetic document about topic 50.",
+    "retrieval_s": 0.0108,
+    "generation_s": 0.5627,
+    "total_s": 0.5736,
+    "retrieval_pct": 1.9
+  },
+  {
+    "query": "How does the internet work?",
+    "answer": "The internet works by connecting computers and devices through a network of routers, servers, and other devices. Each device on the network has a unique IP address, which is a numerical identifier assigned to it by the Internet Assigned Numbers Authority (IANA). When a device sends a request to a website, it sends an HTTP request to the server that hosts the website, which then sends the request to the router that connects to the internet. The router then forwards the request to the appropriate server on the internet, which then responds to the request with the requested content. This process is repeated for each request sent by",
+    "retrieval_s": 0.011,
+    "generation_s": 0.4589,
+    "total_s": 0.4701,
+    "retrieval_pct": 2.3
+  },
+  {
+    "query": "What causes climate change?",
+    "answer": "The passage does not provide a specific cause for climate change. The context suggests that the topic being discussed is one of several related issues, including topics 96, 28, and 83. The document is a synthetic one, meaning it is not based on real-life events or data. Therefore, the cause of climate change is not explicitly stated in the passage.",
+    "retrieval_s": 0.0113,
+    "generation_s": 0.2961,
+    "total_s": 0.3078,
+    "retrieval_pct": 3.7
+  },
+  {
+    "query": "What is quantum computing?",
+    "answer": "The passage does not provide a clear definition of quantum computing. However, it does mention that quantum computing is a type of computing that utilizes quantum mechanics to perform calculations. This means that quantum computing involves the use of quantum bits (qubits) that can exist in multiple states simultaneously, which allows for more efficient and powerful calculations than classical computing. The passage also mentions that quantum computing is still in its early stages of development, with significant research and development required to fully realize its potential.",
+    "retrieval_s": 0.0117,
+    "generation_s": 0.3663,
+    "total_s": 0.3782,
+    "retrieval_pct": 3.1
+  },
+  {
+    "query": "How do vaccines work?",
+    "answer": "The context provided in the question does not provide a specific passage or passage number to answer the question. However, based on the context, the question can be answered as follows:\n\nHow do vaccines work?\n\nThe answer to this question is that vaccines work by stimulating the body's immune system to produce antibodies against a specific pathogen, such as a virus or bacteria. These antibodies help the body recognize and fight off the pathogen, preventing infection and reducing the risk of severe illness or death. The specific mechanisms by which vaccines",
+    "retrieval_s": 0.0122,
+    "generation_s": 0.4563,
+    "total_s": 0.4688,
+    "retrieval_pct": 2.6
+  }
+]

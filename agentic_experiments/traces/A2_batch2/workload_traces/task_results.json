@@ -1,0 +1,82 @@
+[
+  {
+    "query": "What is machine learning?",
+    "answer": "Machine learning is a field of artificial intelligence that involves the use of algorithms and data to learn and improve from experience. It is a powerful tool for automating tasks and making predictions based on data, and it has numerous applications in various fields, including healthcare, finance, and marketing. In this context, machine learning refers to the use of algorithms and data to learn and improve from experience in a specific context, such as a synthetic document about topic 50.",
+    "retrieval_s": 0.0107,
+    "generation_s": 0.5617,
+    "total_s": 0.5726,
+    "retrieval_pct": 1.9
+  },
+  {
+    "query": "How does the internet work?",
+    "answer": "The internet works by connecting computers and devices through a network of routers, servers, and other devices. Each device on the network has a unique IP address, which is a numerical identifier assigned to it by the Internet Assigned Numbers Authority (IANA). When a device sends a request to a website, it sends an HTTP request to the server that hosts the website, which then sends the request to the router that connects to the internet. The router then forwards the request to the appropriate server on the internet, which then responds to the request with the requested content. This process is repeated for each request sent by",
+    "retrieval_s": 0.0111,
+    "generation_s": 0.4548,
+    "total_s": 0.466,
+    "retrieval_pct": 2.4
+  },
+  {
+    "query": "What causes climate change?",
+    "answer": "The passage does not provide a specific cause for climate change. The context suggests that the topic being discussed is one of several related issues, including topics 96, 28, and 83. The document is a synthetic one, meaning it is not based on real-life events or data. Therefore, the cause of climate change is not explicitly stated in the passage.",
+    "retrieval_s": 0.0174,
+    "generation_s": 0.2967,
+    "total_s": 0.3143,
+    "retrieval_pct": 5.5
+  },
+  {
+    "query": "What is quantum computing?",
+    "answer": "The passage does not provide a clear definition of quantum computing. However, it does mention that quantum computing is a type of computing that utilizes quantum mechanics to perform calculations. This means that quantum computing involves the use of quantum bits (qubits) that can exist in multiple states simultaneously, which allows for more efficient and powerful calculations than classical computing. The passage also mentions that quantum computing is still in its early stages of development, with significant research and development required to fully realize its potential.",
+    "retrieval_s": 0.0175,
+    "generation_s": 0.364,
+    "total_s": 0.3816,
+    "retrieval_pct": 4.6
+  },
+  {
+    "query": "How do vaccines work?",
+    "answer": "The context provided in the question does not provide a specific passage or passage number to answer the question. However, based on the context, the question can be answered as follows:\n\nHow do vaccines work?\n\nThe answer to this question is that vaccines work by stimulating the body's immune system to produce antibodies against a specific pathogen, such as a virus or bacteria. These antibodies help the body recognize and fight off the pathogen, preventing infection and reducing the risk of severe illness or death. The specific mechanisms by which vaccines",
+    "retrieval_s": 0.018,
+    "generation_s": 0.4535,
+    "total_s": 0.4717,
+    "retrieval_pct": 3.8
+  },
+  {
+    "query": "What is artificial intelligence?",
+    "answer": "Artificial intelligence (AI) is a field of computer science that involves the development of machines that can perform tasks that are typically done by humans, such as learning, reasoning, and problem-solving. AI is based on the principles of computer science, including programming, algorithms, and data analysis. It has been used in various fields, including healthcare, finance, and education, to improve decision-making, automate tasks, and enhance the quality of human interactions. AI is a rapidly evolving field that continues to advance with the development of new technologies and techniques.",
+    "retrieval_s": 0.0186,
+    "generation_s": 0.4445,
+    "total_s": 0.4634,
+    "retrieval_pct": 4.0
+  },
+  {
+    "query": "How does a computer processor work?",
+    "answer": "A computer processor is a complex and sophisticated device that is responsible for executing instructions and processing data. It consists of various components, including the central processing unit (CPU), memory, input/output (I/O) devices, and peripheral devices.\n\nThe CPU is the brain of the computer processor and is responsible for executing instructions. It receives and executes instructions from the memory, which is a collection of random-access memory (RAM) chips. The CPU then performs the necessary calculations and manipulations to execute the instructions.\n\nMemory is a critical component of the computer processor, as it stores and",
+    "retrieval_s": 0.0192,
+    "generation_s": 0.4648,
+    "total_s": 0.4843,
+    "retrieval_pct": 4.0
+  },
+  {
+    "query": "What is the greenhouse effect?",
+    "answer": "The greenhouse effect is a natural phenomenon that occurs in the Earth's atmosphere due to the presence of greenhouse gases such as carbon dioxide, methane, and nitrous oxide. These gases trap heat from the Earth's surface, causing the Earth's temperature to increase. The greenhouse effect is responsible for the warming of the Earth's climate, which has significant impacts on the environment, agriculture, and human health.",
+    "retrieval_s": 0.0197,
+    "generation_s": 0.3727,
+    "total_s": 0.3927,
+    "retrieval_pct": 5.0
+  },
+  {
+    "query": "What is DNA and how does it work?",
+    "answer": "DNA is a molecule that is responsible for carrying genetic information in living organisms. It is made up of nucleotides (adenine, guanine, cytosine, and thymine) and is composed of a double helix structure. DNA is stored in the nucleus of cells and is responsible for the transmission of genetic information from one generation to the next. It is essential for the development, growth, and maintenance of all living organisms.",
+    "retrieval_s": 0.0196,
+    "generation_s": 0.3704,
+    "total_s": 0.3903,
+    "retrieval_pct": 5.0
+  },
+  {
+    "query": "How do neural networks learn?",
+    "answer": "Neural networks learn by processing and analyzing large amounts of data. They use a process called backpropagation, which involves updating the weights of the neural network based on the errors or misclassifications of the network. This process involves iteratively adjusting the weights of the network until the errors are minimized.\n\nThe process of backpropagation works by propagating errors or misclassifications backward through the network, starting from the output layer and working its way up to the input layer. This process involves calculating the error or misclassification for each node in the network, and then updating the weights of the node",
+    "retrieval_s": 0.0152,
+    "generation_s": 0.4662,
+    "total_s": 0.4816,
+    "retrieval_pct": 3.2
+  }
+]

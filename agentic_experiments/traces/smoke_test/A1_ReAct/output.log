@@ -1,0 +1,7 @@
+[A1-ReAct] Running 1 tasks, max_steps=2
+  Task 1/1: Were Scott Derrickson and Ed Wood of the same nationality?...
+    -> 2 steps, 2 LLM calls, 2 tool calls, 1.9s
+
+[A1-ReAct] DONE. Total=1.9s
+  LLM calls: 2, Tool calls: 2
+  Results -> /users/sorendu/cstates_master/agentic_experiments/traces/smoke_test/A1

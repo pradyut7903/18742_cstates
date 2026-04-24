@@ -1,0 +1,9 @@
+{
+  "cmd": "/users/sorendu/agentic_venv/bin/python3 /users/sorendu/cstates_master/agentic_experiments/workloads/reflexion_math.py --vllm_url http://localhost:8000 --model 'TinyLlama/TinyLlama-1.1B-Chat-v1.0' --num_tasks 15 --max_trials 3 --output '/users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6off_trial1/workload_traces'",
+  "output": "/users/sorendu/cstates_master/agentic_experiments/traces/Reflexion_MATH_c6off_trial1",
+  "workload_tag": "A5",
+  "cstate_config": "c6off",
+  "interval_ms": 250.0,
+  "skip_ftrace": false,
+  "skip_perf": false
+}

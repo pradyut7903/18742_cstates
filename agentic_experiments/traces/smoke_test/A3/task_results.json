@@ -1,0 +1,20 @@
+[
+  {
+    "query": "What are the latest developments in quantum computing?",
+    "answer": "The following summary provides a brief overview of the latest developments in quantum computing:\n\nQuestion: What are the latest developments in quantum computing?\n\nAnswer:\n\n1. IBM announces the development of a new quantum computer, the IBM Quantum Experience, which is capable of performing quantum algorithms for the first time.\n\n2. Google announces the development of a new quantum computer, the Google Q, which is capable of performing quantum algorithms for the first time.\n\n3. Microsoft announces the development of a new quantum computer, the Microsoft Quantum Computing System, which is capable of performing quantum algorithms for the first time.\n\n4. D-Wave Systems announces the development of a new quantum computer, the D-Wave 2000Q, which is capable of performing quantum algorithms for the first time.\n\n5. University of California, Berkeley announces the development of a new quantum computer, the Ber",
+    "search_s": 0.1631,
+    "summarize_s": 0.0001,
+    "generation_s": 0.9047,
+    "total_s": 1.0689,
+    "cpu_pct": 15.3
+  },
+  {
+    "query": "How is artificial intelligence changing healthcare?",
+    "answer": "Artificial intelligence (AI) is transforming healthcare by improving patient outcomes, reducing costs, and enhancing the quality of care. AI-powered tools such as chatbots, predictive analytics, and machine learning are being used to automate routine tasks, improve diagnosis and treatment, and personalize care.\n\nAI is already being used in various healthcare settings, including:\n\n1. Diagnosis: AI-powered tools such as deep learning and natural language processing are being used to analyze medical images and text data to identify patterns and diagnose diseases.\n\n2. Treatment: AI is being used to personalize treatment plans for patients, based on their medical history and symptoms. For example, AI-powered chatbots can help patients manage their symptoms and communicate with healthcare providers.\n\n3. Patient engagement: AI-powered tools such as",
+    "search_s": 0.1662,
+    "summarize_s": 0.0,
+    "generation_s": 0.6952,
+    "total_s": 0.8619,
+    "cpu_pct": 19.3
+  }
+]

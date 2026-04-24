@@ -3,3 +3,8 @@
 **/idle_events.csv
 **/ftrace_report.txt
 **/cifar-10-python.tar.gz
+
+# agentic_experiments: local archives and bytecode
+**/__pycache__/
+**/*.pyc
+agentic_experiments/*.tar.gz

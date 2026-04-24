@@ -1,0 +1,120 @@
+# started on Mon Apr 20 05:13:52 2026
+
+#           time             counts unit events
+     1.001069966      9,989,737,863      instructions                     #    0.85  insn per cycle              (71.41%)
+     1.001069966     11,808,024,378      cycles                                                                  (71.41%)
+     1.001069966          1,399,928      cache-misses                     #    2.54% of all cache refs           (71.44%)
+     1.001069966         55,185,811      cache-references                                                        (71.46%)
+     1.001069966         15,207,005      LLC-loads                                                               (71.44%)
+     1.001069966            657,934      LLC-load-misses                  #    4.33% of all LL-cache accesses    (57.13%)
+     1.001069966         21,261,938      branch-misses                                                           (57.12%)
+     1.001069966                141      context-switches                                                      
+     1.001069966                  0      cpu-migrations                                                        
+     2.002473476      4,498,689,244      instructions                     #    1.27  insn per cycle              (71.34%)
+     2.002473476      3,554,381,709      cycles                                                                  (71.36%)
+     2.002473476          6,536,022      cache-misses                     #   11.30% of all cache refs           (71.50%)
+     2.002473476         57,853,463      cache-references                                                        (71.51%)
+     2.002473476         16,612,961      LLC-loads                                                               (71.46%)
+     2.002473476          2,193,171      LLC-load-misses                  #   13.20% of all LL-cache accesses    (57.14%)
+     2.002473476         21,302,532      branch-misses                                                           (57.04%)
+     2.002473476                 81      context-switches                                                      
+     2.002473476                 32      cpu-migrations                                                        
+     3.003752987      8,738,055,203      instructions                     #    0.73  insn per cycle              (71.41%)
+     3.003752987     11,908,135,039      cycles                                                                  (71.43%)
+     3.003752987          4,110,876      cache-misses                     #    6.16% of all cache refs           (71.43%)
+     3.003752987         66,735,647      cache-references                                                        (71.44%)
+     3.003752987         20,111,665      LLC-loads                                                               (71.43%)
+     3.003752987          2,053,014      LLC-load-misses                  #   10.21% of all LL-cache accesses    (57.13%)
+     3.003752987         26,115,715      branch-misses                                                           (57.14%)
+     3.003752987                134      context-switches                                                      
+     3.003752987                  1      cpu-migrations                                                        
+     4.004974186      4,489,172,335      instructions                     #    1.27  insn per cycle              (71.40%)
+     4.004974186      3,523,792,492      cycles                                                                  (71.42%)
+     4.004974186          4,875,423      cache-misses                     #    8.87% of all cache refs           (71.38%)
+     4.004974186         54,950,877      cache-references                                                        (71.44%)
+     4.004974186         16,183,197      LLC-loads                                                               (71.48%)
+     4.004974186          2,443,575      LLC-load-misses                  #   15.10% of all LL-cache accesses    (57.14%)
+     4.004974186         23,268,306      branch-misses                                                           (57.14%)
+     4.004974186                106      context-switches                                                      
+     4.004974186                  2      cpu-migrations                                                        
+     5.006329470      4,776,011,224      instructions                     #    1.33  insn per cycle              (71.43%)
+     5.006329470      3,578,831,209      cycles                                                                  (71.40%)
+     5.006329470          6,441,498      cache-misses                     #   10.21% of all cache refs           (71.40%)
+     5.006329470         63,076,997      cache-references                                                        (71.44%)
+     5.006329470         18,805,475      LLC-loads                                                               (71.45%)
+     5.006329470          3,367,095      LLC-load-misses                  #   17.90% of all LL-cache accesses    (57.16%)
+     5.006329470         24,823,144      branch-misses                                                           (57.15%)
+     5.006329470                 23      context-switches                                                      
+     5.006329470                  0      cpu-migrations                                                        
+     6.007647271      4,742,415,492      instructions                     #    1.32  insn per cycle              (71.44%)
+     6.007647271      3,583,861,124      cycles                                                                  (71.41%)
+     6.007647271          7,121,257      cache-misses                     #   14.37% of all cache refs           (71.40%)
+     6.007647271         49,565,847      cache-references                                                        (71.44%)
+     6.007647271         14,710,171      LLC-loads                                                               (71.44%)
+     6.007647271          3,580,011      LLC-load-misses                  #   24.34% of all LL-cache accesses    (57.16%)
+     6.007647271         21,057,211      branch-misses                                                           (57.16%)
+     6.007647271                  4      context-switches                                                      
+     6.007647271                  0      cpu-migrations                                                        
+     7.008999312      5,138,550,590      instructions                     #    1.46  insn per cycle              (71.47%)
+     7.008999312      3,512,713,938      cycles                                                                  (71.40%)
+     7.008999312         12,320,715      cache-misses                     #   19.07% of all cache refs           (71.34%)
+     7.008999312         64,613,394      cache-references                                                        (71.33%)
+     7.008999312          9,591,515      LLC-loads                                                               (71.43%)
+     7.008999312          2,574,861      LLC-load-misses                  #   26.85% of all LL-cache accesses    (57.27%)
+     7.008999312         11,163,608      branch-misses                                                           (57.23%)
+     7.008999312                  9      context-switches                                                      
+     7.008999312                  0      cpu-migrations                                                        
+     8.010303946         84,019,944      instructions                     #    0.60  insn per cycle              (70.57%)
+     8.010303946        139,870,070      cycles                                                                  (70.56%)
+     8.010303946          3,007,584      cache-misses                     #   37.79% of all cache refs           (71.41%)
+     8.010303946          7,957,749      cache-references                                                        (73.56%)
+     8.010303946          4,464,778      LLC-loads                                                               (72.73%)
+     8.010303946          2,043,286      LLC-load-misses                  #   45.76% of all LL-cache accesses    (55.88%)
+     8.010303946            409,979      branch-misses                                                           (55.86%)
+     8.010303946                  4      context-switches                                                      
+     8.010303946                  3      cpu-migrations                                                        
+     9.011642510         63,747,573      instructions                     #    0.42  insn per cycle              (73.14%)
+     9.011642510        151,221,782      cycles                                                                  (72.34%)
+     9.011642510          3,859,554      cache-misses                     #   42.99% of all cache refs           (71.83%)
+     9.011642510          8,977,990      cache-references                                                        (70.77%)
+     9.011642510          5,117,955      LLC-loads                                                               (69.96%)
+     9.011642510          2,658,092      LLC-load-misses                  #   51.94% of all LL-cache accesses    (56.86%)
+     9.011642510            126,088      branch-misses                                                           (58.18%)
+     9.011642510                  3      context-switches                                                      
+     9.011642510                  0      cpu-migrations                                                        
+    10.012920645         65,651,082      instructions                     #    0.58  insn per cycle              (71.01%)
+    10.012920645        113,620,509      cycles                                                                  (71.46%)
+    10.012920645          3,960,235      cache-misses                     #   49.15% of all cache refs           (71.45%)
+    10.012920645          8,058,227      cache-references                                                        (72.00%)
+    10.012920645          4,693,707      LLC-loads                                                               (72.05%)
+    10.012920645          2,610,621      LLC-load-misses                  #   55.62% of all LL-cache accesses    (56.56%)
+    10.012920645            178,910      branch-misses                                                           (56.53%)
+    10.012920645                  4      context-switches                                                      
+    10.012920645                  0      cpu-migrations                                                        
+    11.014143256         65,525,010      instructions                     #    0.73  insn per cycle              (69.17%)
+    11.014143256         89,226,792      cycles                                                                  (70.64%)
+    11.014143256          3,433,637      cache-misses                     #   53.21% of all cache refs           (72.93%)
+    11.014143256          6,453,011      cache-references                                                        (72.93%)
+    11.014143256          3,678,680      LLC-loads                                                               (71.87%)
+    11.014143256          2,255,227      LLC-load-misses                  #   61.31% of all LL-cache accesses    (56.43%)
+    11.014143256             88,655      branch-misses                                                           (55.20%)
+    11.014143256                  3      context-switches                                                      
+    11.014143256                  1      cpu-migrations                                                        
+    12.015368685      1,147,373,397      instructions                     #    0.43  insn per cycle              (71.57%)
+    12.015368685      2,694,230,562      cycles                                                                  (71.46%)
+    12.015368685         26,126,539      cache-misses                     #   57.69% of all cache refs           (71.37%)
+    12.015368685         45,290,531      cache-references                                                        (71.35%)
+    12.015368685         24,828,679      LLC-loads                                                               (71.35%)
+    12.015368685         13,942,254      LLC-load-misses                  #   56.15% of all LL-cache accesses    (57.18%)
+    12.015368685          5,974,510      branch-misses                                                           (57.28%)
+    12.015368685                  2      context-switches                                                      
+    12.015368685                  0      cpu-migrations                                                        
+    12.160354263        458,457,585      instructions                     #    1.01  insn per cycle              (76.55%)
+    12.160354263        454,217,192      cycles                                                                  (76.47%)
+    12.160354263          1,761,749      cache-misses                     #   29.92% of all cache refs           (74.97%)
+    12.160354263          5,887,638      cache-references                                                        (72.72%)
+    12.160354263          3,327,128      LLC-loads                                                               (62.68%)
+    12.160354263            728,295      LLC-load-misses                  #   21.89% of all LL-cache accesses    (50.83%)
+    12.160354263            975,612      branch-misses                                                           (62.37%)
+    12.160354263                 26      context-switches                                                      
+    12.160354263                  2      cpu-migrations                                                        

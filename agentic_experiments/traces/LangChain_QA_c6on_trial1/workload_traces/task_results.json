@@ -1,0 +1,137 @@
+[
+  {
+    "query": "What are the latest developments in quantum computing?",
+    "answer": "The following summary provides a brief overview of the latest developments in quantum computing:\n\nQuestion: What are the latest developments in quantum computing?\n\nAnswer:\n\n1. IBM announces the development of a new quantum computer, the IBM Quantum Experience, which is capable of performing quantum algorithms for the first time.\n\n2. Google announces the development of a new quantum computer, the Google Q, which is capable of performing quantum algorithms for the first time.\n\n3. Microsoft announces the development of a new quantum computer, the Microsoft Quantum Computing System, which is capable of performing quantum algorithms for the first time.\n\n4. D-Wave Systems announces the development of a new quantum computer, the D-Wave 2000Q, which is capable of performing quantum algorithms for the first time.\n\n5. University of California, Berkeley announces the development of a new quantum computer, the Ber",
+    "search_s": 0.1791,
+    "summarize_s": 0.0001,
+    "generation_s": 0.9307,
+    "total_s": 1.1107,
+    "cpu_pct": 16.1
+  },
+  {
+    "query": "How is artificial intelligence changing healthcare?",
+    "answer": "Artificial intelligence (AI) is transforming healthcare by improving patient outcomes, reducing costs, and enhancing the quality of care. AI-powered tools such as chatbots, predictive analytics, and machine learning are being used to automate routine tasks, improve diagnosis and treatment, and personalize care.\n\nAI is already being used in various healthcare settings, including:\n\n1. Diagnosis: AI-powered tools such as deep learning and natural language processing are being used to analyze medical images and text data to identify patterns and diagnose diseases.\n\n2. Treatment: AI is being used to personalize treatment plans for patients, based on their medical history and symptoms. For example, AI-powered chatbots can help patients manage their symptoms and communicate with healthcare providers.\n\n3. Patient engagement: AI-powered tools such as",
+    "search_s": 0.1922,
+    "summarize_s": 0.0,
+    "generation_s": 0.7195,
+    "total_s": 0.9129,
+    "cpu_pct": 21.1
+  },
+  {
+    "query": "What are the environmental impacts of electric vehicles?",
+    "answer": "The web search results provided a summary of environmental impacts of electric vehicles, including:\n\n1. Reduced greenhouse gas emissions: Electric vehicles emit significantly less greenhouse gas emissions than traditional gasoline-powered vehicles. According to a study by the Union of Concerned Scientists, electric vehicles emit 1.5 times less carbon dioxide per mile than gasoline-powered vehicles.\n\n2. Reduced air pollution: Electric vehicles do not emit pollutants such as nitrogen oxides, sulfur dioxide, and particulate matter, which contribute to air pollution. According to the Environmental Protection Agency, electric vehicles emit 90% less nitrogen oxides and 99% less particulate matter than gasoline-powered vehicles.\n\n3. Reduced noise pollution: Electric vehicles do not produce noise, which is a significant concern for some people. According to a",
+    "search_s": 0.1918,
+    "summarize_s": 0.0002,
+    "generation_s": 0.7274,
+    "total_s": 0.9214,
+    "cpu_pct": 20.8
+  },
+  {
+    "query": "What is the current state of fusion energy research?",
+    "answer": "The summary provided does not provide a clear answer to the question asked. The provided summary only provides a brief overview of the current state of fusion energy research. It does not provide a detailed analysis or explanation of the current state of fusion energy research.",
+    "search_s": 0.1939,
+    "summarize_s": 0.0,
+    "generation_s": 0.2054,
+    "total_s": 0.4006,
+    "cpu_pct": 48.4
+  },
+  {
+    "query": "How are large language models being used in scientific research?",
+    "answer": "Large language models (LLMs) are being used in scientific research to analyze large amounts of text data. LLMs are trained on vast amounts of text data, which can be used to identify patterns and relationships in scientific research. LLMs can analyze text data in a way that is similar to human language processing, allowing scientists to extract insights and make informed decisions. LLMs have been used in fields such as biology, chemistry, and physics, and have been shown to improve research outcomes and increase the accuracy of scientific discoveries.",
+    "search_s": 0.2206,
+    "summarize_s": 0.0,
+    "generation_s": 0.4306,
+    "total_s": 0.6525,
+    "cpu_pct": 33.8
+  },
+  {
+    "query": "What are the main causes of the global chip shortage?",
+    "answer": "The main causes of the global chip shortage are:\n\n1. Supply chain disruptions due to the COVID-19 pandemic, which has led to a shortage of semiconductor manufacturing equipment and materials.\n\n2. Production constraints due to the ongoing war in Ukraine, which has disrupted supply chains and caused shortages of key raw materials such as copper and aluminum.\n\n3. Technological advancements in semiconductor manufacturing, which have led to increased demand for advanced chips and a shortage of skilled workers to produce them.\n\n4. The shift towards electric vehicles and other low-emission technologies, which has led to a surge in demand for semiconductors used in these industries.\n\n5. The ongoing economic uncertainty caused by the COVID-19 pandemic, which has led to a decline in demand for consumer electronics and other indust",
+    "search_s": 0.1985,
+    "summarize_s": 0.0,
+    "generation_s": 0.7161,
+    "total_s": 0.9158,
+    "cpu_pct": 21.7
+  },
+  {
+    "query": "What is the current state of self-driving car technology?",
+    "answer": "The summary of web search results provides an overview of the current state of self-driving car technology. The article discusses the progress made in developing self-driving cars, including the challenges and limitations faced by the industry. The article also highlights the potential benefits and applications of self-driving cars, such as improved safety, reduced traffic congestion, and increased efficiency in transportation. The article concludes by emphasizing the need for continued research and development in this field to advance the technology and improve its practical applications.",
+    "search_s": 0.2373,
+    "summarize_s": 0.0,
+    "generation_s": 0.4203,
+    "total_s": 0.6588,
+    "cpu_pct": 36.0
+  },
+  {
+    "query": "How is machine learning being used in drug discovery?",
+    "answer": "Answer: Machine learning is being used in drug discovery by analyzing large amounts of data to identify potential drug targets and optimize drug design. This process involves the use of algorithms and machine learning techniques to analyze and interpret data from various sources, including genomics, proteomics, and metabolomics. Machine learning algorithms are used to identify patterns and relationships in the data, allowing researchers to identify potential drug targets and optimize drug design. This process is being used in various stages of drug discovery, including preclinical testing, clinical trials, and post-marketing surveillance.",
+    "search_s": 0.1679,
+    "summarize_s": 0.0,
+    "generation_s": 0.4487,
+    "total_s": 0.6184,
+    "cpu_pct": 27.2
+  },
+  {
+    "query": "What are the security risks of AI systems?",
+    "answer": "The web search results provided a summary of the security risks associated with artificial intelligence (AI) systems. The summary states that AI systems can be vulnerable to cyber attacks, data breaches, and malware infections. The risks are significant and can lead to significant damage to organizations and individuals. The summary also mentions that AI systems can be used for malicious purposes, such as espionage, disinformation campaigns, and cyber-terrorism. The summary concludes by emphasizing the need for organizations to take appropriate measures to protect their data and systems from AI-related threats.",
+    "search_s": 0.1815,
+    "summarize_s": 0.0,
+    "generation_s": 0.4744,
+    "total_s": 0.6574,
+    "cpu_pct": 27.6
+  },
+  {
+    "query": "What is reinforcement learning from human feedback?",
+    "answer": "Reinforcement learning from human feedback is a machine learning technique that uses human feedback to improve the performance of a machine learning model. This technique involves training a machine learning model to learn from human feedback, such as user ratings or reviews, to improve its accuracy and efficiency. The model is trained to optimize its performance based on the feedback it receives, rather than relying solely on the accuracy of the model's predictions. This technique has been used in various applications, such as recommender systems, chatbots, and autonomous vehicles. It has the potential to improve the accuracy and efficiency of machine learning models by providing real-time feedback on their performance.",
+    "search_s": 0.2954,
+    "summarize_s": 0.0,
+    "generation_s": 0.4915,
+    "total_s": 0.7883,
+    "cpu_pct": 37.5
+  },
+  {
+    "query": "How do transformers work in NLP?",
+    "answer": "The web search results provided a summary of the key concepts and techniques involved in Natural Language Processing (NLP) using transformers. The summary provided a brief overview of transformers, their role in NLP, and their applications in various tasks such as text classification, question answering, and language modeling. The summary also mentioned that transformers are a type of neural network architecture that can process large amounts of text data.",
+    "search_s": 0.2238,
+    "summarize_s": 0.0,
+    "generation_s": 0.3266,
+    "total_s": 0.5518,
+    "cpu_pct": 40.6
+  },
+  {
+    "query": "What is federated learning and why does it matter?",
+    "answer": "Federated learning is a data-sharing approach that allows multiple organizations to collaborate on data analysis without sharing their entire dataset. This approach is particularly useful in situations where data privacy and security are critical, such as in healthcare, finance, and other industries. Federated learning can help organizations to analyze large datasets without sharing their entire dataset, which can be challenging due to privacy and security concerns. By sharing only a small portion of the dataset, federated learning can reduce the risk of data breaches and ensure that the analysis is conducted on a secure and trustworthy basis. This approach is becoming increasingly popular due to its ability to improve data analysis and decision-making processes while also reducing the risk of data breaches.",
+    "search_s": 0.2226,
+    "summarize_s": 0.0,
+    "generation_s": 0.5574,
+    "total_s": 0.7817,
+    "cpu_pct": 28.5
+  },
+  {
+    "query": "What are the best practices for MLOps?",
+    "answer": "Based on the provided summary, the best practices for MLOps are:\n\n1. Define the problem: Start by defining the problem you want to solve and the data you have available.\n\n2. Identify the data: Identify the data sources, formats, and types that you need to use for your ML model.\n\n3. Design the architecture: Design the architecture of your ML pipeline, including the data preparation, model training, and deployment stages.\n\n4. Automate the process: Automate the process by using tools and technologies that can help you streamline and optimize your ML pipeline.\n\n5. Monitor and optimize: Monitor and optimize your ML pipeline to ensure that it is performing optimally and meeting your business goals.\n\n6. Continuously improve: Continuously improve your ML pipeline by incorporating feedback and insights from your data and testing your models.\n\n7. Maintain and scale:",
+    "search_s": 0.1774,
+    "summarize_s": 0.0,
+    "generation_s": 0.7162,
+    "total_s": 0.895,
+    "cpu_pct": 19.8
+  },
+  {
+    "query": "How do diffusion models generate images?",
+    "answer": "The web search results provided a summary of the various methods used to generate images using diffusion models. The summary provided a brief overview of the different techniques used in diffusion modeling, including the following:\n\n1. Convolutional neural networks (CNNs)\n2. Restricted Boltzmann Machines (RBMs)\n3. Variational autoencoders (VAEs)\n4. Generative adversarial networks (GANs)\n5. Variational inference (VI)\n\nThe summary also mentioned that diffusion models generate images by propagating information through a network of neurons, which can be trained to produce images that are similar to the input image. The methods used in diffusion modeling are designed to capture the structure and dynamics of the image, allowing for the generation of realistic and high-quality images.",
+    "search_s": 0.2064,
+    "summarize_s": 0.0002,
+    "generation_s": 0.6456,
+    "total_s": 0.8547,
+    "cpu_pct": 24.2
+  },
+  {
+    "query": "What is the difference between GPT-4 and previous GPT models?",
+    "answer": "The given summary explains that the GPT-4 model is a newer version of the GPT-3 model, which is a pre-trained language model. The GPT-4 model has been trained on a larger dataset and is capable of generating longer and more complex texts than the previous GPT-3 model. The difference between GPT-4 and previous GPT models is that GPT-4 is a more advanced version of GPT-3 that has been trained on a larger dataset and is capable of generating longer and more complex texts.",
+    "search_s": 0.2199,
+    "summarize_s": 0.0,
+    "generation_s": 0.4134,
+    "total_s": 0.6346,
+    "cpu_pct": 34.7
+  }
+]

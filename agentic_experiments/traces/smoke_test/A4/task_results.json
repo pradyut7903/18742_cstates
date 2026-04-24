@@ -1,0 +1,10 @@
+[
+  {
+    "task_id": "T01",
+    "status": "FAILED",
+    "steps": 3,
+    "llm_calls": 3,
+    "tool_calls": 3,
+    "duration_s": 4.977
+  }
+]

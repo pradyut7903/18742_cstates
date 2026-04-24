@@ -1,0 +1,402 @@
+[
+  {
+    "task_id": "5a8c7595554299585d9e36b6",
+    "question": "What nationality was James Henry Miller's wife?",
+    "expected": "American",
+    "predicted": "\u201cJames Henry Miller\u2019s wife was a British national.\u201d",
+    "steps": 2,
+    "llm_calls": 2,
+    "tool_calls": 1,
+    "duration_s": 2.093
+  },
+  {
+    "task_id": "5a8f44ab5542992097ad2f0c",
+    "question": "Musician and satirist Allie Goertz wrote a song about the \"The Simpsons\" character Milhouse, who was named after a former president. What was this former president's last name?",
+    "expected": "Nixon",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 4.748
+  },
+  {
+    "task_id": "5abc516b554299700f26c952",
+    "question": "Which country is larger in area, Canada or the United States?",
+    "expected": "Canada",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 6.394
+  },
+  {
+    "task_id": "5abc516b554299700f26c951",
+    "question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+    "expected": "Chief of Protocol",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 8.929
+  },
+  {
+    "task_id": "5a7a06935542990198eaf050",
+    "question": "Which band was formed first, Blind Faith or Crosby, Stills, Nash & Young?",
+    "expected": "Crosby, Stills, Nash & Young",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 9.393
+  },
+  {
+    "task_id": "5abc516b554299700f26c955",
+    "question": "What is the capital of Australia?",
+    "expected": "Canberra",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 4.674
+  },
+  {
+    "task_id": "5abc516b554299700f26c954",
+    "question": "Who was the first person to walk on the Moon?",
+    "expected": "Neil Armstrong",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 7.712
+  },
+  {
+    "task_id": "5a89c14f5542993b751ca98a",
+    "question": "What film directed by James Cameron was a massive box office hit and won numerous awards?",
+    "expected": "Titanic",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 10.515
+  },
+  {
+    "task_id": "5a8b57f25542995d1e6f1371",
+    "question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+    "expected": "yes",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 12.617
+  },
+  {
+    "task_id": "5abc516b554299700f26c957",
+    "question": "What is the largest ocean on Earth?",
+    "expected": "Pacific Ocean",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 4.312
+  },
+  {
+    "task_id": "5abc516b554299700f26c958",
+    "question": "In what year did World War II end?",
+    "expected": "1945",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 6.225
+  },
+  {
+    "task_id": "5abc516b554299700f26c956",
+    "question": "Who invented the telephone?",
+    "expected": "Alexander Graham Bell",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 9.411
+  },
+  {
+    "task_id": "5abc516b554299700f26c959",
+    "question": "What element has the chemical symbol Fe?",
+    "expected": "Iron",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 6.794
+  },
+  {
+    "task_id": "5abc516b554299700f26c963",
+    "question": "What is the tallest mountain in the world?",
+    "expected": "Mount Everest",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 6.409
+  },
+  {
+    "task_id": "5abc516b554299700f26c961",
+    "question": "What is the speed of light in km/s?",
+    "expected": "299792",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 9.457
+  },
+  {
+    "task_id": "5abc516b554299700f26c960",
+    "question": "Who wrote the play Hamlet?",
+    "expected": "William Shakespeare",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 11.467
+  },
+  {
+    "task_id": "5abc516b554299700f26c962",
+    "question": "How many planets are in our solar system?",
+    "expected": "8",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 8.882
+  },
+  {
+    "task_id": "5abc516b554299700f26c964",
+    "question": "Who painted the Mona Lisa?",
+    "expected": "Leonardo da Vinci",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 7.832
+  },
+  {
+    "task_id": "5abc516b554299700f26c965",
+    "question": "What gas do plants absorb from the atmosphere?",
+    "expected": "Carbon dioxide",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 8.307
+  },
+  {
+    "task_id": "5a8f44ab5542992097ad2f0c",
+    "question": "Musician and satirist Allie Goertz wrote a song about the \"The Simpsons\" character Milhouse, who was named after a former president. What was this former president's last name?",
+    "expected": "Nixon",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 4.354
+  },
+  {
+    "task_id": "5abc516b554299700f26c953",
+    "question": "Is Python or Java older as a programming language?",
+    "expected": "Python",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 28.357
+  },
+  {
+    "task_id": "5abc516b554299700f26c951",
+    "question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+    "expected": "Chief of Protocol",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 8.774
+  },
+  {
+    "task_id": "5a8c7595554299585d9e36b6",
+    "question": "What nationality was James Henry Miller's wife?",
+    "expected": "American",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 8.51
+  },
+  {
+    "task_id": "5a8b57f25542995d1e6f1371",
+    "question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+    "expected": "yes",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 12.296
+  },
+  {
+    "task_id": "5abc516b554299700f26c952",
+    "question": "Which country is larger in area, Canada or the United States?",
+    "expected": "Canada",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 6.181
+  },
+  {
+    "task_id": "5a7a06935542990198eaf050",
+    "question": "Which band was formed first, Blind Faith or Crosby, Stills, Nash & Young?",
+    "expected": "Crosby, Stills, Nash & Young",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 9.132
+  },
+  {
+    "task_id": "5abc516b554299700f26c957",
+    "question": "What is the largest ocean on Earth?",
+    "expected": "Pacific Ocean",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 4.226
+  },
+  {
+    "task_id": "5abc516b554299700f26c955",
+    "question": "What is the capital of Australia?",
+    "expected": "Canberra",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 4.718
+  },
+  {
+    "task_id": "5a89c14f5542993b751ca98a",
+    "question": "What film directed by James Cameron was a massive box office hit and won numerous awards?",
+    "expected": "Titanic",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 10.332
+  },
+  {
+    "task_id": "5abc516b554299700f26c954",
+    "question": "Who was the first person to walk on the Moon?",
+    "expected": "Neil Armstrong",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 7.674
+  },
+  {
+    "task_id": "5abc516b554299700f26c958",
+    "question": "In what year did World War II end?",
+    "expected": "1945",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 6.149
+  },
+  {
+    "task_id": "5abc516b554299700f26c959",
+    "question": "What element has the chemical symbol Fe?",
+    "expected": "Iron",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 6.855
+  },
+  {
+    "task_id": "5abc516b554299700f26c956",
+    "question": "Who invented the telephone?",
+    "expected": "Alexander Graham Bell",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 9.379
+  },
+  {
+    "task_id": "5abc516b554299700f26c963",
+    "question": "What is the tallest mountain in the world?",
+    "expected": "Mount Everest",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 6.358
+  },
+  {
+    "task_id": "5abc516b554299700f26c961",
+    "question": "What is the speed of light in km/s?",
+    "expected": "299792",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 9.54
+  },
+  {
+    "task_id": "5abc516b554299700f26c962",
+    "question": "How many planets are in our solar system?",
+    "expected": "8",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 8.94
+  },
+  {
+    "task_id": "5abc516b554299700f26c960",
+    "question": "Who wrote the play Hamlet?",
+    "expected": "William Shakespeare",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 11.546
+  },
+  {
+    "task_id": "5abc516b554299700f26c964",
+    "question": "Who painted the Mona Lisa?",
+    "expected": "Leonardo da Vinci",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 7.902
+  },
+  {
+    "task_id": "5abc516b554299700f26c965",
+    "question": "What gas do plants absorb from the atmosphere?",
+    "expected": "Carbon dioxide",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 8.341
+  },
+  {
+    "task_id": "5abc516b554299700f26c953",
+    "question": "Is Python or Java older as a programming language?",
+    "expected": "Python",
+    "predicted": "TIMEOUT",
+    "steps": 6,
+    "llm_calls": 6,
+    "tool_calls": 6,
+    "duration_s": 25.083
+  }
+]

@@ -1,0 +1,6 @@
+[A3-LangChain] Running 2 queries
+  Query 1/2: search=0.16s summ=0.000s gen=0.90s (cpu=15%)
+  Query 2/2: search=0.17s summ=0.000s gen=0.70s (cpu=19%)
+
+[A3-LangChain] DONE. Total=1.9s
+  Avg CPU%=17%  (search=0.16s + summ=0.000s)

@@ -1,0 +1,6 @@
+{"type": "tool", "tool": "web_search", "duration_s": 0.1631, "num_results": 0}
+{"type": "tool", "tool": "lexrank_summarize", "duration_s": 0.0001, "input_chars": 0, "output_chars": 0}
+{"type": "llm", "duration_s": 0.9047, "input_tokens": 55, "output_tokens": 200}
+{"type": "tool", "tool": "web_search", "duration_s": 0.1662, "num_results": 0}
+{"type": "tool", "tool": "lexrank_summarize", "duration_s": 0.0, "input_chars": 0, "output_chars": 0}
+{"type": "llm", "duration_s": 0.6952, "input_tokens": 53, "output_tokens": 200}

@@ -1,0 +1,137 @@
+[
+  {
+    "query": "What are the latest developments in quantum computing?",
+    "answer": "The following summary provides a brief overview of the latest developments in quantum computing:\n\nQuestion: What are the latest developments in quantum computing?\n\nAnswer:\n\n1. IBM announces the development of a new quantum computer, the IBM Quantum Experience, which is capable of performing quantum algorithms for the first time.\n\n2. Google announces the development of a new quantum computer, the Google Q, which is capable of performing quantum algorithms for the first time.\n\n3. Microsoft announces the development of a new quantum computer, the Microsoft Quantum Computing System, which is capable of performing quantum algorithms for the first time.\n\n4. D-Wave Systems announces the development of a new quantum computer, the D-Wave 2000Q, which is capable of performing quantum algorithms for the first time.\n\n5. University of California, Berkeley announces the development of a new quantum computer, the Ber",
+    "search_s": 0.1693,
+    "summarize_s": 0.0001,
+    "generation_s": 0.8944,
+    "total_s": 1.0643,
+    "cpu_pct": 15.9
+  },
+  {
+    "query": "How is artificial intelligence changing healthcare?",
+    "answer": "Artificial intelligence (AI) is transforming healthcare by improving patient outcomes, reducing costs, and enhancing the quality of care. AI-powered tools such as chatbots, predictive analytics, and machine learning are being used to automate routine tasks, improve diagnosis and treatment, and personalize care.\n\nAI is already being used in various healthcare settings, including:\n\n1. Diagnosis: AI-powered tools such as deep learning and natural language processing are being used to analyze medical images and text data to identify patterns and diagnose diseases.\n\n2. Treatment: AI is being used to personalize treatment plans for patients, based on their medical history and symptoms. For example, AI-powered chatbots can help patients manage their symptoms and communicate with healthcare providers.\n\n3. Patient engagement: AI-powered tools such as",
+    "search_s": 0.1484,
+    "summarize_s": 0.0,
+    "generation_s": 0.715,
+    "total_s": 0.8645,
+    "cpu_pct": 17.2
+  },
+  {
+    "query": "What are the environmental impacts of electric vehicles?",
+    "answer": "The web search results provided a summary of environmental impacts of electric vehicles, including:\n\n1. Reduced greenhouse gas emissions: Electric vehicles emit significantly less greenhouse gas emissions than traditional gasoline-powered vehicles. According to a study by the Union of Concerned Scientists, electric vehicles emit 1.5 times less carbon dioxide per mile than gasoline-powered vehicles.\n\n2. Reduced air pollution: Electric vehicles do not emit pollutants such as nitrogen oxides, sulfur dioxide, and particulate matter, which contribute to air pollution. According to the Environmental Protection Agency, electric vehicles emit 90% less nitrogen oxides and 99% less particulate matter than gasoline-powered vehicles.\n\n3. Reduced noise pollution: Electric vehicles do not produce noise, which is a significant concern for some people. According to a",
+    "search_s": 0.2255,
+    "summarize_s": 0.0,
+    "generation_s": 0.7141,
+    "total_s": 0.9409,
+    "cpu_pct": 24.0
+  },
+  {
+    "query": "What is the current state of fusion energy research?",
+    "answer": "The summary provided does not provide a clear answer to the question asked. The provided summary does not mention the current state of fusion energy research. It only states that the search failed and that the error message \"RemoteDisconnected('Remote end closed connection without response')\" was received. Therefore, the question is not answered.",
+    "search_s": 0.1723,
+    "summarize_s": 0.0003,
+    "generation_s": 0.2531,
+    "total_s": 0.4258,
+    "cpu_pct": 40.6
+  },
+  {
+    "query": "How are large language models being used in scientific research?",
+    "answer": "Based on the given summary, the question asked is \"How are large language models being used in scientific research?\" The answer provided is \"Large language models (LLMs) are being used in scientific research.\"",
+    "search_s": 10.0134,
+    "summarize_s": 0.0003,
+    "generation_s": 0.1885,
+    "total_s": 10.2022,
+    "cpu_pct": 98.2
+  },
+  {
+    "query": "What are the main causes of the global chip shortage?",
+    "answer": "The summary states that the search failed due to a ConnectTimeoutError, which is a common error that occurs when a connection to a website is timed out. The main causes of the global chip shortage are not explicitly mentioned in the summary, but it is inferred from the fact that the search failed and the error message indicates that the connection to the website was timed out.",
+    "search_s": 10.0133,
+    "summarize_s": 0.0002,
+    "generation_s": 0.3081,
+    "total_s": 10.3216,
+    "cpu_pct": 97.0
+  },
+  {
+    "query": "What is the current state of self-driving car technology?",
+    "answer": "The web search results provided a summary of the failed HTTPSConnectionPool(host='html. q=What is the current state of self-driving car technology? The summary states that the search failed due to a ConnectTimeoutError.",
+    "search_s": 10.0134,
+    "summarize_s": 0.0002,
+    "generation_s": 0.2027,
+    "total_s": 10.2164,
+    "cpu_pct": 98.0
+  },
+  {
+    "query": "How is machine learning being used in drug discovery?",
+    "answer": "The web search results provided a summary of failed HTTPSConnectionPool(host='html.com', port=443) at 0x7ffff4710c80> and \"Connection to html. q=How is machine learning being used in drug discovery?\". The question asked how machine learning is being used in drug discovery, and the summary provided no further information.",
+    "search_s": 10.0134,
+    "summarize_s": 0.0002,
+    "generation_s": 0.3068,
+    "total_s": 10.3205,
+    "cpu_pct": 97.0
+  },
+  {
+    "query": "What are the security risks of AI systems?",
+    "answer": "The web search results provided in the given summary do not provide a clear answer to the question \"What are the security risks of AI systems?\" The summary only provides a list of search results that contain the phrase \"What are the security risks of AI systems?\" However, the given text does not provide any specific information about the security risks of AI systems. The given text only mentions that the search failed and that the search term \"What are the security risks of AI systems?\" was used.",
+    "search_s": 10.0138,
+    "summarize_s": 0.0002,
+    "generation_s": 0.3923,
+    "total_s": 10.4063,
+    "cpu_pct": 96.2
+  },
+  {
+    "query": "What is reinforcement learning from human feedback?",
+    "answer": "The summary states that a web search failed due to a ConnectTimeoutError caused by a ConnectTimeoutError (HTTPSConnectionPool(host='html. q=What is reinforcement learning from human feedback?)) when attempting to retrieve information from the website \"html. com\". The question asked is \"What is reinforcement learning from human feedback?\"",
+    "search_s": 10.0136,
+    "summarize_s": 0.0002,
+    "generation_s": 0.2839,
+    "total_s": 10.2977,
+    "cpu_pct": 97.2
+  },
+  {
+    "query": "How do transformers work in NLP?",
+    "answer": "The web search results provided in the given summary do not provide a clear answer to the question \"How do transformers work in NLP?\" The summary only states that the search failed due to an HTTPSConnectionPool(host='html.com', port=443) error at 0x7ffff48d0e00>, 'Connection to html. q=How do transformers work in NLP?'. The provided information is not sufficient to answer the question.",
+    "search_s": 10.0132,
+    "summarize_s": 0.0002,
+    "generation_s": 0.3732,
+    "total_s": 10.3866,
+    "cpu_pct": 96.4
+  },
+  {
+    "query": "What is federated learning and why does it matter?",
+    "answer": "The summary states that a web search failed due to a ConnectTimeoutError. The error message indicates that the connection to the HTTPSConnectionPool(host='html. q=What%20is%20federated%20learning%20and%20why%20does%20it%20matter%3F) host was unable to establish a secure connection due to a ConnectTimeoutError. Federated learning is a machine learning technique that allows multiple parties to collaborate on training a single model without sharing sensitive data. It can improve privacy and security by reducing the risk of data leakage and ensuring that the model is trained on a shared dataset. The failure to establish a secure connection indicates that the HTTPSConnectionPool(host='html. q=What%20is%20federated%20learning%20and%20why%20does%20it%20matter",
+    "search_s": 10.0136,
+    "summarize_s": 0.0002,
+    "generation_s": 0.723,
+    "total_s": 10.7368,
+    "cpu_pct": 93.3
+  },
+  {
+    "query": "What are the best practices for MLOps?",
+    "answer": "Based on the summary, the question asked is \"What are the best practices for MLOps?\" The answer provided is \"What are the best practices for MLOps?\" The summary does not provide any additional information or context to answer the question.",
+    "search_s": 10.0133,
+    "summarize_s": 0.0002,
+    "generation_s": 0.2129,
+    "total_s": 10.2264,
+    "cpu_pct": 97.9
+  },
+  {
+    "query": "How do diffusion models generate images?",
+    "answer": "The web search results provided in the given summary do not provide a clear answer to the question \"How do diffusion models generate images?\" The summary only states that the HTTPSConnectionPool(host='html.com', port=443) error occurred during the search, and the \"Connection to html.q=How do diffusion models generate images? (Caused by ConnectTimeoutError)\" error message is provided as an example. It is not clear from the summary what the specific problem was with the search or how diffusion models generate images.",
+    "search_s": 10.0134,
+    "summarize_s": 0.0002,
+    "generation_s": 0.4119,
+    "total_s": 10.4255,
+    "cpu_pct": 96.0
+  },
+  {
+    "query": "What is the difference between GPT-4 and previous GPT models?",
+    "answer": "The summary states that the search failed due to a ConnectTimeoutError, which is a common error that occurs when a connection to a website is timed out. The question asked is \"What is the difference between GPT-4 and previous GPT models?\" The answer provided is that GPT-4 is a newer version of the GPT (Generative Pre-Trained Transformer) model, which is a type of language model used for text generation.",
+    "search_s": 10.0136,
+    "summarize_s": 0.0002,
+    "generation_s": 0.3616,
+    "total_s": 10.3754,
+    "cpu_pct": 96.5
+  }
+]

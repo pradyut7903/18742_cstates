@@ -1,0 +1,19 @@
+[A3-LangChain] Running 15 queries
+  Query 1/15: search=0.18s summ=0.000s gen=0.93s (cpu=16%)
+  Query 2/15: search=0.19s summ=0.000s gen=0.72s (cpu=21%)
+  Query 3/15: search=0.19s summ=0.000s gen=0.73s (cpu=21%)
+  Query 4/15: search=0.19s summ=0.000s gen=0.21s (cpu=48%)
+  Query 5/15: search=0.22s summ=0.000s gen=0.43s (cpu=34%)
+  Query 6/15: search=0.20s summ=0.000s gen=0.72s (cpu=22%)
+  Query 7/15: search=0.24s summ=0.000s gen=0.42s (cpu=36%)
+  Query 8/15: search=0.17s summ=0.000s gen=0.45s (cpu=27%)
+  Query 9/15: search=0.18s summ=0.000s gen=0.47s (cpu=28%)
+  Query 10/15: search=0.30s summ=0.000s gen=0.49s (cpu=37%)
+  Query 11/15: search=0.22s summ=0.000s gen=0.33s (cpu=41%)
+  Query 12/15: search=0.22s summ=0.000s gen=0.56s (cpu=28%)
+  Query 13/15: search=0.18s summ=0.000s gen=0.72s (cpu=20%)
+  Query 14/15: search=0.21s summ=0.000s gen=0.65s (cpu=24%)
+  Query 15/15: search=0.22s summ=0.000s gen=0.41s (cpu=35%)
+
+[A3-LangChain] DONE. Total=11.4s
+  Avg CPU%=29%  (search=0.21s + summ=0.000s)

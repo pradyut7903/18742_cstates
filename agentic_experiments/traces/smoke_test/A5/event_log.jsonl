@@ -1,0 +1,4 @@
+{"type": "llm", "trial": 0, "phase": "solve", "duration_s": 0.6671, "input_tokens": 87, "output_tokens": 132}
+{"type": "llm", "trial": 0, "phase": "reflect", "duration_s": 0.7156, "input_tokens": 244, "output_tokens": 200}
+{"type": "llm", "trial": 0, "phase": "solve", "duration_s": 0.8071, "input_tokens": 98, "output_tokens": 226}
+{"type": "llm", "trial": 0, "phase": "reflect", "duration_s": 0.523, "input_tokens": 349, "output_tokens": 144}

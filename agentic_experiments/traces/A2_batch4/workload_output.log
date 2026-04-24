@@ -1,0 +1,26 @@
+[A2-RAG] Building synthetic corpus of 100000 passages...
+[A2-RAG] FAISS index built: 100000 vectors, dim=384
+[A2-RAG] Running 20 queries, corpus_size=100000
+  Query 1/20: retrieval=0.011s gen=0.561s (retrieval=2%)
+  Query 2/20: retrieval=0.012s gen=0.454s (retrieval=2%)
+  Query 3/20: retrieval=0.017s gen=0.296s (retrieval=5%)
+  Query 4/20: retrieval=0.017s gen=0.367s (retrieval=4%)
+  Query 5/20: retrieval=0.018s gen=0.454s (retrieval=4%)
+  Query 6/20: retrieval=0.018s gen=0.443s (retrieval=4%)
+  Query 7/20: retrieval=0.019s gen=0.466s (retrieval=4%)
+  Query 8/20: retrieval=0.020s gen=0.366s (retrieval=5%)
+  Query 9/20: retrieval=0.021s gen=0.367s (retrieval=5%)
+  Query 10/20: retrieval=0.021s gen=0.467s (retrieval=4%)
+  Query 11/20: retrieval=0.022s gen=0.328s (retrieval=6%)
+  Query 12/20: retrieval=0.022s gen=0.313s (retrieval=7%)
+  Query 13/20: retrieval=0.022s gen=0.413s (retrieval=5%)
+  Query 14/20: retrieval=0.023s gen=0.465s (retrieval=5%)
+  Query 15/20: retrieval=0.023s gen=0.451s (retrieval=5%)
+  Query 16/20: retrieval=0.026s gen=0.467s (retrieval=5%)
+  Query 17/20: retrieval=0.022s gen=0.233s (retrieval=9%)
+  Query 18/20: retrieval=0.023s gen=0.465s (retrieval=5%)
+  Query 19/20: retrieval=0.023s gen=0.465s (retrieval=5%)
+  Query 20/20: retrieval=0.023s gen=0.264s (retrieval=8%)
+
+[A2-RAG] DONE. Total=8.5s
+  Avg retrieval=0.020s (5% of latency)

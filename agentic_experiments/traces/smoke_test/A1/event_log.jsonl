@@ -1,0 +1,4 @@
+{"type": "llm", "step": 0, "duration_s": 1.1228, "input_tokens": 135, "output_tokens": 49}
+{"type": "tool", "step": 0, "tool": "wikipedia_search", "query": "Yes, Scott Derrickson and Ed Wood were both American filmmakers. Derrickson was born in 1969 in Chic", "duration_s": 0.1658, "result_len": 57}
+{"type": "llm", "step": 1, "duration_s": 0.4671, "input_tokens": 224, "output_tokens": 87}
+{"type": "tool", "step": 1, "tool": "wikipedia_search", "query": "Sorry, your observation is incorrect. The search error you are referring to is not related to the Th", "duration_s": 0.1559, "result_len": 57}

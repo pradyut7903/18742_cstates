@@ -1,0 +1,9 @@
+{
+  "workload": "A2_RAG_Pipeline",
+  "num_queries": 80,
+  "corpus_size": 100000,
+  "total_duration_s": 33.613,
+  "avg_retrieval_s": 0.021,
+  "avg_generation_s": 0.3987,
+  "avg_retrieval_pct": 5.3
+}

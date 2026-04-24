@@ -1,0 +1,75 @@
+{"type": "llm", "step": 0, "duration_s": 1.3193, "input_tokens": 167, "output_tokens": 314}
+{"type": "tool", "step": 0, "tool": "python_exec", "duration_s": 0.0183, "returncode": 1, "stdout_len": 0, "stderr_len": 213}
+{"type": "llm", "step": 1, "duration_s": 0.7316, "input_tokens": 606, "output_tokens": 196}
+{"type": "tool", "step": 1, "tool": "python_exec", "duration_s": 0.0188, "returncode": 1, "stdout_len": 0, "stderr_len": 214}
+{"type": "llm", "step": 2, "duration_s": 0.756, "input_tokens": 928, "output_tokens": 196}
+{"type": "tool", "step": 2, "tool": "python_exec", "duration_s": 0.0189, "returncode": 1, "stdout_len": 0, "stderr_len": 214}
+{"type": "llm", "step": 3, "duration_s": 0.7762, "input_tokens": 1248, "output_tokens": 196}
+{"type": "tool", "step": 3, "tool": "python_exec", "duration_s": 0.0182, "returncode": 1, "stdout_len": 0, "stderr_len": 214}
+{"type": "llm_error", "step": 4, "duration_s": 0.0238, "error": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 2048 tokens. However, you requested 512 output tokens and your prompt contains at least 1537 input tokens, for a total of at least 2049 tokens. Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_tokens, value=1537)\", 'type': 'BadRequestError', 'param': 'input_tokens', 'code': 400}}"}
+{"type": "llm", "step": 0, "duration_s": 1.1472, "input_tokens": 183, "output_tokens": 317}
+{"type": "tool", "step": 0, "tool": "python_exec", "duration_s": 0.0189, "returncode": 1, "stdout_len": 0, "stderr_len": 213}
+{"type": "llm", "step": 1, "duration_s": 1.1805, "input_tokens": 622, "output_tokens": 317}
+{"type": "tool", "step": 1, "tool": "python_exec", "duration_s": 0.0183, "returncode": 1, "stdout_len": 0, "stderr_len": 213}
+{"type": "llm", "step": 2, "duration_s": 1.2176, "input_tokens": 1059, "output_tokens": 317}
+{"type": "tool", "step": 2, "tool": "python_exec", "duration_s": 0.0187, "returncode": 1, "stdout_len": 0, "stderr_len": 213}
+{"type": "llm", "step": 3, "duration_s": 1.2561, "input_tokens": 1497, "output_tokens": 317}
+{"type": "tool", "step": 3, "tool": "python_exec", "duration_s": 0.0179, "returncode": 1, "stdout_len": 0, "stderr_len": 213}
+{"type": "llm_error", "step": 4, "duration_s": 0.0213, "error": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 2048 tokens. However, you requested 512 output tokens and your prompt contains at least 1537 input tokens, for a total of at least 2049 tokens. Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_tokens, value=1537)\", 'type': 'BadRequestError', 'param': 'input_tokens', 'code': 400}}"}
+{"type": "llm", "step": 0, "duration_s": 1.5067, "input_tokens": 185, "output_tokens": 416}
+{"type": "tool", "step": 0, "tool": "python_exec", "duration_s": 0.0185, "returncode": 1, "stdout_len": 0, "stderr_len": 500}
+{"type": "llm", "step": 1, "duration_s": 1.3185, "input_tokens": 845, "output_tokens": 349}
+{"type": "tool", "step": 1, "tool": "python_exec", "duration_s": 0.0192, "returncode": 1, "stdout_len": 0, "stderr_len": 500}
+{"type": "llm", "step": 2, "duration_s": 1.3905, "input_tokens": 1432, "output_tokens": 349}
+{"type": "tool", "step": 2, "tool": "python_exec", "duration_s": 0.0188, "returncode": 1, "stdout_len": 0, "stderr_len": 500}
+{"type": "llm_error", "step": 3, "duration_s": 0.024, "error": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 2048 tokens. However, you requested 512 output tokens and your prompt contains at least 1537 input tokens, for a total of at least 2049 tokens. Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_tokens, value=1537)\", 'type': 'BadRequestError', 'param': 'input_tokens', 'code': 400}}"}
+{"type": "llm", "step": 0, "duration_s": 1.8482, "input_tokens": 184, "output_tokens": 512}
+{"type": "tool", "step": 0, "tool": "python_exec", "duration_s": 0.0181, "returncode": 0, "stdout_len": 14, "stderr_len": 0}
+{"type": "llm", "step": 0, "duration_s": 0.8866, "input_tokens": 180, "output_tokens": 244}
+{"type": "tool", "step": 0, "tool": "python_exec", "duration_s": 0.0186, "returncode": 1, "stdout_len": 0, "stderr_len": 254}
+{"type": "llm", "step": 1, "duration_s": 0.8965, "input_tokens": 577, "output_tokens": 240}
+{"type": "tool", "step": 1, "tool": "python_exec", "duration_s": 0.0183, "returncode": 1, "stdout_len": 0, "stderr_len": 254}
+{"type": "llm", "step": 2, "duration_s": 0.9243, "input_tokens": 970, "output_tokens": 240}
+{"type": "tool", "step": 2, "tool": "python_exec", "duration_s": 0.0195, "returncode": 1, "stdout_len": 0, "stderr_len": 254}
+{"type": "llm", "step": 3, "duration_s": 0.9567, "input_tokens": 1363, "output_tokens": 240}
+{"type": "tool", "step": 3, "tool": "python_exec", "duration_s": 0.0191, "returncode": 1, "stdout_len": 0, "stderr_len": 254}
+{"type": "llm_error", "step": 4, "duration_s": 0.0238, "error": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 2048 tokens. However, you requested 512 output tokens and your prompt contains at least 1537 input tokens, for a total of at least 2049 tokens. Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_tokens, value=1537)\", 'type': 'BadRequestError', 'param': 'input_tokens', 'code': 400}}"}
+{"type": "llm", "step": 0, "duration_s": 1.2264, "input_tokens": 182, "output_tokens": 340}
+{"type": "tool", "step": 0, "tool": "python_exec", "duration_s": 0.0193, "returncode": 1, "stdout_len": 0, "stderr_len": 278}
+{"type": "llm", "step": 1, "duration_s": 0.8688, "input_tokens": 665, "output_tokens": 231}
+{"type": "tool", "step": 1, "tool": "python_exec", "duration_s": 0.0184, "returncode": 1, "stdout_len": 0, "stderr_len": 278}
+{"type": "llm", "step": 2, "duration_s": 0.8953, "input_tokens": 1039, "output_tokens": 231}
+{"type": "tool", "step": 2, "tool": "python_exec", "duration_s": 0.019, "returncode": 1, "stdout_len": 0, "stderr_len": 278}
+{"type": "llm", "step": 3, "duration_s": 0.9183, "input_tokens": 1411, "output_tokens": 231}
+{"type": "tool", "step": 3, "tool": "python_exec", "duration_s": 0.0186, "returncode": 1, "stdout_len": 0, "stderr_len": 278}
+{"type": "llm_error", "step": 4, "duration_s": 0.0212, "error": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 2048 tokens. However, you requested 512 output tokens and your prompt contains at least 1537 input tokens, for a total of at least 2049 tokens. Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_tokens, value=1537)\", 'type': 'BadRequestError', 'param': 'input_tokens', 'code': 400}}"}
+{"type": "llm", "step": 0, "duration_s": 1.2052, "input_tokens": 186, "output_tokens": 334}
+{"type": "tool", "step": 0, "tool": "python_exec", "duration_s": 0.0192, "returncode": 1, "stdout_len": 0, "stderr_len": 410}
+{"type": "llm", "step": 1, "duration_s": 1.055, "input_tokens": 727, "output_tokens": 279}
+{"type": "tool", "step": 1, "tool": "python_exec", "duration_s": 0.0192, "returncode": 1, "stdout_len": 0, "stderr_len": 410}
+{"type": "llm", "step": 2, "duration_s": 1.0927, "input_tokens": 1213, "output_tokens": 279}
+{"type": "tool", "step": 2, "tool": "python_exec", "duration_s": 0.0194, "returncode": 1, "stdout_len": 0, "stderr_len": 410}
+{"type": "llm_error", "step": 3, "duration_s": 0.021, "error": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 2048 tokens. However, you requested 512 output tokens and your prompt contains at least 1537 input tokens, for a total of at least 2049 tokens. Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_tokens, value=1537)\", 'type': 'BadRequestError', 'param': 'input_tokens', 'code': 400}}"}
+{"type": "llm", "step": 0, "duration_s": 1.2872, "input_tokens": 181, "output_tokens": 356}
+{"type": "tool", "step": 0, "tool": "python_exec", "duration_s": 0.0189, "returncode": 1, "stdout_len": 0, "stderr_len": 278}
+{"type": "llm", "step": 1, "duration_s": 1.4463, "input_tokens": 694, "output_tokens": 386}
+{"type": "tool", "step": 1, "tool": "python_exec", "duration_s": 0.0198, "returncode": 1, "stdout_len": 0, "stderr_len": 278}
+{"type": "llm", "step": 2, "duration_s": 1.5035, "input_tokens": 1237, "output_tokens": 386}
+{"type": "tool", "step": 2, "tool": "python_exec", "duration_s": 0.0188, "returncode": 1, "stdout_len": 0, "stderr_len": 278}
+{"type": "llm_error", "step": 3, "duration_s": 0.0229, "error": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 2048 tokens. However, you requested 512 output tokens and your prompt contains at least 1537 input tokens, for a total of at least 2049 tokens. Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_tokens, value=1537)\", 'type': 'BadRequestError', 'param': 'input_tokens', 'code': 400}}"}
+{"type": "llm", "step": 0, "duration_s": 1.6899, "input_tokens": 185, "output_tokens": 468}
+{"type": "tool", "step": 0, "tool": "python_exec", "duration_s": 0.0198, "returncode": 1, "stdout_len": 0, "stderr_len": 500}
+{"type": "llm", "step": 1, "duration_s": 0.6005, "input_tokens": 919, "output_tokens": 151}
+{"type": "tool", "step": 1, "tool": "python_exec", "duration_s": 0.0201, "returncode": 1, "stdout_len": 0, "stderr_len": 500}
+{"type": "llm", "step": 2, "duration_s": 0.6217, "input_tokens": 1332, "output_tokens": 151}
+{"type": "tool", "step": 2, "tool": "python_exec", "duration_s": 0.0208, "returncode": 1, "stdout_len": 0, "stderr_len": 500}
+{"type": "llm_error", "step": 3, "duration_s": 0.0225, "error": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 2048 tokens. However, you requested 512 output tokens and your prompt contains at least 1537 input tokens, for a total of at least 2049 tokens. Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_tokens, value=1537)\", 'type': 'BadRequestError', 'param': 'input_tokens', 'code': 400}}"}
+{"type": "llm", "step": 0, "duration_s": 0.8222, "input_tokens": 177, "output_tokens": 226}
+{"type": "tool", "step": 0, "tool": "python_exec", "duration_s": 0.0184, "returncode": 1, "stdout_len": 0, "stderr_len": 366}
+{"type": "llm", "step": 1, "duration_s": 0.5867, "input_tokens": 596, "output_tokens": 155}
+{"type": "tool", "step": 1, "tool": "python_exec", "duration_s": 0.018, "returncode": 1, "stdout_len": 0, "stderr_len": 366}
+{"type": "llm", "step": 2, "duration_s": 0.6065, "input_tokens": 942, "output_tokens": 155}
+{"type": "tool", "step": 2, "tool": "python_exec", "duration_s": 0.0185, "returncode": 1, "stdout_len": 0, "stderr_len": 366}
+{"type": "llm", "step": 3, "duration_s": 0.6299, "input_tokens": 1288, "output_tokens": 155}
+{"type": "tool", "step": 3, "tool": "python_exec", "duration_s": 0.0189, "returncode": 1, "stdout_len": 0, "stderr_len": 366}
+{"type": "llm_error", "step": 4, "duration_s": 0.0181, "error": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 2048 tokens. However, you requested 512 output tokens and your prompt contains at least 1537 input tokens, for a total of at least 2049 tokens. Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_tokens, value=1537)\", 'type': 'BadRequestError', 'param': 'input_tokens', 'code': 400}}"}

@@ -1,0 +1,10 @@
+{
+  "workload": "A1_ReAct_HotpotQA",
+  "num_tasks": 20,
+  "total_duration_s": 44.194,
+  "avg_duration_s": 2.21,
+  "total_llm_calls": 116,
+  "total_tool_calls": 115,
+  "avg_llm_calls_per_task": 5.8,
+  "avg_tool_calls_per_task": 5.75
+}

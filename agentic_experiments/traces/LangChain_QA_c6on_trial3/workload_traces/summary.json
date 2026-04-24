@@ -1,0 +1,9 @@
+{
+  "workload": "A3_LangChain_QA",
+  "num_queries": 15,
+  "total_duration_s": 117.212,
+  "avg_search_s": 7.3909,
+  "avg_summarize_s": 0.0002,
+  "avg_generation_s": 0.4228,
+  "avg_cpu_pct": 77.4
+}
